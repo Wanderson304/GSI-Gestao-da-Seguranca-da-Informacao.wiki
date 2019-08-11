@@ -1,4 +1,7 @@
 **Normas**
 
 
-**ISO/IEC 27001**<BR>
+**ISO/IEC 27001 - Gestão de Segurança da Informação**
+ 
+A ISO/IEC 27001 é a norma internacional de gestão de segurança da informação. Ela descreve como colocar em prática um sistema de gestão de segurança da informação avaliado e certificado de forma independente. Isso permite que você proteja todos os dados financeiros e confidenciais de maneira mais eficiente, minimizando a probabilidade de serem acessados ilegalmente ou sem permissão.
+
