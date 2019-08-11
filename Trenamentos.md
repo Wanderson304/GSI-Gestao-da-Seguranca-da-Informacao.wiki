@@ -10,3 +10,4 @@
 **Gerencial**
 
 [LGPDP](https://www.udemy.com/lgpd-na-pratica/)<br>
+[SCI - Segurança Corporativa da Informação - COMPLETO E TOTAL](https://www.udemy.com/sci-seguranca-corporativa-da-informacao/)<br>
