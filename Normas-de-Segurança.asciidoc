@@ -1,6 +1,6 @@
 **Normas**
 
-**ISO/IEC 27000 - informações básicas sobre as normas da série.**
+**ISO/IEC 27000 - Informações básicas sobre as normas da série.**
 
 **ISO/IEC 27001 - Bases para a implementação de um SGSI em uma organização.**
 
