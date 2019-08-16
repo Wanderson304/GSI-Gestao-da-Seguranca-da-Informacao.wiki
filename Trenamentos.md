@@ -17,4 +17,4 @@
 
 **Implantação**
 
-8 - [Segurança da Informação [Guia Básico] [NBR ISO/IEC 27.002] ](https://www.udemy.com/seguranca-da-informacao-guia-basico-nbr-isoiec-27002/)<br>
+
