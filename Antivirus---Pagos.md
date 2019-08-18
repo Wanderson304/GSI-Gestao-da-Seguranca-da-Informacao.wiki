@@ -1,8 +1,0 @@
-**Antivirus**
-
-
-**kaspersky**
-
-
-
-**Mcafee**
