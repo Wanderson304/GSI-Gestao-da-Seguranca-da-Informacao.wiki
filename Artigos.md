@@ -4,7 +4,7 @@
 
 [Napit](https://www.napit.com.br/praticas-seguranca-da-informacao/) - OK<br>
 
-[Segurança da informação: conheça as 12 melhores práticas](https://www.meupositivo.com.br/panoramapositivo/seguranca-da-informacao/) - ...<br>
+[Segurança da informação: conheça as 12 melhores práticas](https://www.meupositivo.com.br/panoramapositivo/seguranca-da-informacao/) - 2. Cópias de segurança<br>
 
 
 
