@@ -1,1 +1,11 @@
 **Criptografia**
+
+**O que é criptografia?**
+
+Criptografia é a prática de codificar e decodificar dados. Quando os dados são criptografados, é aplicado um algoritmo para codificá-los de modo que eles não tenham mais o formato original e, portanto, não possam ser lidos. Os dados só podem ser decodificados ao formato original com o uso de uma chave de decriptografia específica. As técnicas de codificação constituem uma parte importante da segurança dos dados, pois protegem informações confidenciais de ameaças que incluem exploração por malware e acesso não autorizado por terceiros. Fonte:[ kaspersky](https://www.kaspersky.com.br/resource-center/definitions/encryption)<br>
+
+**Tipos de criptografias**
+
+[Tipos de criptografias](https://pcworld.com.br/idgnoticia2007-10-040383475254/)<br>
+[Tipos de criptografias 2](https://cryptoid.com.br/valid/41235/
+)<br>
