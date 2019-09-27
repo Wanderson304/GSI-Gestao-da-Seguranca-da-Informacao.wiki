@@ -1,5 +1,5 @@
 **Desatre Recovery**
 
 
-- Veja ferramenta de RDS do Azure.
-- Veja ferramentas de RDS da AWS.
+- Veja os serviços de Desatre Recovery do Azure.
+- Veja os serviços de Desatre Recovery da AWS.
