@@ -4,7 +4,7 @@
 
 1 - ISO/IEC 27002 Information Security Foundation - EXIN<br>
 
-2 - CompTIA Security + - ???????
+2 - CompTIA Security+ - comptia.org
 
 3 - Certified Information Security Manager (CISM) - ISACA 
 
