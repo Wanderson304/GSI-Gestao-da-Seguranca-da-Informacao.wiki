@@ -5,3 +5,5 @@
 [Cryptoid](https://cryptoid.com.br/category/ciberseguranca-seguranca-da-informacao/) - Noticias<br>
 [Arcon](https://www.arcon.com.br/) - Serviços<br>
 [Cert](https://www.cert.br/)- Comite de Brasileiro de segurança<br>
+[Clavis](https://clavis.com.br/) - Site de Treinamentos<br>
+[Esecurity](https://esecurity.com.br/) - Site de Treinamentos<br>
