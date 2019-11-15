@@ -1,6 +1,6 @@
 
 **Leis**
 
-[LGPD](https://politica.estadao.com.br/blogs/fausto-macedo/lgpd-entenda-o-que-e-a-lei-geral-de-protecao-de-dados-pessoais/) 
+[LGPD - Brasil]() <br>
 
-[GDPR](https://politica.estadao.com.br/blogs/fausto-macedo/lei-gdpr-e-lgpd-qual-a-relacao-na-seguranca-da-informacao-e-os-impactos-nas-organizacoes-no-mundo/) - União Europeia <br> 
+[GDPR - União Europeia]() <br> 
