@@ -1,6 +1,7 @@
 
-**Leis**
 
-[LGPD - Brasil]() <br>
+**Leis** 
 
-[GDPR - União Europeia]() <br> 
+LGPD - Brasil 
+
+GDPR - União Europeia
