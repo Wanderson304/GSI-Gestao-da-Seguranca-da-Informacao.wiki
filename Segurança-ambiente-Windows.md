@@ -1,2 +1,0 @@
-
-**Segurança ambiente Windows**
