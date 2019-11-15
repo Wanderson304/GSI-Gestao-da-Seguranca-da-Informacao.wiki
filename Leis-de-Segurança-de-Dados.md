@@ -5,7 +5,10 @@ LGPD - Brasil
 
 GDPR - União Europeia
 
-============================================================
+
+**Artigos**
+
+[Como se tornar um DPO (Data Protection Officer](https://www.tiexames.com.br/novosite2015/blog-detalhe.php?id=33) <br>
 
 **Certificações EXIN® Privacy & Protection**
 
