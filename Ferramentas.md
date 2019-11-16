@@ -10,3 +10,4 @@
 **Gerenciador de senha**
 
 [LastPass](https://www.lastpass.com/pt) <br>
+[Os 10 melhores aplicativos de gerenciador de senhas](https://www.spyzie.com/br/password/best-password-manager-apps.html?f=/ad/&gclid=Cj0KCQiAtrnuBRDXARIsABiN-7C0BqpIgu33Rhe7SUEZfXX2HUnRbA2z0J47hBsT0TreqPNDBY0J-sYaAoviEALw_wcB) <br>
