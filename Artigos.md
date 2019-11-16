@@ -6,5 +6,7 @@
 
 [Segurança da informação: conheça as 12 melhores práticas](https://www.meupositivo.com.br/panoramapositivo/seguranca-da-informacao/) - 2. Cópias de segurança<br>
 
+[8 tipos de ataques cibernéticos e como detectar cada um deles](https://computerworld.com.br/2018/07/25/8-tipos-de-ataques-ciberneticos-e-como-detectar-cada-um-deles/) <br>
+
 
 
