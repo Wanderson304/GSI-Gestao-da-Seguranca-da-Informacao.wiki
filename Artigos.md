@@ -8,5 +8,7 @@
 
 [8 tipos de ataques cibernéticos e como detectar cada um deles](https://computerworld.com.br/2018/07/25/8-tipos-de-ataques-ciberneticos-e-como-detectar-cada-um-deles/) <br>
 
+[Os 10 maiores ataques da história](https://medium.com/ganeshicmc/os-10-maiores-ataques-cibern%C3%A9ticos-da-hist%C3%B3ria-9803db52462a) <br>
+
 
 
