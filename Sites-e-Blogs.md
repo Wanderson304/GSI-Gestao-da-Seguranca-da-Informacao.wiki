@@ -7,3 +7,4 @@
 [Cert](https://www.cert.br/)- Comite de Brasileiro de segurança<br>
 [Clavis](https://clavis.com.br/) - Site de Treinamentos<br>
 [Esecurity](https://esecurity.com.br/) - Site de Treinamentos<br>
+[OWASP](https://www.owasp.org/index.php/Main_Page) - Metodologias de segurança Web<br>
