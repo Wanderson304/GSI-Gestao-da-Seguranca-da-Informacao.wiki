@@ -14,4 +14,4 @@
 
 **Gerenciamento de Vunerabilidade**
 
-[OpenVas](http://openvas.org/) <br>
+[OpenVas](http://openvas.org/) - Gerenciamento de vunerabilidades<br>
