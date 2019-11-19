@@ -5,12 +5,10 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
 **Softwares**
 
-- NetFilter (IPTABLES_)<br>
+- NetFilter (IPTABLES)<br>
 - PFsense <br>
-- FireeallBuilder (Implementar regras usando interface) <br>
 
 **Treinamentos**
 
- [PFSense: Solução completa de firewall](https://www.udemy.com/course/firewall-pfsense/) <br>
- []() <br>
- []() <br>
+ 1 - [PFSense: Solução completa de firewall](https://www.udemy.com/course/firewall-pfsense/) <br>
+ 2 - [Firewall - pfSense Completo ](https://www.udemy.com/course/curso-firewall-pfsense/) <br>
