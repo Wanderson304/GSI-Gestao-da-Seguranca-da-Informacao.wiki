@@ -1,1 +1,2 @@
-**Continuidade de Negocio**
+
+**Gestão de continuidade de negócios (GCN)**
