@@ -7,3 +7,7 @@ Um servidor Proxy é um computador que atua como intermediário entre uma rede l
 
 - Squid <br>
 - Proxy nginx <br>
+
+**Treinamentos**
+
+1 - [Servidor Proxy com Squid no Linux](https://www.udemy.com/course/squid-centos7/) <br>
