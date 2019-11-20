@@ -12,4 +12,7 @@
 
 6 - [Confira o guia completo da segurança de rede empresarial](https://www.meupositivo.com.br/panoramapositivo/seguranca-de-rede-empresarial/) <br>
 
+7 - [10 melhores praticas em segurança da informação ](https://www.arcon.com.br/blog/as-10-melhores-praticas-em-seguranca-da-informacao) <br>
+
+
 
