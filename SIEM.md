@@ -1,8 +1,8 @@
 
 **SIEM**
 
-O software de gerenciamento de informações e eventos de segurança (SIEM) oferece aos profissionais <br>
-de segurança uma visão e um histórico das atividades em seu ambiente de TI.
+O software de gerenciamento de informações e eventos de segurança (SIEM) oferece aos profissionais de segurança uma visão 
+e um histórico das atividades em seu ambiente de TI.
 
 **Artigos**
 
