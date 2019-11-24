@@ -14,5 +14,7 @@
 
 **Artigos**
 
+As normas da família ISO 27000 <br>
 
+https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informcao/wiki/Normas-de-Segurança/_edit
 
