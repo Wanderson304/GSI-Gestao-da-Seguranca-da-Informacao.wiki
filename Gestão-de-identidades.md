@@ -11,6 +11,7 @@
 **Tópicos Microsoft**
 
 [Soluções de gerenciamento de identidade e acesso Azure Active Directory](https://www.microsoft.com/pt-br/security/technology/identity-access-management) <br>
+[IAM (Gerenciamento de identidade e de acesso)](https://azure.microsoft.com/pt-br/product-categories/identity/) <br>
 
 **Tópicos Linux** 
 
