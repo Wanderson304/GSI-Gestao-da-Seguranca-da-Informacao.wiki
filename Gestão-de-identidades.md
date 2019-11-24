@@ -6,11 +6,18 @@
 1 - [Entenda o que é a gestão de identidade e acesso e saiba como implantar na sua empresa](https://www.mxm.com.br/blog/entenda-o-que-e-gestao-de-identidade-e-acesso-e-saiba-como-implantar-na-sua-empresa/) <br>
 2 - [O que é gestão de identidades e acessos? (Parte 1)](https://www.e-trust.com.br/o-que-é-gestão-de-identidades-e-acessos-parte-1/) <br>
 3 - [O que é Gestão de Identidades e Acessos? (Parte 2)](https://www.e-trust.com.br/o-que-e-gestao-de-identidades-e-acessos-parte-2/) <br>
+4 - [Sete Passos para o Gerenciamento Completo de Contas Privilegiadas ](https://www.beyondtrust.com/assets/documents/bt/wp-sete-passos-para-o-gerenciamento-completo-do-acesso-privilegiado.pdf) <br>
 
 **Tópicos Microsoft**
 
-**Tópicos Linux**
+[Soluções de gerenciamento de identidade e acesso Azure Active Directory](https://www.microsoft.com/pt-br/security/technology/identity-access-management) <br>
+
+**Tópicos Linux** 
+
+[7.7. Gestão de Identidade (tradução automática)](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/8/html/8.0_release_notes/identity_management_2) <br>
 
 **Tópicos Gerais**
 
-**Tópicos Microsoft**
+[Google e Hyperledger lançam soluções de gerenciamento de identidade online](https://computerworld.com.br/2019/04/17/google-e-hyperledger-lancam-solucoes-de-gerenciamento-de-identidade-online/) <br>
+
+**Softwares**
