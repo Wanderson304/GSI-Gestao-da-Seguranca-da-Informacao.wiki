@@ -14,8 +14,8 @@
 
 **Normas**
 
-**PCI DSS (Data Security Standard**
+**PCI DSS (Data Security Standard)**
 
 [PCI SSC: o que é e porque ele é importante para você](https://br.mobiletransaction.org/o-que-e-o-pci-ssc/) <br>
 
-
+[Biblioteca de documentos](https://pt.pcisecuritystandards.org/minisite/env2/) <br>
