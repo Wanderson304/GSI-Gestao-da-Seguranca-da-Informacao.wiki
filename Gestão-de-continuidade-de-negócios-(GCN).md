@@ -2,3 +2,17 @@
 **Gestão de continuidade de negócios (GCN)**
 
 PCN - Plano de continuidade de negocio.
+
+**Normas e Padrões**
+
+1 - **ISO/IEC22301:2012** - Segurança social – Sistemas de gestão da continuidade de negócios – Requisitos. <br>
+2 - **ISO/IEC 27031:2011** – Adequação à tecnologia da informações e comunicação para a continuidade de negócios <br>
+3 - **ISO/IEC 24762** –      Diretrizes para serviços de recuperação de para tecnologia da informação e comunicação <br>
+4 - **PAS 200** – Gerenciamento de crises – Orientação e melhores práticas <br>
+5 - **ISO/PAS 22399** – Diretrizes para adequação a incidentes e gestão de continuidade operacional <br>
+6 - **PD 25666** – Orientação em exercícios e testes para programas de continuidade e contingência <br>
+7 - **PD 25111** – Orientação sobre os aspectos humanos da continuidade de negócios <br>
+
+**Artigos**
+
+ [ISO 22301:2012](https://advisera.com/27001academy/pt-br/o-que-e-a-iso-22301/) - Segurança social – Sistemas de gestão 
