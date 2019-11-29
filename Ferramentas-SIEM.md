@@ -8,3 +8,10 @@ e um histórico das atividades em seu ambiente de TI.
 
 1 - [ArcSight, QRadar e Splunk: Qual o Melhor SIEM?](https://minutodaseguranca.blog.br/12037-2/) <br>
 2 - [SIEM um guia para iniciantes em ferramentas de gerenciamento de informações e eventos de seguranca](https://blogac.me/siem-um-guia-para-iniciantes-em-ferramentas-de-gerenciamento-de-informacoes-e-eventos-de-seguranca/) <br>
+
+**Treinamento**
+
+**QRadar**
+
+1 - [IBM Qradar SIEM Fundamentals for Incident Response ](https://www.udemy.com/course/ibm-qradar-siem-fundamentals-full-course/) <br>
+2 - [IBM Qradar SIEM Admin&Config for Incident Response ](https://www.udemy.com/course/ibm-qradar-siem-adminconfig-full-course/) <br>
