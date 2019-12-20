@@ -8,3 +8,5 @@
 **Ferramentas**
 
 [Graylog ](https://blog.4linux.com.br/graylog-gerenciando-todos-os-seus-logs/) <br>
+[Elastic - Logs](https://www.elastic.co/pt/products/log-monitoring
+) <br>
