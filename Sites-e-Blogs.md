@@ -11,3 +11,5 @@
 [Onxsolutions](http://blog.onxsolutions.net/) - Monitoramento<br>
 [Hacks.pt](http://www.hacks.pt/) <br>
 [Banco CN](http://www.bancocn.com/) - Site ara teste de invasão<br>
+[Laboratório Hacker](http://laboratoriohacker.com.br/) - Site ara teste de invasão<br>
+
