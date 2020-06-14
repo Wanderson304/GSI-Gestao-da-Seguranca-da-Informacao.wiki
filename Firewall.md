@@ -22,3 +22,4 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [GERENCIAMENTO DE FIREWALL – FORTINET](https://www.s3curity.com.br/gerenciamento-de-firewall/) <br>
 [Cinco regras fundamentais para gerenciamento de firewall](https://www.dell.com/learn/br/pt/brbsdt1/sb360/sb-newsletter-3-2012-3) <br>
 [Implantação de firewalls, confira as boas práticas](https://ostec.blog/seguranca-perimetro/implantacao-de-firewalls-boas-praticas) <br>
+[Melhores Firewalle gratuitos em 2020](https://howtoonline.com.br/?p=2352)<br>
