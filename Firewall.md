@@ -11,12 +11,18 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
 **Treinamentos**
 
+ **PFSense** <br>
  1 - [PFSense: Solução completa de firewall](https://www.udemy.com/course/firewall-pfsense/) <br>
  2 - [Firewall - pfSense Completo ](https://www.udemy.com/course/curso-firewall-pfsense/) <br>
+ 
+ **Iptables** <br>
+ 3 - [Iptables - O Firewall do Linux](https://www.udemy.com/course/iptables-o-firewall-do-linux/) <br>
+ 4 - [Implementando Firewall Linux com IPTables - Netfilter](https://www.udemy.com/course/implementando-firewall-linux-com-iptables-netfilter/) <br> 
 
- 3 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) <br>
- 4 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
-5 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
+ **Fortigate** <br>
+ 5 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) <br>
+ 6 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
+ 7 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
 
 **Artigos**
 
