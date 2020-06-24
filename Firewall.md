@@ -8,6 +8,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 - PFsense <br>
 - NetFilter (IPTABLES) <br>
 - IpFire <br>
+- Sonicwall <br>
 
 **Treinamentos**
 
@@ -23,6 +24,9 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  5 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) <br>
  6 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
  7 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
+
+  **Sonicwall** <br>
+ 8 - [Sonicwall training](https://www.udemy.com/course/sonicwall-training/) <br>
 
 **Artigos**
 
