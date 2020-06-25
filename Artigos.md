@@ -14,5 +14,5 @@
 
 7 - [10 melhores praticas em segurança da informação ](https://www.arcon.com.br/blog/as-10-melhores-praticas-em-seguranca-da-informacao) <br>
 
-
+8 - [Lista completa de ferramentas de teste de penetração e hacking](https://minutodaseguranca.blog.br/lista-completa-de-ferramentas-de-teste-de-penetracao-e-hacking/) <br>
 
