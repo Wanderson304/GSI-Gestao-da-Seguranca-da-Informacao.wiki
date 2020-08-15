@@ -4,7 +4,16 @@
 
 **Software**
 
-- **OSSEC**
-- SNORT IDS <br>
-- SURICATA IDS/IPS <br>
-- AlienVoult <br>
+**NIDS - Network **
+
+- Snort
+- Suricata
+- OpenWIPS-NG
+- Bro
+
+**HIDS- Host**
+
+- OSSEC
+- Sagan
+- Samhain
+- Fail2ban
