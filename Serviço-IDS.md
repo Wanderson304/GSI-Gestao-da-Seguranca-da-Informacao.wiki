@@ -1,4 +1,4 @@
-**Serviço de IDS **
+**Serviço de IDS**
 
 Serviço IDS (Intrusion Detection System) 
 
