@@ -2,7 +2,7 @@
 
 Serviço IDS (Intrusion Detection System) 
 
-IDS É um software que automatiza o processo de detecção de intrusão.
+IDS é um software que automatiza o processo de detecção de intrusão.
 
 **Software**
 
