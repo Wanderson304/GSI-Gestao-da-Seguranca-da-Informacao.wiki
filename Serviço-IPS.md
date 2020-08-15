@@ -4,8 +4,8 @@ IPS é um Sistema de Prevenção de Intrusão (Intrusion Prevention System - IPS
 
 **Software**
 
+- **Snort**
 - SolarWinds Security (Free Trial)
-- Snort 
 - Security Onin 
 - Bro Network security Monitor (IDS e IPS)
 - WinPatrol
