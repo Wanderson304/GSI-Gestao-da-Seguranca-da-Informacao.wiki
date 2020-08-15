@@ -4,6 +4,9 @@
 
 **Software**
 
-- SURICATA IDS/IPS
-- Sagan 
-- Samhain 
+- SolarWinds Security (Free Trial)
+- Snort 
+- Security Onin 
+- Bro Network security Monitor
+- WinPatrol
+- Osquery 
