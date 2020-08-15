@@ -1,4 +1,6 @@
-**Intrusion Detection System**
+**Serviço de IDS **
+
+Serviço IDS (Intrusion Detection System) 
 
 IDS É um software que automatiza o processo de detecção de intrusão.
 
