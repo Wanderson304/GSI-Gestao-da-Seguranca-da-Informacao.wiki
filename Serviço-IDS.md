@@ -8,14 +8,14 @@ IDS é um software que automatiza o processo de detecção de intrusão.
 
 **NIDS - Network**
 
-- Snort
+- **Snort**
 - Suricata
 - OpenWIPS-NG
 - Bro
 
 **HIDS- Host**
 
-- OSSEC
+- **OSSEC**
 - Sagan
 - Samhain
 - Fail2ban
