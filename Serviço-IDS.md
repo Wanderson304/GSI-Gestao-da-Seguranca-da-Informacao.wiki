@@ -1,10 +1,10 @@
 **Intrusion Detection System**
 
-É um software que automatiza o processo de detecção de intrusão.
+IDS É um software que automatiza o processo de detecção de intrusão.
 
 **Software**
 
-**NIDS - Network **
+**NIDS - Network**
 
 - Snort
 - Suricata
