@@ -1,5 +1,8 @@
 **Anotações de aulas**
 
-root: 123456 <br>
+root: 123456 (Senha teste)<br>
 
-**Curso seguranca da informacao e hacking 2** <br> 
+**Curso segurança da informação e Hacking 2** <br> 
+
+
+
