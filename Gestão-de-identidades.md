@@ -19,6 +19,10 @@
 
 [7.7. Gestão de Identidade (tradução automática)](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/8/html/8.0_release_notes/identity_management_2) <br>
 
+**Cursos**
+
+1 - [FreeIPA - IdM , Identity Management](https://www.udemy.com/course/master-freeipa-idm/) <br>
+
 **Tópicos Gerais**
 
 [Google e Hyperledger lançam soluções de gerenciamento de identidade online](https://computerworld.com.br/2019/04/17/google-e-hyperledger-lancam-solucoes-de-gerenciamento-de-identidade-online/) <br>
