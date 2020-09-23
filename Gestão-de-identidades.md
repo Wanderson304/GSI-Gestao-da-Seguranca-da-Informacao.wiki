@@ -23,4 +23,12 @@
 
 [Google e Hyperledger lançam soluções de gerenciamento de identidade online](https://computerworld.com.br/2019/04/17/google-e-hyperledger-lancam-solucoes-de-gerenciamento-de-identidade-online/) <br>
 
+**Cursos gerais**
+
+1 - [Identity and Access Management : Forgerock OpenAM [Part 1]](https://www.udemy.com/course/iamopenam-part1/) <br>
+2 - [dentity and Access Management : Forgerock OpenAM [Part 2]](https://www.udemy.com/course/iam-accessmanager-part-2/) <br>
+3 - [Identity and Access Management:ForgeRock OpenIDM](https://www.udemy.com/course/identity-and-access-management-forerock-openidm-653/) <br>
+4 - [Identity & Access Management :OIM Implementation](https://www.udemy.com/course/learn-how-to-implement-oim-project-from-scratch/) <br>
+
+
 **Softwares**
