@@ -15,9 +15,10 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  **PFSense** <br>
  1 - [PFSense: Solução completa de firewall](https://www.udemy.com/course/firewall-pfsense/) <br>
  2 - [Firewall - pfSense Completo ](https://www.udemy.com/course/curso-firewall-pfsense/) <br>
+ 3 - [Aprenda o Firewall pfSense do zero ao avançado!](https://www.udemy.com/course/aprenda-o-firewall-pfsense-do-zero-ao-avancado/)<br>
  
  **Iptables** <br>
- 3.0 - [Iptables - O Firewall do Linux](https://www.udemy.com/course/iptables-o-firewall-do-linux/) <br>
+ 3.1 - [Iptables - O Firewall do Linux](https://www.udemy.com/course/iptables-o-firewall-do-linux/) <br>
  4.0 - [Implementando Firewall Linux com IPTables - Netfilter](https://www.udemy.com/course/implementando-firewall-linux-com-iptables-netfilter/) <br> 
  4.1 - [Internet Webfilter com NxFilter e DNS](https://www.udemy.com/course/internet-webfilter-com-nxfilter-e-dns/) <br>
 
