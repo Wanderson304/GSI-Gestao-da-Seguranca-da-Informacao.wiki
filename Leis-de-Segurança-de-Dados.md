@@ -1,23 +1,5 @@
 
 **Leis** 
 
-**Artigos** 
+[Home](https://github.com/Wanderson304/GSI-LGPD/wiki) <br>
 
-[LGPD - Brasil](http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709.htm) <br>
-
-[GDPR - União Europeia](https://fia.com.br/blog/gdpr/) <br>
-
-[Sarbanes-Oxley](https://www.treasy.com.br/blog/sox-lei-sarbanes-oxley/) <br>
-
-[Como se tornar um DPO (Data Protection Officer](https://www.tiexames.com.br/novosite2015/blog-detalhe.php?id=33) <br>
-
-
-**Certificações EXIN® Privacy & Protection**
-
-1 - EXIN® Privacy & Protection Essentials – PDPE - [Preparatório](https://www.udemy.com/course/exin-pdpe-essential-lei-geral-de-protecao-de-dados-lgpd/) <br>
-
-2 - EXIN® Privacy & Data Protection Foundation  - [Preparatório](https://www.tiexames.com.br/novosite2015/curso_aovivo_Data_Privacy_Foundation.php) <br>
-
-3 - EXIN Privacy & Data Protection Practitioner - [Fazer apenas o curso]()
-
-OBS: [Formação e preparatório para as 3 certificações acima](https://www.tiexames.com.br/novosite2015/curso_aovivo_Data_Privacy_Practitioner.php) <br>
