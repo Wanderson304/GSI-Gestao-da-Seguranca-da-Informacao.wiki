@@ -2,6 +2,7 @@
 
 **Treinamentos**
 
+ 0 - [Cyber Security Course: Learn And Understand IDS](https://www.udemy.com/course/understanding-ids/) <br>
  1 - [Snort com PFSense](https://www.udemy.com/course/snort-pfsense/) <br>
  2 - [Detecção de Intrusos com AIDE](https://www.udemy.com/course/deteccao-de-intrusos-com-aide/) <br>
 
