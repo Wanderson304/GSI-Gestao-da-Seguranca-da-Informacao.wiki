@@ -3,7 +3,9 @@
 
 **Treinamentos**
 
-[Visão Geral](https://pt.pcisecuritystandards.org/_onelink_/pcisecurity/en2pt/minisite/en/docs/PCI_DSS_v3.pdf) <br>
+1 - [Visão Geral](https://pt.pcisecuritystandards.org/_onelink_/pcisecurity/en2pt/minisite/en/docs/PCI_DSS_v3.pdf) <br>
+2 - [An Introduction to PCI-DSS](https://www.udemy.com/course/an-introduction-to-pci-dss/) <br>
+3 - [Implementación y Cumplimiento del Estándar PCI DSS](https://www.udemy.com/course/implementacion-y-cumplimiento-del-estandar-pci-dss/) <br>
 
 **Artigos**
 
