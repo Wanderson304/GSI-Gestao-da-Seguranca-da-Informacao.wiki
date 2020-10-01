@@ -6,4 +6,5 @@
 
 **Cursos**
 
-[COSO | Gestão de Risco Corporativo](https://www.udemy.com/course/coso-gestao-de-risco-corporativo/) <br>
+1 - [COSO | Gestão de Risco Corporativo](https://www.udemy.com/course/coso-gestao-de-risco-corporativo/) <br>
+2 - [Risk Management for Cybersecurity and IT Managers](https://www.udemy.com/course/risk-management-for-cybersecurity/) <br>
