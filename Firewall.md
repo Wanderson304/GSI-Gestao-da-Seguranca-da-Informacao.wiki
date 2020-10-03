@@ -27,6 +27,11 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  6 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
  7 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
 
+ **Palo Alto** <br>
+ 0 - [Curso sobre Palo Alto Networks](https://www.youtube.com/watch?v=CrrfY59sir4&list=PL2EbCLtbwa4lQ9lDFfGEz5Uba1Z1IO8yy) <br>
+ 0 - [Palo Alto Security Administrator - Part 1 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-network-security-administrator-part-1-edu-210/) <br>
+0 - [Palo Alto Security Administrator - Part 2 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-security-administrator-part-2-pcnsa-edu-210/) <br>
+
   **Sonicwall** <br>
  8 - [Sonicwall training](https://www.udemy.com/course/sonicwall-training/) <br>
 
