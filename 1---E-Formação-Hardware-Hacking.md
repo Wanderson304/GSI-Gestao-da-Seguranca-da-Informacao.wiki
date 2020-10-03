@@ -1,4 +1,4 @@
-**Hardware Hacking**
+**Formação Hardware Hacking**
 
 1 - [𝗔𝗖𝗛𝗛 - 𝗕𝗮𝗱 𝗨𝗦𝗕 - 𝗔𝘁𝗶𝗻𝘆𝟴𝟱 - Aprenda realizar ataques de invasão se passando por um pendrive camuflado](https://acaditi.com.br/curso-hardware-hacking/) <br>
 2 - [𝗔𝗖𝗛𝗛 - 𝗕𝗮𝗱 𝗨𝗦𝗕 - 𝗔𝗧𝗺𝗲𝗴𝗮 𝟯𝟮𝗨𝟰 - Desenvolva scripts aprimorados no processo de Pentest físico.](https://acaditi.com.br/acadi-ti-prime-a-plataforma-online-de-educacao-da-ciberseguranca-set/) <br>
