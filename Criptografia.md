@@ -9,4 +9,13 @@ Criptografia é a prática de codificar e decodificar dados. Quando os dados sã
 [Tipos de criptografias](https://pcworld.com.br/idgnoticia2007-10-040383475254/)<br>
 [Tipos de criptografias 2](https://cryptoid.com.br/valid/41235/
 )<br>
-[Tipos de criptografia: conheça os 10 mais usados e como funciona cada um](https://blog.validcertificadora.com.br/tipos-de-criptografia-conheca-os-10-mais-usados-e-como-funciona-cada-um/) <br>
+[Tipos de criptografia: conheça os 10 mais usados e como funciona cada um](https://blog.validcertificadora.com.br/tipos-de-criptografia-conheca-os-10-mais-usados-e-como-funciona-cada-um/) <br
+
+**Software de Criptografia** 
+
+[Os melhores programas para proteger seu PC com criptografia](https://www.techtudo.com.br/listas/noticia/2015/07/os-melhores-programas-para-proteger-seu-pc-com-criptografia.html) <br>
+[8 ferramentas para criptografar seus arquivos](https://canaltech.com.br/seguranca/8-ferramentas-para-criptografar-seus-arquivos/) <br>
+[Os 10 melhores softwares de criptografia](https://segurisoft.com.br/criptografia/top-10-software-criptografia/) <br>
+
+**Treinamentos**
+
