@@ -29,8 +29,9 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
  **Palo Alto** <br>
  0 - [Curso sobre Palo Alto Networks](https://www.youtube.com/watch?v=CrrfY59sir4&list=PL2EbCLtbwa4lQ9lDFfGEz5Uba1Z1IO8yy) <br>
- 0 - [Palo Alto Security Administrator - Part 1 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-network-security-administrator-part-1-edu-210/) <br>
-0 - [Palo Alto Security Administrator - Part 2 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-security-administrator-part-2-pcnsa-edu-210/) <br>
+ 1 - [Palo Alto Firewalls Configuration By Example - PCNSE Prep](https://www.udemy.com/course/palofirewalls/) <br>
+ 2 - [Palo Alto Security Administrator - Part 1 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-network-security-administrator-part-1-edu-210/) <br>
+3 - [Palo Alto Security Administrator - Part 2 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-security-administrator-part-2-pcnsa-edu-210/) <br>
 
   **Sonicwall** <br>
  8 - [Sonicwall training](https://www.udemy.com/course/sonicwall-training/) <br>
