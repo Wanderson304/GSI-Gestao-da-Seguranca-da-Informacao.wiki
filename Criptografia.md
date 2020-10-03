@@ -9,7 +9,7 @@ Criptografia é a prática de codificar e decodificar dados. Quando os dados sã
 [Tipos de criptografias](https://pcworld.com.br/idgnoticia2007-10-040383475254/)<br>
 [Tipos de criptografias 2](https://cryptoid.com.br/valid/41235/
 )<br>
-[Tipos de criptografia: conheça os 10 mais usados e como funciona cada um](https://blog.validcertificadora.com.br/tipos-de-criptografia-conheca-os-10-mais-usados-e-como-funciona-cada-um/) <br
+[Tipos de criptografia: conheça os 10 mais usados e como funciona cada um](https://blog.validcertificadora.com.br/tipos-de-criptografia-conheca-os-10-mais-usados-e-como-funciona-cada-um/) <br>
 
 **Software de Criptografia** 
 
