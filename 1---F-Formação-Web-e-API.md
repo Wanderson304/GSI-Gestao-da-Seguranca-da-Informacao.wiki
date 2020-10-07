@@ -4,3 +4,4 @@
 2 - [Web Hacking - Técnicas de Invasão em Ambientes Web [Pentest]](https://www.udemy.com/course/web-hacking-tecnicas-de-invasao-em-ambientes-web-pentest/) <br> 
 3 - [Código Seguro](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/3.0-Code-Seguro) <br>
 4 - [Complete guide to OWASP top 10 (2020)](https://www.udemy.com/course/complete-guide-to-owasp-top-10/) <br>
+5 - [OWASP Proactive Controls](https://www.udemy.com/course/owasp-proactive-controls/) <br>
