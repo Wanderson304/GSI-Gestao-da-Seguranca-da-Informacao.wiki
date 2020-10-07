@@ -8,6 +8,11 @@
 
 **Treinamentos**
 
+1 - [Sarbanes-Oxley (SOX) Auditing Standards](https://www.udemy.com/course/sarbanes-oxley-sox-auditing-standards/) <br>
+
+**Outros**
+
+
 1 - [Livros sobre PSI](https://informationshield.com/) <br>
 
 
