@@ -40,6 +40,6 @@
 **Por empresa**
 
 [Microsoft]() <br>
-[Amazon]() <br>
+[Amazon](https://github.com/Wanderson304/GSI-Gestao-Identidade-AWS) <br>
 [CISCO]() <br>
 [Google]() <br>
