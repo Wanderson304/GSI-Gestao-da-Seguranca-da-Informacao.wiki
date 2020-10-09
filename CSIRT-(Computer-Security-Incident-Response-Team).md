@@ -5,4 +5,8 @@
 
 **Treinamentos**
 
+**Outros**
+
+[CERT - Site de resposta a incidente de segurança no Brasil](https://www.cert.br/) <br>
+
 
