@@ -27,6 +27,8 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  6 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
  7 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
 
+[Treinamento Gratuito Fortinet](https://www.fortinet.com/br/training/cybersecurity-professionals?utm_source=pr&amp;utm_campaign=2020-q2-keyword%3Cbr%3E#technical-training) - Até final de 2020 <br>
+
  **Palo Alto** <br>
  0 - [Curso sobre Palo Alto Networks](https://www.youtube.com/watch?v=CrrfY59sir4&list=PL2EbCLtbwa4lQ9lDFfGEz5Uba1Z1IO8yy) <br>
  1 - [Palo Alto Firewalls Configuration By Example - PCNSE Prep](https://www.udemy.com/course/palofirewalls/) <br>
