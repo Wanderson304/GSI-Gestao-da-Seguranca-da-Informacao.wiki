@@ -3,11 +3,11 @@
 
 **Kaspersky** - [site](https://www.eset.com/br/antivirus-corporativo/)
 
-
+1 - [Implementação e Gestão do Kaspersky Endpoint Security for Business](https://www.youtube.com/watch?v=XD_1igh3w4o) <br>
 
 **McAfee** - [site](https://www.eset.com/br/antivirus-corporativo/)
 
-
+1 - [Especialista em Segurança da Informação na Prática - MCafee](https://www.udemy.com/course/it-security-specialist-endpoint-protection/) <br>
 
 **Eset** - [site](https://www.eset.com/br/antivirus-corporativo/)
 
