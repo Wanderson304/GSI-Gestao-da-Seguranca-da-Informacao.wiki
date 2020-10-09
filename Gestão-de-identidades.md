@@ -37,4 +37,9 @@
 
 
 
-**Softwares**
+**Por empresa**
+
+[Microsoft]() <br>
+[Amazon]() <br>
+[CISCO]() <br>
+[Google]() <br>
