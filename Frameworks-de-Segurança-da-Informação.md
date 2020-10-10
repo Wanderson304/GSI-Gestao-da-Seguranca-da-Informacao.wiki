@@ -3,10 +3,12 @@
 
 **Cybersecurity Frameworks**
 
-1- [ISO IEC 27001/ISO 27002]() <br>
-2- [NIST Cybersecurity Framework]() <br>
-3- [IASME Governance]() <br>
-5- [SOC 2]() <br>
+1 - [ISO IEC 27001/ISO 27002]() <br>
+2 - [NIST Cybersecurity Framework](https://www.itgovernanceusa.com/nist) <br>
+3 - [CIS Critical Security Controls]() <br>
+4 - [IASME Governance]() <br>
+5 - [SOC 2]() <br>
+6 - [PCI DSS](https://www.itgovernanceusa.com/pci_dss) <br>
 
 **Artigos**
 
