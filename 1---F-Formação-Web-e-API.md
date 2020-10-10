@@ -5,3 +5,4 @@
 3 - [Código Seguro](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/3.0-Code-Seguro) <br>
 4 - [Complete guide to OWASP top 10 (2020)](https://www.udemy.com/course/complete-guide-to-owasp-top-10/) <br>
 5 - [OWASP Proactive Controls](https://www.udemy.com/course/owasp-proactive-controls/) <br>
+6 - [Ethical Hacking With Python, JavaScript and Kali Linux](https://www.udemy.com/course/ethical-hacking-with-python-javascript-and-kali-linux/) <br>
