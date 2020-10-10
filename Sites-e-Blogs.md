@@ -15,4 +15,5 @@
 [Banco CN](http://www.bancocn.com/) - Site ara teste de invasão<br>
 [Laboratório Hacker](http://laboratoriohacker.com.br/) - Site ara teste de invasão<br>
 [starti](https://blog.starti.com.br/) - Artigos <br>
+[Cyberexperts](https://cyberexperts.com/category/cyber-security-careers/) - Noticias, carreira e dicas <br> 
 
