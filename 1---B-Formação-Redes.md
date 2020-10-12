@@ -3,5 +3,6 @@
 1.0 - [Testes de Invasão a Redes](https://www.udemy.com/course/curso-de-pentest-testes-de-invasao-a-redes/) <br>
 2.0 - [Ethical Hacking - Invasão de Sistemas (System Hacking)](https://www.udemy.com/course/hacker-invasao-de-sistemas-system-hacking/) <br>
 3.0 - [Curso de Pentest - Testes de Invasão a Redes](https://www.udemy.com/course/curso-de-pentest-testes-de-invasao-a-redes/) <br>
-4.0 - [NMAP e WIRESHARK para Segurança da Informação](https://www.udemy.com/course/nmap-e-wireshark/) <br>
-5.0 - [Network & Infrastructure - Hacking and Penetration Testing](https://www.udemy.com/course/network-infrastructure-hacking/) <br>
+4.0 - [Nmap - Scanners de redes do básico ao avançado](https://www.udemy.com/course/nmap-scanners-de-redes-do-basico-ao-avancado/) <br>
+5.0 - [NMAP e WIRESHARK para Segurança da Informação](https://www.udemy.com/course/nmap-e-wireshark/) <br>
+6.0 - [Network & Infrastructure - Hacking and Penetration Testing](https://www.udemy.com/course/network-infrastructure-hacking/) <br>
