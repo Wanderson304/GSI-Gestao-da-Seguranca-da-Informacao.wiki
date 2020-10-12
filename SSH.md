@@ -5,3 +5,7 @@
 **Treinamentos**
 
 [SSH > Secure Shell - De cero a experto](https://www.udemy.com/course/ssh-secure-shell-de-cero-a-experto/) <br>
+
+**Outros** <br>
+
+[ssh.com](https://www.ssh.com/) <br>
