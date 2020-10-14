@@ -6,3 +6,6 @@
 4.0 - [Nmap - Scanners de redes do básico ao avançado](https://www.udemy.com/course/nmap-scanners-de-redes-do-basico-ao-avancado/) <br>
 5.0 - [NMAP e WIRESHARK para Segurança da Informação](https://www.udemy.com/course/nmap-e-wireshark/) <br>
 6.0 - [Network & Infrastructure - Hacking and Penetration Testing](https://www.udemy.com/course/network-infrastructure-hacking/) <br>
+
+
+[Vinculada a Redes - Livros](https://github.com/Wanderson304/GSTI-Redes/wiki/Livros) <br>
