@@ -36,6 +36,9 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 3 - [Palo Alto Security Administrator - Part 2 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-security-administrator-part-2-pcnsa-edu-210/) <br>
 
   **Sonicwall** <br>
+ 
+ [Escola de treinamento](https://www.softsell.com.br/) <br>
+ 
  0 - [Basic Sonicwall](https://pt.slideshare.net/leocostaost?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview) <br>
  1 - [Sonicwall training](https://www.udemy.com/course/sonicwall-training/) <br>
 
