@@ -12,7 +12,7 @@
 
 **Livros**
 
-[0 - Políticas e Normas para a Segurança da Informação - Autor Edison Fontes <br>
+[0 - Políticas e Normas para a Segurança da Informação - Autor Edison Fontes](https://www.scribd.com/book/436286153/Politicas-e-Normas-para-a-Seguranca-da-Informacao) <br>
 [1 - Política de Segurança da Informação - Fernando Nicolau Freitas Ferreira](https://www.extra.com.br/livro-politica-de-seguranca-da-informacao-fernando-nicolau-freitas-ferreira/p/143976) <br>
 [1 - PSI IFMA - Veja em seus arquivos]() <br>
 [2 - Boas praticas de segurança da informação - Veja em seus arquivos]() <br>
