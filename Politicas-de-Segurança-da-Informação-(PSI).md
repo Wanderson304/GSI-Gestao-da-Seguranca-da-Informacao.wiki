@@ -5,6 +5,7 @@
 1 - [Como criar uma boa política de segurança da informação?](https://blog.athenasecurity.com.br/politica-de-seguranca/) <br>
 2 - [Confira o guia completo da segurança de rede empresarial](https://www.meupositivo.com.br/panoramapositivo/seguranca-de-rede-empresarial/) <br>
 3 - [Política de Segurança da Informação: como montar na sua empresa](https://intranett.com.br/blog/politica-de-seguranca-da-informacao/) <br>
+4 - [Framework de Politicas de Segurança da Informação a chave do sucesso !](https://www.neotel.com.br/blog/2020/01/24/framework-de-politicas-de-seguranca-da-informacao-a-chave-do-sucesso/) <br>
 
 **Treinamentos**
 
