@@ -16,6 +16,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  1 - [PFSense: Solução completa de firewall](https://www.udemy.com/course/firewall-pfsense/) <br>
  2 - [Firewall - pfSense Completo ](https://www.udemy.com/course/curso-firewall-pfsense/) <br>
  3 - [Aprenda o Firewall pfSense do zero ao avançado!](https://www.udemy.com/course/aprenda-o-firewall-pfsense-do-zero-ao-avancado/)<br>
+ 4 - [PFSense - Pacotes adicionais](https://www.udemy.com/course/pfsense-pacotes-adicionais/) <br>
  
  **Iptables** <br>
  3.1 - [Iptables - O Firewall do Linux](https://www.udemy.com/course/iptables-o-firewall-do-linux/) <br>
@@ -23,6 +24,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  4.1 - [Internet Webfilter com NxFilter e DNS](https://www.udemy.com/course/internet-webfilter-com-nxfilter-e-dns/) <br>
 
  **Fortigate** <br>
+ 5 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) <br>
  5 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) <br>
  6 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
  7 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
