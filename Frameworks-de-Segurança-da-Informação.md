@@ -13,3 +13,6 @@
 **Artigos**
 
 [23 Top Cybersecurity Frameworks](https://cyberexperts.com/cybersecurity-frameworks/) <br>
+[Estrutura de segurança
+cibernética (CSF) do
+NIST](https://d1.awsstatic.com/whitepapers/pt_BR/Compliance/NIST_Cybersecurity_Framework_CSF.pdf) <br>
