@@ -13,6 +13,7 @@ Criptografia é a prática de codificar e decodificar dados. Quando os dados sã
 
 **Software de Criptografia** 
 
+[ABI Coder](https://www.adamberent.com/home/abicoder/) <br>
 [Os melhores programas para proteger seu PC com criptografia](https://www.techtudo.com.br/listas/noticia/2015/07/os-melhores-programas-para-proteger-seu-pc-com-criptografia.html) <br>
 [8 ferramentas para criptografar seus arquivos](https://canaltech.com.br/seguranca/8-ferramentas-para-criptografar-seus-arquivos/) <br>
 [Os 10 melhores softwares de criptografia](https://segurisoft.com.br/criptografia/top-10-software-criptografia/) <br>
