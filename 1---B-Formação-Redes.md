@@ -9,3 +9,7 @@
 
 
 [Vinculada a Redes - Livros](https://github.com/Wanderson304/GSTI-Redes/wiki/Livros) <br>
+
+**Outros**
+
+[TCPscript](http://www.tcpcrypt.org/) - Criptografia de rede <br>
