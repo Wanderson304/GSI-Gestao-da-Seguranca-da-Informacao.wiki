@@ -24,7 +24,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  4.1 - [Internet Webfilter com NxFilter e DNS](https://www.udemy.com/course/internet-webfilter-com-nxfilter-e-dns/) <br>
 
  **Fortigate** <br>
- 5.0 [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) <br>
+ 5.0 - [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) <br>
  5.0 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) <br>
  5.0 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) <br>
  6 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
