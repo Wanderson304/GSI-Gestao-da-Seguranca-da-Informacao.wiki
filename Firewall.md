@@ -27,8 +27,8 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
  **Fortigate**<br>
  5.0 - [BOOTCAMP Fortinet](http://scansource.eadbox.com/courses) - OK<br> 
+ 5.0 - [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) - Aula 1 - 12:00 <br>
  5.0 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) <br>
- 5.0 - [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) <br>
  5.0 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) <br>
  6 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
  7 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
