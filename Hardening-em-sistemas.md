@@ -1,3 +1,0 @@
-
-**Hardening em sistemas**
-
