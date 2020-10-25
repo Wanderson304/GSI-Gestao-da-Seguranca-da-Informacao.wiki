@@ -1,7 +1,13 @@
-
 **Gestão de continuidade de negócios (GCN)**
 
-PCN - Plano de continuidade de negocio.
+
+
+**PCN - Plano de continuidade de negocio**
+
+[O que é Plano de continuidade de negocio ](https://gestaodesegurancaprivada.com.br/plano-de-continuidade-de-negocios/) <br>
+[O plano de continuidade de negócios garante o funcionamento das empresas em emergências](https://www.venki.com.br/blog/plano-de-continuidade-de-negocios/) <br>
+[Guia continuidade negocios](http://www.abrapp.org.br/GuiasManuais/guia_continuidade_negocios.pdf) <br>
+[Modelos de plano de continuidade de negócios](https://safetyculture.com/pt-br/listas-de-verificacao/plano-de-continuidade-de-negocios/) <br>
 
 **Normas e Padrões**
 
