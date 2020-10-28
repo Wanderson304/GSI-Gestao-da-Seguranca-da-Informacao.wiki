@@ -18,3 +18,6 @@
 [1 - PSI IFMA - Veja em seus arquivos]() <br>
 [2 - Boas praticas de segurança da informação - Veja em seus arquivos]() <br>
 
+**Exemplos e modelo**
+
+[Exemplo-de-politica-da-seguranca-da-informacao](https://www.portalgsti.com.br/2011/06/exemplo-de-politica-da-seguranca-da-informacao.html)
