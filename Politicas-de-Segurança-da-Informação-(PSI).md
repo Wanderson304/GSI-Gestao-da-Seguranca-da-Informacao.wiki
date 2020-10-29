@@ -21,3 +21,6 @@
 **Exemplos e modelo**
 
 [Exemplo-de-politica-da-seguranca-da-informacao](https://www.portalgsti.com.br/2011/06/exemplo-de-politica-da-seguranca-da-informacao.html)
+
+**Implantação**
+
