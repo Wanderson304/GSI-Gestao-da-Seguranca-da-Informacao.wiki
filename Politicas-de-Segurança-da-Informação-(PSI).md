@@ -6,6 +6,7 @@
 2 - [Confira o guia completo da segurança de rede empresarial](https://www.meupositivo.com.br/panoramapositivo/seguranca-de-rede-empresarial/) <br>
 3 - [Política de Segurança da Informação: como montar na sua empresa](https://intranett.com.br/blog/politica-de-seguranca-da-informacao/) <br>
 4 - [Framework de Politicas de Segurança da Informação a chave do sucesso !](https://www.neotel.com.br/blog/2020/01/24/framework-de-politicas-de-seguranca-da-informacao-a-chave-do-sucesso/) <br>
+5 - [Tudo que você precisa saber para implementar uma gestão eficaz de segurança do trabalho na sua empresa](https://conect.online/blog/tudo-que-voce-precisa-saber-para-implementar-uma-gestao-eficaz-de-seguranca-do-trabalho-na-sua-empresa/) <br>
 
 **Treinamentos**
 
@@ -21,6 +22,7 @@
 **Exemplos e modelo**
 
 [Exemplo-de-politica-da-seguranca-da-informacao](https://www.portalgsti.com.br/2011/06/exemplo-de-politica-da-seguranca-da-informacao.html)
+[Exemplo de diretrizes e politicas da informação](http://www2.ebserh.gov.br/documents/16824/4506404/Pol%C3%ADtica+de+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o+do+HU-UFPI.pdf/07538355-128d-4f76-ab6f-d89067bf690b) <br>
 
 **Implantação**
 
