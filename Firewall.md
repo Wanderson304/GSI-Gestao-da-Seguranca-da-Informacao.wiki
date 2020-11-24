@@ -34,6 +34,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  7.0 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) <br>
  8.0 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
  9.0 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
+[PN IPSEC FORTIGATE - Configuración básica VPN IPSEC SITE to SITE con FORTIGATE](https://www.youtube.com/watch?v=aNaQrWIZgp0) <br>
 
 **Outros**
 
