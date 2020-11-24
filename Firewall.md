@@ -34,13 +34,14 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  7.0 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) <br>
  8.0 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
  9.0 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
-[PN IPSEC FORTIGATE - Configuración básica VPN IPSEC SITE to SITE con FORTIGATE](https://www.youtube.com/watch?v=aNaQrWIZgp0) <br>
 
 **Outros**
 
 [Fortinet Fortigate Firewall](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) <br>
 [Treinamento Gratuito Fortinet](https://www.fortinet.com/br/training/cybersecurity-professionals?utm_source=pr&amp;utm_campaign=2020-q2-keyword%3Cbr%3E#technical-training) - Até final de 2020 <br>
 [VPN IPSec como configurar uma VPN IPSec no seu firewall Fortinet Fortigate](https://fortifirewall.com.br/Blog/Vpn-Ipsec-Como-Configurar-Uma-Vpn-Ipsec-No-Seu-Firewall-Fortinet-Fortigate/b/24/) <br>
+[PN IPSEC FORTIGATE - Configuración básica VPN IPSEC SITE to SITE con FORTIGATE](https://www.youtube.com/watch?v=aNaQrWIZgp0) <br>
+
 
  **Palo Alto** <br>
  0 - [Curso sobre Palo Alto Networks](https://www.youtube.com/watch?v=CrrfY59sir4&list=PL2EbCLtbwa4lQ9lDFfGEz5Uba1Z1IO8yy) <br>
