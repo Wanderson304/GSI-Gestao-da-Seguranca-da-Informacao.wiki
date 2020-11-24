@@ -12,12 +12,15 @@
 
 [Soluções de gerenciamento de identidade e acesso Azure Active Directory](https://www.microsoft.com/pt-br/security/technology/identity-access-management) <br>
 [IAM (Gerenciamento de identidade e de acesso)](https://azure.microsoft.com/pt-br/product-categories/identity/) <br>
+[Configuração do single sign-on usando Active Directory com ADFS e SAML](https://support.zendesk.com/hc/pt-br/articles/203663886-Configura%C3%A7%C3%A3o-do-single-sign-on-usando-Active-Directory-com-ADFS-e-SAML) <br>
+[Configurando a Autenticação SSO (Single Sign-On) no RDS do Windows Server](https://tiparaleigo.wordpress.com/2019/02/06/configurando-a-autenticacao-sso-single-sign-on-no-rds-do-windows-server/) <br>
 
 [Home](https://github.com/Wanderson304/GSI-Microsoft-Identity-Manager/wiki/Documenta%C3%A7%C3%A3o) <br>
 
 **Tópicos Linux** 
 
 [7.7. Gestão de Identidade (tradução automática)](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/8/html/8.0_release_notes/identity_management_2) <br>
+[Aprenda a Gerenciar Diretórios com openLDAP em Linux](https://www.udemy.com/course/linux-openldap/) <br>
 
 
 **Tópicos Gerais**
