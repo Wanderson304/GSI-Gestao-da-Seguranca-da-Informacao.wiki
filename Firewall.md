@@ -39,11 +39,13 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
 [Fortinet Fortigate Firewall](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) <br>
 [Treinamento Gratuito Fortinet](https://www.fortinet.com/br/training/cybersecurity-professionals?utm_source=pr&amp;utm_campaign=2020-q2-keyword%3Cbr%3E#technical-training) - Até final de 2020 <br>
+[VPN IPSec como configurar uma VPN IPSec no seu firewall Fortinet Fortigate](https://fortifirewall.com.br/Blog/Vpn-Ipsec-Como-Configurar-Uma-Vpn-Ipsec-No-Seu-Firewall-Fortinet-Fortigate/b/24/) <br>
 
  **Palo Alto** <br>
  0 - [Curso sobre Palo Alto Networks](https://www.youtube.com/watch?v=CrrfY59sir4&list=PL2EbCLtbwa4lQ9lDFfGEz5Uba1Z1IO8yy) <br>
  1 - [Palo Alto Firewalls Configuration By Example - PCNSE Prep](https://www.udemy.com/course/palofirewalls/) <br>
  2 - [Palo Alto Security Administrator - Part 1 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-network-security-administrator-part-1-edu-210/) <br>
+
 3 - [Palo Alto Security Administrator - Part 2 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-security-administrator-part-2-pcnsa-edu-210/) <br>
 
   **Sonicwall** <br>
