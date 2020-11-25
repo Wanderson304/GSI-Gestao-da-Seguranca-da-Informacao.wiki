@@ -1,0 +1,14 @@
+**Certificados SSL**
+
+**SSL** - significa Secure Sockets Layer, uma tecnologia global de segurança padrão que permite a comunicação criptografada entre um navegador da Internet e um servidor da web. ... Para criar essa conexão segura, um certificado SSL (também conhecido como "certificado digital") é instalado em um servidor da web.
+
+**Treinamentos**
+
+1 - [SSL Complete Guide 2020: HTTP to HTTPS](https://www.udemy.com/course/ssl-complete-guide/) <br>
+2 - [Certificado SSL WordPress: de HTTP a HTTPS para siempre](https://www.udemy.com/course/certificado-ssl-wordpress-http-https-gratis-certificadossl/) <br> 
+
+**Outros**
+
+[O Que é SSL e Como Instalar no Seu Site](https://www.weblink.com.br/blog/o-que-e-ssl-como-instalar) <br>
+[INSTALANDO E CONFIGURANDO O SSL NO WORDPRESS](https://www.mirago.com.br/instalando-e-configurando-o-ssl-no-wordpress/) <br>
+[Automatizando a geração de certificados SSL locais para ambientes de desenvolvimento](https://www.treinaweb.com.br/blog/automatizando-a-geracao-de-certificados-ssl-locais-para-ambientes-de-desenvolvimento/) <br>
