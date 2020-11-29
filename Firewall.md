@@ -41,7 +41,10 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [Treinamento Gratuito Fortinet](https://www.fortinet.com/br/training/cybersecurity-professionals?utm_source=pr&amp;utm_campaign=2020-q2-keyword%3Cbr%3E#technical-training) - Até final de 2020 <br>
 [VPN IPSec como configurar uma VPN IPSec no seu firewall Fortinet Fortigate](https://fortifirewall.com.br/Blog/Vpn-Ipsec-Como-Configurar-Uma-Vpn-Ipsec-No-Seu-Firewall-Fortinet-Fortigate/b/24/) <br>
 [How to setup site to site VPN Fortigate firewall, Ipsec tunnel](https://www.youtube.com/watch?v=a5VTYPADZgU) <br>
-
+[VPN IPSEC Site to Site entre pfSense e Fortigate](https://www.youtube.com/watch?v=8kb7TTtFpZ4) <br>
+[FortiGate to FortiGate IPSEC Configuration (FortiOS 6.4.0)](https://www.youtube.com/watch?v=zpGxmyRmN-g&t=338s) <br>
+[Simple Remote Access IPSec Tunnel](https://www.youtube.com/watch?v=BCNsFFfjSPI&t=25s) <br>
+[Redington & Fortinet-FortiGate IPsec VPN:Site-to-Site &Client-to-Site Webinar Session-1st April 2020](https://www.youtube.com/watch?v=LQKBtIlAjNo) <br>
 
  **Palo Alto** <br>
  0 - [Curso sobre Palo Alto Networks](https://www.youtube.com/watch?v=CrrfY59sir4&list=PL2EbCLtbwa4lQ9lDFfGEz5Uba1Z1IO8yy) <br>
