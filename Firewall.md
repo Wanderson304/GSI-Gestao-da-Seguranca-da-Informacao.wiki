@@ -50,7 +50,20 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [[Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) <br>
 [Remote Access IPsec VPN on FortiGate using FortiClient | I Create a VPN Tunnel to my Home Network](https://www.youtube.com/watch?v=JEicNM5b9xo) <br>
 
+**Troubleshooting**
+
+[How to Troubleshooting #FortiGate IPSec VPN - Advanced skills](https://www.youtube.com/watch?v=ic2iTx-bDYc) <br>
+[FortiGate VPN Troubleshooting](https://www.youtube.com/watch?v=02OrOjLatV0) <br>
+[FortiGate IPSEC tunnel monitoring](https://www.youtube.com/watch?v=DS8GVhcrnRk) <br>
+[Fortigate Firewall Troubleshooting : Become Expert in 30 minutes.](https://www.youtube.com/watch?v=rDlhMJ9EKkE) <br>
+[Removing VPN tunnels, creating partial redundant VPN on FortiGate 6.2 using Link Health Monitors.](https://www.youtube.com/watch?v=h0iAjNopXyQ) <br>
+[037 IPsec Verification Troubleshooting](https://www.youtube.com/watch?v=v-DeG_LOu7c) <br>
+[Implementing and Troubleshooting Site-to-Site VPN](https://www.youtube.com/watch?v=FS2QiueP4uA) <br>
+[Lecture 18: AWS | Setup Site-to-Site VPN Connection](https://www.youtube.com/watch?v=TqZ2cRX4hys) <br>
+
+
  **Palo Alto** <br>
+
  0 - [Curso sobre Palo Alto Networks](https://www.youtube.com/watch?v=CrrfY59sir4&list=PL2EbCLtbwa4lQ9lDFfGEz5Uba1Z1IO8yy) <br>
  1 - [Palo Alto Firewalls Configuration By Example - PCNSE Prep](https://www.udemy.com/course/palofirewalls/) <br>
  2 - [Palo Alto Security Administrator - Part 1 PCNSA (EDU-210)](https://www.udemy.com/course/palo-alto-network-security-administrator-part-1-edu-210/) <br>
