@@ -50,7 +50,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [[Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) <br>
 [Remote Access IPsec VPN on FortiGate using FortiClient | I Create a VPN Tunnel to my Home Network](https://www.youtube.com/watch?v=JEicNM5b9xo) <br>
 
-**Troubleshooting**
+**Troubleshooting - FortiGate IPSec VPN**
 
 [How to Troubleshooting #FortiGate IPSec VPN - Advanced skills](https://www.youtube.com/watch?v=ic2iTx-bDYc) <br>
 [FortiGate VPN Troubleshooting](https://www.youtube.com/watch?v=02OrOjLatV0) <br>
