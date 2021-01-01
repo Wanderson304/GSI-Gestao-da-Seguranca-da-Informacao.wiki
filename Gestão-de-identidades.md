@@ -5,8 +5,8 @@
 
 **Tópicos Gerais**
 
-[O que é Sing-On**](https://www.e-trust.com.br/o-que-e-sso-ou-single-sign-on/) - [Prática](https://docs.microsoft.com/pt-br/azure/active-directory/manage-apps/add-application-portal-setup-sso) <br>
-[O que é SAML](https://blog.varonis.com.br/o-que-e-saml-e-como-funciona/) <br>
+[O que é Sing-On**](https://www.e-trust.com.br/o-que-e-sso-ou-single-sign-on/) - [Prática](https://docs.microsoft.com/pt-br/azure/active-directory/manage-apps/add-application-portal-setup-sso) <br> 
+[O que é SAML](https://blog.varonis.com.br/o-que-e-saml-e-como-funciona/) - [Prática](https://docs.microsoft.com/pt-br/azure/active-directory-domain-services/tutorial-configure-ldaps)  <br>
 [O que é LDAP**](https://www.youtube.com/watch?v=zQWuMaV4GHw) - [Prática](https://docs.microsoft.com/pt-br/azure/active-directory-domain-services/tutorial-configure-ldaps)  <br>
 
 [Doc Login único Microsoft](https://docs.microsoft.com/pt-br/azure/active-directory/manage-apps/plan-sso-deployment) - **Muito importante**<br>
