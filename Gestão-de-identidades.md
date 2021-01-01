@@ -11,6 +11,13 @@
 6 - [Identity & Access Management :OIM Implementation](https://www.udemy.com/course/learn-how-to-implement-oim-project-from-scratch/) <br>
 
 
+**Tópicos Gerais**
+
+[O que é LDAP**](https://www.youtube.com/watch?v=zQWuMaV4GHw) <br>
+[O que é Sing-On**](https://www.e-trust.com.br/o-que-e-sso-ou-single-sign-on/) <br>
+[O que é SAML](https://blog.varonis.com.br/o-que-e-saml-e-como-funciona/) <br>
+
+[Google e Hyperledger lançam soluções de gerenciamento de identidade online](https://computerworld.com.br/2019/04/17/google-e-hyperledger-lancam-solucoes-de-gerenciamento-de-identidade-online/) <br>
 
 **Artigos**
 
@@ -32,11 +39,6 @@
 
 [7.7. Gestão de Identidade (tradução automática)](https://access.redhat.com/documentation/pt-br/red_hat_enterprise_linux/8/html/8.0_release_notes/identity_management_2) <br>
 [Aprenda a Gerenciar Diretórios com openLDAP em Linux](https://www.udemy.com/course/linux-openldap/) <br>
-
-
-**Tópicos Gerais**
-
-[Google e Hyperledger lançam soluções de gerenciamento de identidade online](https://computerworld.com.br/2019/04/17/google-e-hyperledger-lancam-solucoes-de-gerenciamento-de-identidade-online/) <br>
 
 **Por empresa**
 
