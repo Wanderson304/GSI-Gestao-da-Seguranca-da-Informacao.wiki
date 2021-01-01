@@ -10,7 +10,8 @@
 [O que é SAML](https://blog.varonis.com.br/o-que-e-saml-e-como-funciona/) <br>
 
 [Doc Login único Microsoft](https://docs.microsoft.com/pt-br/azure/active-directory/manage-apps/plan-sso-deployment) - **Muito importante**<br>
-**Cursos**
+
+**Cursos** 
 
 1 - [Identity & Access Management-Learn LDAP, SAML, OAuth, OPENID](https://www.udemy.com/course/identity-access-management-learn-oauth-openidsaml-ldap/) <br>
 2 - [FreeIPA - IdM , Identity Management](https://www.udemy.com/course/master-freeipa-idm/) <br>
