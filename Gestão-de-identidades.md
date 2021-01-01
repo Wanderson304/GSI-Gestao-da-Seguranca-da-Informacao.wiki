@@ -17,8 +17,6 @@
 [O que é Sing-On**](https://www.e-trust.com.br/o-que-e-sso-ou-single-sign-on/) <br>
 [O que é SAML](https://blog.varonis.com.br/o-que-e-saml-e-como-funciona/) <br>
 
-[Google e Hyperledger lançam soluções de gerenciamento de identidade online](https://computerworld.com.br/2019/04/17/google-e-hyperledger-lancam-solucoes-de-gerenciamento-de-identidade-online/) <br>
-
 **Artigos**
 
 1 - [Entenda o que é a gestão de identidade e acesso e saiba como implantar na sua empresa](https://www.mxm.com.br/blog/entenda-o-que-e-gestao-de-identidade-e-acesso-e-saiba-como-implantar-na-sua-empresa/) <br>
