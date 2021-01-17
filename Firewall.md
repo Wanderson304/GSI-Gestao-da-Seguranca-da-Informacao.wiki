@@ -50,7 +50,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [Simple Remote Access IPSec Tunnel](https://www.youtube.com/watch?v=BCNsFFfjSPI&t=25s) <br>
 [Redington & Fortinet-FortiGate IPsec VPN:Site-to-Site &Client-to-Site Webinar Session-1st April 2020](https://www.youtube.com/watch?v=LQKBtIlAjNo) <br>
 
-[[Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) <br>
+[Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) <br>
 [Remote Access IPsec VPN on FortiGate using FortiClient | I Create a VPN Tunnel to my Home Network](https://www.youtube.com/watch?v=JEicNM5b9xo) <br>
 
 **Troubleshooting - FortiGate IPSec VPN**
