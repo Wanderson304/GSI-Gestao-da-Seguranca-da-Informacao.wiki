@@ -49,9 +49,16 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [FortiGate to FortiGate IPSEC Configuration (FortiOS 6.4.0)](https://www.youtube.com/watch?v=zpGxmyRmN-g&t=338s) <br>
 [Simple Remote Access IPSec Tunnel](https://www.youtube.com/watch?v=BCNsFFfjSPI&t=25s) <br>
 [Redington & Fortinet-FortiGate IPsec VPN:Site-to-Site &Client-to-Site Webinar Session-1st April 2020](https://www.youtube.com/watch?v=LQKBtIlAjNo) <br>
+[Creating Redundant Site-to-Site VPN Tunnels on FortiGate 6.2](https://www.youtube.com/watch?v=KUxhQaOwQuQ) <br>
 
 [Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) <br>
 [Remote Access IPsec VPN on FortiGate using FortiClient | I Create a VPN Tunnel to my Home Network](https://www.youtube.com/watch?v=JEicNM5b9xo) <br>
+
+**VPN com outros fabricantes**
+
+[FortiGate on AWS Set-up Tutorial | Cloud Security for AWS](https://www.youtube.com/watch?v=k5iXa2CYxpA) <br>
+[AWS - VPN IPsec entre AWS y red On Premise con Firewall pfSense](https://www.youtube.com/watch?v=TOAdW5EoJxs) <br>
+[Fortigate IPSEC VPN with CISCO ASA, VDOM, AWS Snapshot, Packet Capture](https://www.youtube.com/watch?v=npidsTw4utE) <br>
 
 **Troubleshooting - FortiGate IPSec VPN**
 
@@ -64,6 +71,10 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [Implementing and Troubleshooting Site-to-Site VPN](https://www.youtube.com/watch?v=FS2QiueP4uA) <br>
 [Lecture 18: AWS | Setup Site-to-Site VPN Connection](https://www.youtube.com/watch?v=TqZ2cRX4hys) <br>
 
+**Fortigate Virtual**
+
+[Fortigate AWS Pratical Example](https://www.youtube.com/watch?v=lknEee93E94) <br>
+[AWS Standalone Fortigate deployment](https://www.youtube.com/watch?v=1F1TCIw4XyM) <br>
 
  **Palo Alto** <br>
 
