@@ -44,6 +44,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [Fortinet Fortigate Firewall](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) <br>
 [Treinamento Gratuito Fortinet](https://www.fortinet.com/br/training/cybersecurity-professionals?utm_source=pr&amp;utm_campaign=2020-q2-keyword%3Cbr%3E#technical-training) - Até final de 2020 <br>
 [Fortigate AWS Pratical Example](https://www.youtube.com/watch?v=lknEee93E94) <br>
+[VPN Site to Site con Fortigate](https://www.youtube.com/watch?v=LI92hlhRorY&t=17s) <br>
 [VPN IPSec como configurar uma VPN IPSec no seu firewall Fortinet Fortigate](https://fortifirewall.com.br/Blog/Vpn-Ipsec-Como-Configurar-Uma-Vpn-Ipsec-No-Seu-Firewall-Fortinet-Fortigate/b/24/) <br>
 [How to setup site to site VPN Fortigate firewall, Ipsec tunnel](https://www.youtube.com/watch?v=a5VTYPADZgU) <br>
 [VPN IPSEC Site to Site entre pfSense e Fortigate](https://www.youtube.com/watch?v=8kb7TTtFpZ4) <br>
