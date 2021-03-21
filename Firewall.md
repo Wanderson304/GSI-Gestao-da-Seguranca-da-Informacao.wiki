@@ -15,12 +15,14 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 **Treinamentos**
 
  **PFSense** <br>
+
  1 - [PFSense: Solução completa de firewall](https://www.udemy.com/course/firewall-pfsense/) <br>
  2 - [Firewall - pfSense Completo ](https://www.udemy.com/course/curso-firewall-pfsense/) <br>
  3 - [Aprenda o Firewall pfSense do zero ao avançado!](https://www.udemy.com/course/aprenda-o-firewall-pfsense-do-zero-ao-avancado/)<br>
  4 - [PFSense - Pacotes adicionais](https://www.udemy.com/course/pfsense-pacotes-adicionais/) <br>
  
  **Iptables** <br>
+
  3.1 - [Iptables - O Firewall do Linux](https://www.udemy.com/course/iptables-o-firewall-do-linux/) <br>
  4.0 - [Implementando Firewall Linux com IPTables - Netfilter](https://www.udemy.com/course/implementando-firewall-linux-com-iptables-netfilter/) <br> 
  4.1 - [Internet Webfilter com NxFilter e DNS](https://www.udemy.com/course/internet-webfilter-com-nxfilter-e-dns/) <br>
@@ -55,6 +57,11 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
 [Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) <br>
 [Remote Access IPsec VPN on FortiGate using FortiClient | I Create a VPN Tunnel to my Home Network](https://www.youtube.com/watch?v=JEicNM5b9xo) <br>
+
+[Static Nat In Fortinet Fortigate Firewall FortiOs 6.0 or 6.2](https://www.youtube.com/watch?v=qw2XmBwqKaU) <br>
+[3. Destination NAT or VIP using Policy NAT](https://www.youtube.com/watch?v=Dv6fdYN1pg4) <br>
+[19 - FORTINET FIREWALL FORTIGATE - DNAT - Virtual IP](https://www.youtube.com/watch?v=mCK7tXtbacA) <br>
+[1 NAT Review on FortiGate 6 0 and Enabling Central NAT](https://www.youtube.com/watch?v=mzZ_7c6kWPU) <br>
 
 **VPN com outros fabricantes**
 
