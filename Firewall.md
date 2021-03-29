@@ -45,6 +45,12 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
 [Fortinet Fortigate Firewall](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) <br>
 [Treinamento Gratuito Fortinet](https://www.fortinet.com/br/training/cybersecurity-professionals?utm_source=pr&amp;utm_campaign=2020-q2-keyword%3Cbr%3E#technical-training) - Até final de 2020 <br>
+
+[Como configurar uma VPN IPsec no Fortigate, permitindo acesso ao cliente em Home Office via SSL VPN](https://www.youtube.com/watch?v=xuc1jft0EXs) - OK <br>
+[Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) <br>
+[Fortinet Fortigate VPN Parte 2](https://www.youtube.com/watch?v=x33u9p3sh4k&t=197s) <br>
+[Fortinet Fortigate VPN Parte 3](https://www.youtube.com/watch?v=8MHppk0rrrQ) <br>
+
 [Fortigate AWS Pratical Example](https://www.youtube.com/watch?v=lknEee93E94) <br>
 [VPN Site to Site con Fortigate](https://www.youtube.com/watch?v=LI92hlhRorY&t=17s) <br>
 [VPN IPSec como configurar uma VPN IPSec no seu firewall Fortinet Fortigate](https://fortifirewall.com.br/Blog/Vpn-Ipsec-Como-Configurar-Uma-Vpn-Ipsec-No-Seu-Firewall-Fortinet-Fortigate/b/24/) <br>
@@ -54,8 +60,6 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [Simple Remote Access IPSec Tunnel](https://www.youtube.com/watch?v=BCNsFFfjSPI&t=25s) <br>
 [Redington & Fortinet-FortiGate IPsec VPN:Site-to-Site &Client-to-Site Webinar Session-1st April 2020](https://www.youtube.com/watch?v=LQKBtIlAjNo) <br>
 [Creating Redundant Site-to-Site VPN Tunnels on FortiGate 6.2](https://www.youtube.com/watch?v=KUxhQaOwQuQ) <br>
-
-[Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) <br>
 [Remote Access IPsec VPN on FortiGate using FortiClient | I Create a VPN Tunnel to my Home Network](https://www.youtube.com/watch?v=JEicNM5b9xo) <br>
 
 [Static Nat In Fortinet Fortigate Firewall FortiOs 6.0 or 6.2](https://www.youtube.com/watch?v=qw2XmBwqKaU) <br>
