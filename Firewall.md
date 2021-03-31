@@ -47,9 +47,9 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 [Treinamento Gratuito Fortinet](https://www.fortinet.com/br/training/cybersecurity-professionals?utm_source=pr&amp;utm_campaign=2020-q2-keyword%3Cbr%3E#technical-training) - Até final de 2020 <br>
 
 [Como configurar uma VPN IPsec no Fortigate, permitindo acesso ao cliente em Home Office via SSL VPN](https://www.youtube.com/watch?v=xuc1jft0EXs) - OK<br>
-[Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) <br>
-[Fortinet Fortigate VPN Parte 2](https://www.youtube.com/watch?v=x33u9p3sh4k&t=197s) <br>
-[Fortinet Fortigate VPN Parte 3](https://www.youtube.com/watch?v=8MHppk0rrrQ) <br>
+[Fortinet Fortigate VPN Parte 1](https://www.youtube.com/watch?v=_DQ8KStxdPk) - OK <br>
+[Fortinet Fortigate VPN Parte 2](https://www.youtube.com/watch?v=x33u9p3sh4k&t=197s) - OK <br>
+[Fortinet Fortigate VPN Parte 3](https://www.youtube.com/watch?v=8MHppk0rrrQ) - OK<br>
 
 [Fortigate AWS Pratical Example](https://www.youtube.com/watch?v=lknEee93E94) <br>
 [VPN Site to Site con Fortigate](https://www.youtube.com/watch?v=LI92hlhRorY&t=17s) <br>
