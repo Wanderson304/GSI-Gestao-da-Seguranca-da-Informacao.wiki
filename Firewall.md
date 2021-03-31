@@ -36,14 +36,14 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  2.0 - [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) - OK <br>
 3.0 - [Fortinet Fortigate Firewall - Basic Configuration](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - OK<br>
 4.0 - [Troubleshooting Firewall Fortigate - High CPU Usage by IPSENGINE - [FORTIACADEMY]](https://www.youtube.com/watch?v=X2nIFwl8Hm8&list=PLFf4J8ol5tSOuy52CIgcvI6vyrBOGBt6b) - OK<br>
- 6.0 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) - Aula 07 - OK  <br>
+ 6.0 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials)<br>
  7.0 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) <br>
  8.0 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
  9.0 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
 
 **Outros**
 
-[Fortinet Fortigate Firewall](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - ... <br>
+[Fortinet Fortigate Firewall](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - Aula 07 - OK <br>
 [Treinamento Gratuito Fortinet](https://www.fortinet.com/br/training/cybersecurity-professionals?utm_source=pr&amp;utm_campaign=2020-q2-keyword%3Cbr%3E#technical-training) - Até final de 2020 <br>
 
 [Como configurar uma VPN IPsec no Fortigate, permitindo acesso ao cliente em Home Office via SSL VPN](https://www.youtube.com/watch?v=xuc1jft0EXs) - 17:00 <br>
