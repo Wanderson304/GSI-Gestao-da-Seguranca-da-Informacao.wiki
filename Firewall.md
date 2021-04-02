@@ -29,6 +29,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
  **Fortigate**<br>
 
+[Portal de Suporte](https://support.fortinet.com/) <br>
 [Doc Fortinet](https://docs.fortinet.com/document/fortigate/5.4.0/cookbook/168495) <br>
 [KB Fortinet](https://kb.fortinet.com/kb/search.do) <br>
 
