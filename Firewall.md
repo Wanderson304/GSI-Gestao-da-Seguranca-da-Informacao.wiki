@@ -71,6 +71,11 @@ RDFE@12345677l
 [19 - FORTINET FIREWALL FORTIGATE - DNAT - Virtual IP](https://www.youtube.com/watch?v=mCK7tXtbacA) <br>
 [1 NAT Review on FortiGate 6 0 and Enabling Central NAT](https://www.youtube.com/watch?v=mzZ_7c6kWPU) <br>
 
+[Fortigate Firewall WAN Load Balancing - Redundant Internet (5.4) | Networkgreen Live](https://www.youtube.com/watch?v=9ghkpWUWq8A) <br>
+[Fortigate Firewall Internet Balancing by WAN loadbalancing (SD-WAN)](https://www.youtube.com/watch?v=JileOFrbf5U) <br>
+[FortiGate FortiOS 6.0 SD-WAN Demo](https://www.youtube.com/watch?v=jaNZiFFg-38) <br>
+[Fortigate SD-WAN](https://www.youtube.com/watch?v=gp1btcUEhyo) <br>
+
 **VPN com outros fabricantes**
 
 [FortiGate on AWS Set-up Tutorial | Cloud Security for AWS](https://www.youtube.com/watch?v=k5iXa2CYxpA) <br>
