@@ -8,6 +8,7 @@
 **Outros**
 
 [Azure key-vault](https://docs.microsoft.com/pt-br/azure/key-vault/general/overview) <br>
+[Os 9 Melhores Gerenciadores de Senhas para Usar em 2021](https://kinsta.com/pt/blog/gerenciadores-de-senhas/) <br>
 
 **Software de gestão de senha**
 
