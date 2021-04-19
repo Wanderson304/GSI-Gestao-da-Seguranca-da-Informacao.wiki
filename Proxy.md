@@ -10,10 +10,12 @@ Um servidor Proxy é um computador que atua como intermediário entre uma rede l
 
 **Treinamentos**
 
+0 - [How to Install Squid Proxy on CentOS 8/7/6]() <br>
 1 - [Servidor Proxy com Squid no Linux](https://www.udemy.com/course/squid-centos7/) <br>
 2 - [Solução Firewall/Proxy com pfsense](https://www.udemy.com/course/firewall-proxy-pfsense/) <br>
 3 - [Aprenda a Criar um Servidor Proxy do Zero com Ubuntu Server](Aprenda a Criar um Servidor Proxy do Zero com Ubuntu Server) <br>
 
-**Artigos**
+**Outros**
 
 [O que é um Proxy?](https://blog.starti.com.br/proxy/) <br>
+[How to Install Squid Proxy on CentOS 8/7/6](https://www.youtube.com/watch?v=WI424SvG7EM) <br>
