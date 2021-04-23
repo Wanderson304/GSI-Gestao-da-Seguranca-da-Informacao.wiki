@@ -26,6 +26,8 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  4.0 - [Implementando Firewall Linux com IPTables - Netfilter](https://www.udemy.com/course/implementando-firewall-linux-com-iptables-netfilter/) <br> 
  4.1 - [Internet Webfilter com NxFilter e DNS](https://www.udemy.com/course/internet-webfilter-com-nxfilter-e-dns/) <br>
 
+Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/Firewall/_edit) <br>
+
  **Fortigate**<br>
 
 RDFE@12345677l
