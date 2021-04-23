@@ -10,7 +10,6 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 - PFsense <br>
 - IPtables (Netfilter) - _Filtro de internet_ <br>
 - IpFire <br>
-- Sonicwall <br>
 
 **Treinamentos**
 
