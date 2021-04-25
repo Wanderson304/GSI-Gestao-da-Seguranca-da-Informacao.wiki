@@ -9,3 +9,4 @@
 **Outros** <br>
 
 [ssh.com](https://www.ssh.com/) <br>
+[Como acessar SSH pelo CMD e PowerShell do Windows](https://duzeru.org/pt/blog/como-acessar-ssh-pelo-cmd-e-powershell-do-windows) <br>
