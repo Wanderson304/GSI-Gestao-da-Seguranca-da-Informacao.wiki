@@ -19,6 +19,10 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  2 - [Firewall - pfSense Completo ](https://www.udemy.com/course/curso-firewall-pfsense/) <br>
  3 - [Aprenda o Firewall pfSense do zero ao avançado!](https://www.udemy.com/course/aprenda-o-firewall-pfsense-do-zero-ao-avancado/)<br>
  4 - [PFSense - Pacotes adicionais](https://www.udemy.com/course/pfsense-pacotes-adicionais/) <br>
+
+_Outros_
+
+[Serie Video Aulas PFSENSE](https://www.youtube.com/watch?v=Bs14jpsN5Mo&list=PL_VjVqfAwgIe5fdeWnnDKjw6MMqHEoLr2) <br>
  
  **Iptables** <br>
 
