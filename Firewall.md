@@ -23,6 +23,15 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 _Outros_
 
 [Serie Video Aulas PFSENSE](https://www.youtube.com/watch?v=Bs14jpsN5Mo&list=PL_VjVqfAwgIe5fdeWnnDKjw6MMqHEoLr2) <br>
+[pfsense 2.4.4 – Como configurar VPN IPSec site-to-site no pfSense](https://www.youtube.com/watch?v=FZe8SQG0jxI) <br>
+[Tutorial - Como Instalar e Configurar o OpenVPN no Pfsense em 5 MINUTOS](https://www.youtube.com/watch?v=p3dfUqIbPYA) <br>
+[Como Configurar OpenVPN no pfSense 2.4.4 (2020) Feat FreeNas 11.3](https://www.youtube.com/watch?v=I2Ntd__kig4) <br>
+[Vídeo Aula 2- Firewall PfSense - VPN com SSL/TLS](https://www.youtube.com/watch?v=JQDTQ21MSCM&t=13s) <br>
+[pfSense 2.4.5 - Como configurar o OPENVPN para home office com IP dinâmico no pfSense](https://www.youtube.com/watch?v=xeB5Vty7YyE&t=823s) <br>
+
+[VPN Client-to-Site do pfSense® (Parte 1)](https://www.youtube.com/watch?v=AHiGgfWPDVg) <br>
+[VPN Client-to-Site do pfSense® (Parte 2)](https://www.youtube.com/watch?v=1KVtvua6FSI) <br>
+[VPN Client-to-Site do pfSense® (Parte 3)](https://www.youtube.com/watch?v=Eh_75X7G0DI) <br>
  
  **Iptables** <br>
 
