@@ -23,6 +23,11 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 _Outros_
 
 [Serie Video Aulas PFSENSE](https://www.youtube.com/watch?v=Bs14jpsN5Mo&list=PL_VjVqfAwgIe5fdeWnnDKjw6MMqHEoLr2) <br>
+[pfSense 2.5.1 - Wireguard fora + Certificação pfSense + Treinamento NETWORKPRO](https://www.youtube.com/watch?v=YWt3fB8mZbs&list=PL3Sj98RICiBGJnypyKjfkQdGxxDbXgh3l) <br>
+
+[firewall como serviço](https://www.youtube.com/watch?v=b-DSK6vSHM4&list=PL3Sj98RICiBHySLppDPfK1hnTnTErDuD_) <br>
+
+[VPN pfSense](https://www.youtube.com/watch?v=ajblvp5Rr6M&list=PL3Sj98RICiBEims77kfzRnh4vb4DbqlKM) <br>
 [pfsense 2.4.4 – Como configurar VPN IPSec site-to-site no pfSense](https://www.youtube.com/watch?v=FZe8SQG0jxI) <br>
 [Tutorial - Como Instalar e Configurar o OpenVPN no Pfsense em 5 MINUTOS](https://www.youtube.com/watch?v=p3dfUqIbPYA) <br>
 [Como Configurar OpenVPN no pfSense 2.4.4 (2020) Feat FreeNas 11.3](https://www.youtube.com/watch?v=I2Ntd__kig4) <br>
