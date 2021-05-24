@@ -37,6 +37,8 @@ _Outros_
 [VPN Client-to-Site do pfSense® (Parte 1)](https://www.youtube.com/watch?v=AHiGgfWPDVg) <br>
 [VPN Client-to-Site do pfSense® (Parte 2)](https://www.youtube.com/watch?v=1KVtvua6FSI) <br>
 [VPN Client-to-Site do pfSense® (Parte 3)](https://www.youtube.com/watch?v=Eh_75X7G0DI) <br>
+
+[PfSense Proxy](https://www.youtube.com/watch?v=0F8jFArxw8U&list=PL3Sj98RICiBFqDcVVZmj-_mcDxffEp1jI) <br>
  
  **Iptables** <br>
 
