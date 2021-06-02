@@ -20,7 +20,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
  3 - [Aprenda o Firewall pfSense do zero ao avançado!](https://www.udemy.com/course/aprenda-o-firewall-pfsense-do-zero-ao-avancado/)<br>
  4 - [PFSense - Pacotes adicionais](https://www.udemy.com/course/pfsense-pacotes-adicionais/) <br>
 
-[Appliance Firewall pfSense BM4A](https://www.youtube.com/watch?v=q9oMLkambDw) <br>
+[Appliance Firewall pfSense BM4A](https://www.youtube.com/watch?v=q9oMLkambDw) - Tente comprar um para estudos... <br>
 
 _Outros_
 
