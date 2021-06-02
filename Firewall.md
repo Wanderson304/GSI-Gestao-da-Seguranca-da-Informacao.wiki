@@ -22,6 +22,10 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
 [Appliance Firewall pfSense BM4A](https://www.youtube.com/watch?v=q9oMLkambDw) - Tente comprar um para estudos... <br>
 
+**Proxy**
+
+[https://www.youtube.com/watch?v=0F8jFArxw8U&list=PL3Sj98RICiBFqDcVVZmj-_mcDxffEp1jI](https://www.youtube.com/watch?v=0F8jFArxw8U&list=PL3Sj98RICiBFqDcVVZmj-_mcDxffEp1jI) <br>
+
 _Outros_
 
 [Serie Video Aulas PFSENSE](https://www.youtube.com/watch?v=Bs14jpsN5Mo&list=PL_VjVqfAwgIe5fdeWnnDKjw6MMqHEoLr2) <br>
