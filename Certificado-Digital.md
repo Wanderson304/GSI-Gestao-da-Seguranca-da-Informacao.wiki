@@ -6,5 +6,7 @@ Certificado digital é um arquivo eletrônico que serve como identidade virtual 
 [Criar certificado Local](https://pt.stackoverflow.com/questions/290077/como-criar-um-certificado-ssl-local-em-windows) <br>
 [Criando um certificado SSL para testes com PowerShell](https://rodolfofadino.com.br/criando-um-certificado-ssl-para-testes-com-powershell-bb6aa56b5cff) <br>
 
-**Treinamento**
+**Certificado do governo**
+
+[Instalar certificado e-CPF](https://www.sefaz.ba.gov.br/especiais/aviso_certificados_servicos.html) <br>
 
