@@ -30,6 +30,7 @@ _Outros_
 
 [Serie Video Aulas PFSENSE](https://www.youtube.com/watch?v=Bs14jpsN5Mo&list=PL_VjVqfAwgIe5fdeWnnDKjw6MMqHEoLr2) <br>
 [pfSense 2.5.1 - Wireguard fora + Certificação pfSense + Treinamento NETWORKPRO](https://www.youtube.com/watch?v=YWt3fB8mZbs&list=PL3Sj98RICiBGJnypyKjfkQdGxxDbXgh3l) <br>
+[BM4A+ PfSense + Instalação e configuração](https://www.youtube.com/watch?v=ZaTY_ZuakVA) <br>
 
 [firewall como serviço](https://www.youtube.com/watch?v=b-DSK6vSHM4&list=PL3Sj98RICiBHySLppDPfK1hnTnTErDuD_) <br>
 
