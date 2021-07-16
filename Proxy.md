@@ -8,6 +8,7 @@ Um servidor Proxy é um computador que atua como intermediário entre uma rede l
 - Squid <br>
 - Proxy nginx <br>
 - FreeProxy <br>
+- HAProxy
 
 **Treinamentos**
 
