@@ -16,3 +16,6 @@
 [Passwords Safe ](https://pwsafe.org/) <br>
 [Teampass](https://teampass.net/) <br>
 
+**Geradores de senhas**
+
+[Lastpass](https://www.lastpass.com/pt/password-generator) <br>
