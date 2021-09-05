@@ -14,6 +14,8 @@ Um servidor Proxy é um computador que atua como intermediário entre uma rede l
 
 1.1 - [Curso Squid Proxy - Apresentação](https://www.youtube.com/watch?v=s1_r1C6VpBY&list=PLWRJ-h5JWwUztO-Oy5Jz-l47i2kiNpTxQ) - OK <br>
 1.2 - [Como configurar um servidor Proxy no Linux usando Squid 3 e ter controle sobre o uso da sua internet](https://www.youtube.com/watch?v=2kEVhYTgAg4&t=1025s) <br>
+2 - [Proxy Reverso com NGINX no Docker](https://www.youtube.com/watch?v=6i0tIxEaDjc) <br>
+2 - [Proxy Reverso com NGINX](https://www.youtube.com/watch?v=hWbeh57Wjsg) <br>
 2 - [Servidor Proxy Web Cache (Squid)](https://www.youtube.com/watch?v=37QA7mel7Uk) <br>
 3 - [Servidor Proxy no Linux com Squid](https://www.youtube.com/watch?v=PFNox0Smr-s) <br>
 4 - [Servidor Proxy com Squid no Linux](https://www.udemy.com/course/squid-centos7/) <br>
@@ -22,5 +24,7 @@ Um servidor Proxy é um computador que atua como intermediário entre uma rede l
 
 **Outros**
 
+[PROXY: O que é e como ele funciona?](https://www.youtube.com/watch?v=5rKaYcsITBQ&list=PLtechYmW47Y0JULUhzFlogN6hbgTB4YcE) <br>
+[Explica Proxy e Proxy-reverso](https://www.youtube.com/watch?v=bI2jDvQO0BQ) <br>
 [O que é um Proxy?](https://blog.starti.com.br/proxy/) <br>
 [How to Install Squid Proxy on CentOS 8/7/6](https://www.youtube.com/watch?v=WI424SvG7EM) <br>
