@@ -11,6 +11,10 @@
 
 **Eset** - [site](https://www.eset.com/br/antivirus-corporativo/)
 
+**Trendmicro** - [Site](https://www.trendmicro.com/pt_br/business.html) <br>
+
+================================================================================================ <br>
+
 **Endpoint Security** - [site](https://help.symantec.com/) <br>
 
 **AntiSpam*
