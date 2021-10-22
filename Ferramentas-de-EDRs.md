@@ -6,5 +6,6 @@
 
 [Crowdstrike](https://www.crowdstrike.com.br/) <br>
 [Recisrsos](https://www.crowdstrike.com.br/recursos/) <br>
+[Vídeos](https://www.crowdstrike.com.br/recursos/videos/) <br>
 
 **Outros**
