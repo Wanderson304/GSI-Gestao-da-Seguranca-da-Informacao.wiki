@@ -68,7 +68,8 @@ RDFE@12345677l
 [Configurações iniciais - LAB](https://www.youtube.com/watch?v=vuthN91ERsA&t=140s) <br>
  1.0 - [BOOTCAMP Fortinet](http://scansource.eadbox.com/courses) - OK<br> 
  2.0 - [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) - OK <br>
-3.0 - [Fortinet Fortigate Firewall - Basic Configuration](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - OK<br>
+3.1 - [Fortinet Fortigate Firewall - Basic Configuration](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - OK<br>
+3.2 - [Fortinet SDWAN Básico](https://www.youtube.com/watch?v=DhaJrw-wbtc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL) <br>
 4.0 - [Troubleshooting Firewall Fortigate - High CPU Usage by IPSENGINE - [FORTIACADEMY]](https://www.youtube.com/watch?v=X2nIFwl8Hm8&list=PLFf4J8ol5tSOuy52CIgcvI6vyrBOGBt6b) - OK<br>
  6.0 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) - OK<br>
  7.0 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) - ... <br>
