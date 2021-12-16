@@ -77,6 +77,7 @@ RDFE@12345677l
 
 **Outros**
 
+[Fortigate Firewall Troubleshooting : Become Expert in 30 minutes](https://www.youtube.com/watch?v=rDlhMJ9EKkE) <br>
 [ATivação fortigate](https://www.youtube.com/watch?v=41YZMGthw4U) <br>
 [Fortinet Fortigate Firewall](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - OK <br>
 [Treinamento Gratuito Fortinet](https://www.fortinet.com/br/training/cybersecurity-professionals?utm_source=pr&amp;utm_campaign=2020-q2-keyword%3Cbr%3E#technical-training) - Até final de 2020 <br>
