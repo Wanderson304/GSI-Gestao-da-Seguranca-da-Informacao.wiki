@@ -12,4 +12,5 @@
 
 **Outros**
 
+[Escaneando Redes com NMAP](https://www.youtube.com/watch?v=LFjMu993uAA) <br>
 [TCPscript](http://www.tcpcrypt.org/) - Criptografia de rede <br>
