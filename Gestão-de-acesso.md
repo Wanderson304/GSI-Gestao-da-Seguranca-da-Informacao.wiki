@@ -4,3 +4,7 @@
 **Quebra de senha**
 
 1 - [Quebra e Vazamento de Senhas Completo](https://www.udemy.com/course/quebra-de-senhas-completo/) <br>
+
+**Outros**
+
+[IGA, IAM, and PAM: Introduction of Identity and Access Management (IAM)](https://medium.com/technology-hits/iga-iam-and-pam-introduction-of-identity-and-access-management-iam-f0947b0aa99c) <br>
