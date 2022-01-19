@@ -16,4 +16,4 @@
 **Ferramentas**
 
 [Gerar certificado gratuito](https://zerossl.com/) <br>
-[Converter certificado para .pfx](https://www.sslshopper.com/) <br>
+[Converter certificado para .pfx](https://www.webdanfe.com.br/certificados/manual/Manual-exportacao-do-certificado-A1-para-pfx.php) <br>
