@@ -19,3 +19,4 @@
 [Converter certificado para .pfx](https://www.webdanfe.com.br/certificados/manual/Manual-exportacao-do-certificado-A1-para-pfx.php) <br>
 [Guia definitivo de certificados em Java! Faixa Preta em Keytool](https://marceloprogramador.com/2015/07/28/guia-certificados-java/) <br>
 [keytool - Key and Certificate Management Tool](https://docs.oracle.com/javase/6/docs/technotes/tools/windows/keytool.html) <br>
+[Java Keytool Commands for Creating and Importing](https://www.sslshopper.com/article-most-common-java-keytool-keystore-commands.html) <br>
