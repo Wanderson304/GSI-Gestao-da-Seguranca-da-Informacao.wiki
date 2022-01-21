@@ -17,3 +17,4 @@
 
 [Gerar certificado gratuito](https://zerossl.com/) <br>
 [Converter certificado para .pfx](https://www.webdanfe.com.br/certificados/manual/Manual-exportacao-do-certificado-A1-para-pfx.php) <br>
+[Guia definitivo de certificados em Java! Faixa Preta em Keytool](https://marceloprogramador.com/2015/07/28/guia-certificados-java/) <br>
