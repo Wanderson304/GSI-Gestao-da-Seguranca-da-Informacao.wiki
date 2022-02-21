@@ -1,5 +1,7 @@
 
-**Análise de Vunerabilidades**
+**Análise de Vulnerabilidades**
+
+[Portal de reporting de CVE](https://www.cvedetails.com/top-50-vendors.php) <br>
 
 **Treinamentos** 
 
