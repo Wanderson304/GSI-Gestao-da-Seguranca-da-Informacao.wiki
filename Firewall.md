@@ -73,7 +73,7 @@ RDFE@12345677l
 4.0 - [Troubleshooting Firewall Fortigate - High CPU Usage by IPSENGINE - [FORTIACADEMY]](https://www.youtube.com/watch?v=X2nIFwl8Hm8&list=PLFf4J8ol5tSOuy52CIgcvI6vyrBOGBt6b) - OK<br>
  6.0 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) - OK<br>
  7.0 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) - OK<br>
- 8.0 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 11 - ...  <br>
+ 8.0 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 11 - 00:10:00  <br>
  9.0 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
 
 **Outros**
