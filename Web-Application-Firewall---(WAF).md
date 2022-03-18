@@ -6,5 +6,8 @@ O WAF é um novo tipo de firewall criado para combater as ameaças que estão al
 
 **Treinamentos**
 
-
 [Cloudflare](https://www.cloudflare.com/pt-br/plans/) <br>
+
+**Ferramentas**
+
+[????]() <br>
