@@ -18,6 +18,18 @@
 [RoboForm](https://www.roboform.com/) - **TOP**<br>
 [Kaspersky Password](https://www.youtube.com/watch?v=YxnYM1HsmEk) - **TOP**<br>
 
+**Soluções PAM**
+
+[Senhasegura](https://senhasegura.com/) <br>
+
+- [Senhasegura instalação](https://www.youtube.com/watch?v=nemb4w9NVSQ&list=PLLadp-pwOPiZ5uvOs7HFk5dCmJRv1Dlxf) <br>
+- [Senhasegura](https://www.youtube.com/watch?v=Rva9t0LnWNg&list=PLLadp-pwOPiboENgxuZetHh_nfQ7uXFya) <br>
+- [Senhasegura Shorts - Português](https://www.youtube.com/watch?v=WI1Is9Hwp2E&list=PLLadp-pwOPibv3OY3qj20JcjSBgZeWnts) <br>
+
+
+[]() <br>
+[]() <br>
+
 **Geradores de senhas**
 
 [Lastpass](https://www.lastpass.com/pt/password-generator) <br>
