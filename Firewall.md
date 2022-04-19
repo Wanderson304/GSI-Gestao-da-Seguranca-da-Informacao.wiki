@@ -109,6 +109,10 @@ RDFE@12345677l
 [FortiGate FortiOS 6.0 SD-WAN Demo](https://www.youtube.com/watch?v=jaNZiFFg-38) <br>
 [Fortigate SD-WAN](https://www.youtube.com/watch?v=gp1btcUEhyo) <br>
 
+[Configurando VPN IPSEC REDUNDANTE no Fortigate!](https://www.youtube.com/watch?v=5gFd8CR8rdA) <br>
+[Redundant Internet with SD-WAN](https://docs.fortinet.com/document/fortigate/6.0.0/cookbook/990932/redundant-internet-with-sd-wan) <br>
+[Manual redundant VPN configuration](https://docs.fortinet.com/document/fortigate/6.2.9/cookbook/432685/manual-redundant-vpn-configuration) <br>
+
 **VPN com outros fabricantes**
 
 [FortiGate on AWS Set-up Tutorial | Cloud Security for AWS](https://www.youtube.com/watch?v=k5iXa2CYxpA) <br>
