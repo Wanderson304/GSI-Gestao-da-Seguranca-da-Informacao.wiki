@@ -112,6 +112,7 @@ RDFE@12345677l
 [Configurando VPN IPSEC REDUNDANTE no Fortigate!](https://www.youtube.com/watch?v=5gFd8CR8rdA) <br>
 [Redundant Internet with SD-WAN](https://docs.fortinet.com/document/fortigate/6.0.0/cookbook/990932/redundant-internet-with-sd-wan) <br>
 [Manual redundant VPN configuration](https://docs.fortinet.com/document/fortigate/6.2.9/cookbook/432685/manual-redundant-vpn-configuration) <br>
+[FortiGate Cookbook - Redundant Internet with SD-WAN (5.6)](https://www.youtube.com/watch?v=SV9YrpG_li8) <br>
 
 **VPN com outros fabricantes**
 
