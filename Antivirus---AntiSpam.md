@@ -34,3 +34,19 @@
 **Treinamentos**
 
 1 - [Controle de SPAMs com ASSP - Anti-Spam SMTP Proxy](https://www.udemy.com/course/spams-assp/) <br>
+
+**Outros**
+
+Kaspersky Internet Security <br>
+Trend Micro Internet Security <br>
+Sophos Endpoint <br>
+Avira Antivirus Pro <br>
+Bitdefender Internet Security <br>
+ESET Internet Security <br>
+F-Secure SAFE <br>
+K7 Total Security <br>
+McAfee Internet Security
+Symantec Norton Security
+14:12
+
+
