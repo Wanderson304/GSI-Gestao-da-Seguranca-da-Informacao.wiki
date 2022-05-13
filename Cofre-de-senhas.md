@@ -26,6 +26,10 @@
 - [Senhasegura](https://www.youtube.com/watch?v=Rva9t0LnWNg&list=PLLadp-pwOPiboENgxuZetHh_nfQ7uXFya) <br>
 - [Senhasegura Shorts - Português](https://www.youtube.com/watch?v=WI1Is9Hwp2E&list=PLLadp-pwOPibv3OY3qj20JcjSBgZeWnts) <br>
 
+[Privileged Accounts Are the Keys to the Kingdom](https://www.broadcom.com/products/cyber-security/identity/pam) <br>
+
+- [Documentação](https://www.broadcom.com/products/cyber-security/identity/pam) <br>
+
 **Geradores de senhas**
 
 [Lastpass](https://www.lastpass.com/pt/password-generator) <br>
