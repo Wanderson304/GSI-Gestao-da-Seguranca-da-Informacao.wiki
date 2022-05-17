@@ -9,6 +9,9 @@
 
 **Outros**
 
+[SSL/TLS - O que é, Diferenças e Versões (1/3)](https://www.youtube.com/watch?v=k4R8VOJ5mJg) <br>
+[SSL/TLS - Chaves, Cipher Suites e Como Funciona (2/3)](https://www.youtube.com/watch?v=tYEY54bFNaY) <br>
+[SSL/TLS - Handshake TLS - Versão Simples e Completa (3/3)](https://www.youtube.com/watch?v=YmfjbwWYOQc) <br>
 [O Que é SSL e Como Instalar no Seu Site](https://www.weblink.com.br/blog/o-que-e-ssl-como-instalar) - OK <br>
 [INSTALANDO E CONFIGURANDO O SSL NO WORDPRESS](https://www.mirago.com.br/instalando-e-configurando-o-ssl-no-wordpress/) OK <br>
 [Automatizando a geração de certificados SSL locais para ambientes de desenvolvimento](https://www.treinaweb.com.br/blog/automatizando-a-geracao-de-certificados-ssl-locais-para-ambientes-de-desenvolvimento/) - OK <br>
