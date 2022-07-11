@@ -12,11 +12,13 @@
 
 **Software de gestão de senha**
 
-[KeePass Password Safe](https://keepass.info/) <br>
+[KeePass Password Safe](https://keepass.info/) - [[Para Windows]] <br>
+[MacPass](https://macpassapp.org/)  - [[Para Mac]] <br>
 [Passwords Safe ](https://pwsafe.org/) <br>
 [Teampass](https://teampass.net/) <br>
 [RoboForm](https://www.roboform.com/) - **TOP**<br>
 [Kaspersky Password](https://www.youtube.com/watch?v=YxnYM1HsmEk) - **TOP**<br>
+
 
 **Soluções PAM**
 
