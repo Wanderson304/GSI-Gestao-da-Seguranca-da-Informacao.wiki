@@ -8,6 +8,7 @@ e um histórico das atividades em seu ambiente de TI.
 
 1 - [ArcSight, QRadar e Splunk: Qual o Melhor SIEM?](https://minutodaseguranca.blog.br/12037-2/) <br>
 2 - [SIEM um guia para iniciantes em ferramentas de gerenciamento de informações e eventos de seguranca](https://blogac.me/siem-um-guia-para-iniciantes-em-ferramentas-de-gerenciamento-de-informacoes-e-eventos-de-seguranca/) <br>
+3 - [Ferramentas SIEM Open Source - Gerenciamento e Correlação de Eventos de Segurança](https://www.linkedin.com/pulse/ferramentas-siem-open-source-gerenciamento-e-de-kislley-rodrigues/?originalSubdomain=pt) <br>
 
 **Treinamento**
 
