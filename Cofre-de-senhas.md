@@ -18,7 +18,7 @@
 [Teampass](https://teampass.net/) <br>
 [RoboForm](https://www.roboform.com/) - **TOP**<br>
 [Kaspersky Password](https://www.youtube.com/watch?v=YxnYM1HsmEk) - **TOP**<br>
-
+[Lastpass](https://www.lastpass.com/pt/password-generator) <br>
 
 **Soluções PAM**
 
