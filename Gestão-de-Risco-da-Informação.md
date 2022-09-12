@@ -8,6 +8,7 @@
 [Análise de Riscos de TI](http://www.iso27000.com.br/index.php/site-map/articles/76-analise-de-riscos-de-ti) <br>
 
 Associado a [GSI-Gestao-de-Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Forma%C3%A7%C3%A3o/_edit) <br>
+Associado a [Gestão de contigência](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Contingencia) <br>
 
 **Avance** <br>
 [Como fazer uma análise de risco de TI efetiva](https://www.securityreport.com.br/overview/como-fazer-uma-analise-de-risco-de-ti-efetiva/#.X6I0eIhKjIU) <br>
