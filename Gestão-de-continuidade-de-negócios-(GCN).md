@@ -9,6 +9,8 @@
 [Guia continuidade negocios](http://www.abrapp.org.br/GuiasManuais/guia_continuidade_negocios.pdf) <br>
 [Modelos de plano de continuidade de negócios](https://safetyculture.com/pt-br/listas-de-verificacao/plano-de-continuidade-de-negocios/) <br>
 
+Associado a [GSI Gestao de Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki) <br>
+
 **Normas e Padrões**
 
 1 - **ISO/IEC22301:2012**  <br>
