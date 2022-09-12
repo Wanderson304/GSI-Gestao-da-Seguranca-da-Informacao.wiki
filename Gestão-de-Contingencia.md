@@ -1,6 +1,7 @@
 **Gestão de Contingencia **
 
 Vinculado a [Gestão de continuidade de negócios (GCN)](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-continuidade-de-neg%C3%B3cios-(GCN)) <br>
+Vinculado a [Gestão de Riscos](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Risco-da-Informa%C3%A7%C3%A3o) <br>
 
 **Outros**
 
