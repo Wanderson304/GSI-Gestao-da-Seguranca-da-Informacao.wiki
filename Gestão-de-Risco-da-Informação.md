@@ -7,6 +7,7 @@
 [Análise de riscos em TI: o que é, como fazer e mais!](https://www.strongsecurity.com.br/blog/analise-de-riscos-em-ti-o-que-e-como-fazer-e-mais/) <br>
 [Análise de Riscos de TI](http://www.iso27000.com.br/index.php/site-map/articles/76-analise-de-riscos-de-ti) <br>
 
+Associado a [Analiese-de-Risco](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Analiese-de-Risco) <br>
 Associado a [GSI-Gestao-de-Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/Forma%C3%A7%C3%A3o/_edit) <br>
 Associado a [Gestão de contigência](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Gest%C3%A3o-de-Contingencia) <br>
 
