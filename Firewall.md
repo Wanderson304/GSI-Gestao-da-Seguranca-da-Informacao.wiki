@@ -78,6 +78,7 @@ RDFE@12345677l
 
 **Outros**
 
+[ SAML / SSO Fortigate e Azure](https://www.youtube.com/watch?v=bP0RzhIPlcg) <br>
 [Fortigate Firewall Troubleshooting : Become Expert in 30 minutes](https://www.youtube.com/watch?v=rDlhMJ9EKkE) <br>
 [ATivação fortigate](https://www.youtube.com/watch?v=41YZMGthw4U) <br>
 [Fortinet Fortigate Firewall](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - OK <br>
