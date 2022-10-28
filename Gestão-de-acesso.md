@@ -16,8 +16,25 @@
 
 Associado a [Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/IAM) <br>
 
+**Remote Desktop Manager** <br>
 [Remote Desktop Manager](https://osbsoftware.com.br/produto/remote-desktop-manager) <br>
+
+**BIG-IP Access Policy Manager** <br>
 [BIG-IP Access Policy Manager](https://www.f5.com/pdf/products/big-ip-access-policy-manager-ds.pdf) <br>
+
+**Zoho Assist** <br>
 [Zoho Assist](https://www.zoho.com/pt-br/assist/?network=g&device=c&keyword=remote%20desktop%20manager&campaignid=16705682102&adgroup=134480822069&matchtype=e&placement=&creative=589993665587&adposition=&gclid=CjwKCAjw-8qVBhANEiwAfjXLrgORmMEQ8LHD0pnOpKv7WdLKA-rkj5-cUL5XJGSb6oIgAzL48CcfOBoCLmsQAvD_BwE) <br>
+
+**GUACAMOLE** <br>
 [GUACAMOLE](https://guacamole.apache.org/) <br>
+
+[Apache Guacamole - Básico](https://www.youtube.com/watch?v=pinU49bNGCg&list=UUJCq8-d52djpWIXHA_g_N5g) <br>
+[COMO instalar o APACHE GUACAMOLE no GNU/Linux Ubuntu 18.04.x LTS](https://www.youtube.com/watch?v=S3mq0yRJn7U) <br>
+[Guacamole Remote Desktop - Open Source, Self Hosted remote access to your machines in the browser!](https://www.youtube.com/watch?v=DGw6P5Lkj-U&t=80s) <br>
+[Acesso Remoto Simples com Apache Guacamole - 2021](https://www.udemy.com/course/acesso-remoto-simples-com-apache-guacamole/)
+[Instalando Apache Guacamole](https://www.youtube.com/watch?v=KLw0Codij8s) <br>
+[Configurando conexão VNC no apache guacamole](https://www.youtube.com/watch?v=Lym670IaFGk&t=6s) <br>
+[Apache Guacamole: Otra manera de conectarte a tus servidores](https://www.udemy.com/course/apache-guacamole/) <br>
+
+
 
