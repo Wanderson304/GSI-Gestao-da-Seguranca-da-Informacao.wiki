@@ -9,5 +9,7 @@
 
 [IGA, IAM, and PAM: Introduction of Identity and Access Management (IAM)](https://medium.com/technology-hits/iga-iam-and-pam-introduction-of-identity-and-access-management-iam-f0947b0aa99c) <br>
 
-**Ferramentas de gestão de RDP**
+**Ferramentas de gestão de acesso remoto - RDM**
+
+Associado a [Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI-Gestao-de-Identidade-Microsoft/wiki/IAM) <br>
 
