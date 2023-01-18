@@ -4,6 +4,7 @@
 
 **Treinamentos**
 
+0 - [O que é SSL / TLS e HTTPS?](https://www.hostinger.com.br/tutoriais/o-que-e-ssl-tls-https) <br>
 0 - [Gerenciamento de certificados do servidor TLS](https://www.nccoe.nist.gov/publication/1800-16/VolB/index.html) <br>
 1 - [SSL Complete Guide 2020: HTTP to HTTPS](https://www.udemy.com/course/ssl-complete-guide/) <br>
 2 - [Certificado SSL WordPress: de HTTP a HTTPS para siempre](https://www.udemy.com/course/certificado-ssl-wordpress-http-https-gratis-certificadossl/) <br> 
