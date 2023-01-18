@@ -2,6 +2,8 @@
 
 **SSL** - significa Secure Sockets Layer, uma tecnologia global de segurança padrão que permite a comunicação criptografada entre um navegador da Internet e um servidor da web. ... Para criar essa conexão segura, um certificado SSL (também conhecido como "certificado digital") é instalado em um servidor da web.
 
+[Doc Guia para TLS Conformidade com as normas](https://www.ssl.com/pt/guia/tls-conformidade-com-os-padr%C3%B5es/) <br>
+
 **Treinamentos**
 
 1 - [Como Funciona o SSL e Por Que é Importante](https://kinsta.com/pt/base-de-conhecimento/como-funciona-o-ssl/) <br>
