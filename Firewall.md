@@ -29,6 +29,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
 _Outros_
 
+[Como Instalar o pfSense Firewall em 2022](https://www.youtube.com/watch?v=AJUE_YatUTg) - [[TOP]]<br>
 [Serie Video Aulas PFSENSE](https://www.youtube.com/watch?v=Bs14jpsN5Mo&list=PL_VjVqfAwgIe5fdeWnnDKjw6MMqHEoLr2) <br>
 [pfSense 2.5.1 - Wireguard fora + Certificação pfSense + Treinamento NETWORKPRO](https://www.youtube.com/watch?v=YWt3fB8mZbs&list=PL3Sj98RICiBGJnypyKjfkQdGxxDbXgh3l) <br>
 [BM4A+ PfSense + Instalação e configuração](https://www.youtube.com/watch?v=ZaTY_ZuakVA) <br>
