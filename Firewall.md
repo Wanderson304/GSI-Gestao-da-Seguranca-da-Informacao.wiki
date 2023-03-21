@@ -134,11 +134,19 @@ RDFE@12345677l
 [Implementing and Troubleshooting Site-to-Site VPN](https://www.youtube.com/watch?v=FS2QiueP4uA) <br>
 [Lecture 18: AWS | Setup Site-to-Site VPN Connection](https://www.youtube.com/watch?v=TqZ2cRX4hys) <br>
 
-**Fortigate Virtual**
+_Fortigate Virtual_
 
 [Fortigate AWS Pratical Example](https://www.youtube.com/watch?v=lknEee93E94) <br>
 [AWS Standalone Fortigate deployment](https://www.youtube.com/watch?v=1F1TCIw4XyM) <br>
 
+_Certificação_
+
+_NSE 4_
+
+[COMO EU PASSEI NO EXAME NSE 4 DA FORTINET?](https://www.youtube.com/watch?v=BGKUxha5cQ0) <br>
+[]() <br>
+[]() <br>
+[]() <br>
 
 **Cisco ASA**
 
