@@ -77,6 +77,7 @@ RDFE@12345677l
  7.1 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) <br>
  8.0 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 12 - 00:10:00  <br>
  9.0 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
+[Fortigate Firewall Administration Course](https://www.udemy.com/course/fortigate-firewall-administration-course/) <br>
 
 **Outros**
 
@@ -144,8 +145,12 @@ _Certificação_
 _NSE 4_
 
 [COMO EU PASSEI NO EXAME NSE 4 DA FORTINET?](https://www.youtube.com/watch?v=BGKUxha5cQ0) <br>
-[]() <br>
-[]() <br>
+[01 introduction and initial configuration - Degustação da Aula 01 - NSE 4](https://www.youtube.com/watch?v=kX42XrAw-ys) <br>
+[Fortinet NSE 4 V7.0 Security](https://www.youtube.com/watch?v=1XLtSp-yXt4&list=PLEwzuKDVtdDsdAgrISdwuit9W-L35C27U) <br>
+[Fortigate Firewall NSE4-New Batch Started](https://www.youtube.com/watch?v=iaaZLoasz3k&list=PLMX0z1wD39jDPLdmNCbqH8SYT9ObUKKsC) <br>
+
+[FortiGate Firewall NSE4 Version 7 Training Part1/2](https://www.udemy.com/course/fortigate-firewall-nse4-version-7-training-part12/) <br>
+[FortiGate Firewall NSE4 Version 7 Training Part2/2](https://www.udemy.com/course/fortigate-firewall-nse4-version-7-training-part22/) <br>
 []() <br>
 
 **Cisco ASA**
