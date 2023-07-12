@@ -34,6 +34,7 @@ _Outros_
 [pfSense 2.5.1 - Wireguard fora + Certificação pfSense + Treinamento NETWORKPRO](https://www.youtube.com/watch?v=YWt3fB8mZbs&list=PL3Sj98RICiBGJnypyKjfkQdGxxDbXgh3l) <br>
 [BM4A+ PfSense + Instalação e configuração](https://www.youtube.com/watch?v=ZaTY_ZuakVA) <br>
 [Instalação Firewall Pfsense no Azure](https://jadsonalves.com.br/instalacao-firewall-pfsense-no-azure/) <br>
+[LIVE #025| pfSense configurando do zero | Parte 2](https://www.youtube.com/watch?v=wZ0CmT5DaBw) - [[TOP]]<br>
 
 [firewall como serviço](https://www.youtube.com/watch?v=b-DSK6vSHM4&list=PL3Sj98RICiBHySLppDPfK1hnTnTErDuD_) <br>
 
