@@ -15,3 +15,4 @@
 **Gerenciamento de Vunerabilidade**
 
 [OpenVas](http://openvas.org/) - Gerenciamento de vunerabilidades<br>
+[varias ferramentas da cisco](https://talosintelligence.com/software) <br>
