@@ -32,6 +32,10 @@
 
 - [Documentação](https://www.broadcom.com/products/cyber-security/identity/pam) <br>
 
+[Beyond trust](https://www.beyondtrust.com/) <br>
+
+- [Beyond trust](https://www.beyondtrust.com/) 
+
 **Geradores de senhas**
 
 [Lastpass](https://www.lastpass.com/pt/password-generator) <br>
