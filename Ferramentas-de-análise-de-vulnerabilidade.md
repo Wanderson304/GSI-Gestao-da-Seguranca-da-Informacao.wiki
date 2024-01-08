@@ -15,3 +15,4 @@
 **Artigos**
 
 [As 10 melhores ferramentas de verificação de vulnerabilidades para testes de penetração – 2019](https://minutodaseguranca.blog.br/as-10-melhores-ferramentas-de-verificacao-de-vulnerabilidades-para-testes-de-penetracao-2019/) <br>
+[5 ferramentas para escanear um servidor Linux em busca de malware e rootkits](https://pt.linux-console.net/?p=2300) <br>
