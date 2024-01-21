@@ -11,6 +11,7 @@
 3 - [Gerenciamento de certificados do servidor TLS](https://www.nccoe.nist.gov/publication/1800-16/VolB/index.html) <br>
 4 - [SSL Complete Guide 2020: HTTP to HTTPS](https://www.udemy.com/course/ssl-complete-guide/) <br>
 5 - [Certificado SSL WordPress: de HTTP a HTTPS para siempre](https://www.udemy.com/course/certificado-ssl-wordpress-http-https-gratis-certificadossl/) <br> 
+6 - [Curso CA / Open SSL](https://www.youtube.com/watch?v=JfNKOOPCWRQ&list=PLozhsZB1lLUO1w0nfntfvR7VPtpa1SkeM) - [[top]] <br>
 
 **Outros**
 
