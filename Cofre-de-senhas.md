@@ -13,6 +13,13 @@
 **Software de gestão de senha**
 
 [Teampass](https://teampass.net/) - [[TOP]] - Implementar <br>
+
+[Doc teampass](https://documentation.teampass.net/) <br>
+[O melhor gerenciador de senhas - TeamPass](https://www.youtube.com/watch?v=ZQaywJXtebI) <br>
+[TeamPass Tutorial - Guía de instalación paso a paso](https://www.youtube.com/watch?v=_7lIeZniHPw) <br>
+[Migração da Plataforma Teampass para a Cloud AWS | 1º Lugar da Oficina 8](https://www.youtube.com/watch?v=jTu7_Lc1A5k) <br>
+[Migração da Plataforma Teampass para a Cloud AWS | 2º Lugar da Oficina 8](https://www.youtube.com/watch?v=o6DT-3kgIVE) <br>
+
 [KeePass Password Safe](https://keepass.info/) - [[Para Windows]] <br>
 [MacPass](https://macpassapp.org/)  - [[Para Mac]] <br>
 [Passwords Safe ](https://pwsafe.org/) <br>
