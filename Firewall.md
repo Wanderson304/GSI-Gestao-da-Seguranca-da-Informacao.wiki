@@ -79,6 +79,8 @@ RDFE@12345677l
  8.0 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 12 - 00:10:00  <br>
  9.0 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
 [Fortigate Firewall Administration Course](https://www.udemy.com/course/fortigate-firewall-administration-course/) <br>
+[Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) <br>
+
 
 **Outros**
 
@@ -154,7 +156,8 @@ _NSE 4_
 
 [FortiGate Firewall NSE4 Version 7 Training Part1/2](https://www.udemy.com/course/fortigate-firewall-nse4-version-7-training-part12/) <br>
 [FortiGate Firewall NSE4 Version 7 Training Part2/2](https://www.udemy.com/course/fortigate-firewall-nse4-version-7-training-part22/) <br>
-[]() <br>
+
+[Fortigate NSE 4](https://www.youtube.com/watch?v=bdpuSkZulkU&list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ) <br>
 
 **Cisco ASA**
 
