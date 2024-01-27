@@ -80,6 +80,7 @@ RDFE@12345677l
  9.0 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
 [Fortigate Firewall Administration Course](https://www.udemy.com/course/fortigate-firewall-administration-course/) <br>
 [Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) <br>
+[Coletancia Fortigate](https://www.youtube.com/watch?v=WxUWyxDCQhc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL&index=9) <br>
 
 
 **Outros**
