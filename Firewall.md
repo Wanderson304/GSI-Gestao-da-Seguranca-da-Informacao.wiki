@@ -67,8 +67,29 @@ RDFE@12345677l
 [Doc Fortinet](https://docs.fortinet.com/document/fortigate/5.4.0/cookbook/168495) <br>
 [KB Fortinet](https://kb.fortinet.com/kb/search.do) <br>
 
+1.0 [Domine um firewall Fortigate: Fundamentos e Melhores Práticas para implantação](https://www.youtube.com/watch?v=K2PI6RfKH1Y&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=1) <br>
 1.0 - [Configurações iniciais - LAB](https://www.youtube.com/watch?v=vuthN91ERsA&t=140s) <br>
 1.0 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) <br>
+
+0.0 - [1 - INTRODUÇÃO A CIBERSEGURANÇA](https://www.youtube.com/watch?v=GuVu-ymE_e0&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=50) <br>
+0.0 - [2 - IMPLEMENTANDO UM FIREWALL A PARTIR DO ZERO](https://www.youtube.com/watch?v=T_dRIKMqOTQ&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=49) <br>
+0.0 - [3 - ATAQUE, CONCEITOS E TÉCNICAS](https://www.youtube.com/watch?v=dPTRnQPI85Q&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=48) <br>
+0.0 - [4 - IMPLEMENTANDO FIREWALL DE SEGMENTAÇÃO INTERNA](https://www.youtube.com/watch?v=qzDWNlfLm8U&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=47) <br>
+0.0 - [5 - SD-WAN COM FUNCIONALIDADES DE SEGURANÇA A PARTIR DO ZERO](https://www.youtube.com/watch?v=PwvTMCEsIt0&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=46) <br>
+0.0 - [6 - IMPLEMENTANDO VPN IPSEC SITE - TO - SITE](https://www.youtube.com/watch?v=wQJtTsTBKwg&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=45) <br>
+0.0 - [7 - VPN CLIENT - TO - SITE UTILIZANDO SSL-VPN](https://www.youtube.com/watch?v=mopEcRM_9bo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=44) <br>
+0.0 - [12 - FORTIGATE SECURE SD-WAN](https://www.youtube.com/watch?v=ftd3ZJEcRBA&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=43) <br>
+0.0 - [19 - A IMPORTÂNCIA DE CIBERSEGURANÇA PARA OT (PARTE 02)](https://www.youtube.com/watch?v=bWuUB5KnRI8&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=42) <br>
+0.0 - [21 - NETWORK ACCESS CONTROL (PARTE 02)](https://www.youtube.com/watch?v=94deqcKmMZ4&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=41) <br>
+0.0 - [38 - INTEGRANDO SWITCHES E APS À MALHA DE SEGURANÇA SECURITY FABRIC](https://www.youtube.com/watch?v=s1iVcWHp9Ak&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=40) <br>
+0.0 - [39 - CONHECENDO A TRILHA DE CERTIFICAÇÃO NSE DA FORTINET](https://www.youtube.com/watch?v=FBdYklXZyr4&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=39) <br>
+0.0 - [42 - IMPLEMENTANDO 2FA COM FORTITOKEN](https://www.youtube.com/watch?v=8O3RDbnJl3U&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=35) <br>
+0.0 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=34) <br>
+0.0 - [DESCOMPLICANDO O HA DO FORTIGATE](https://www.youtube.com/watch?v=MGUdVXqEBqo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=33) <br>
+0.0 - [REDUNDÂNCIA ENTRE DOIS LINKS COM FORTIGATE](https://www.youtube.com/watch?v=nL4c8tIWkPo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=27) <br>
+0.0 - [VPN CLIENTE-TO-SITE UTILIZANDO IPSEC](https://www.youtube.com/watch?v=qIQ1KYbAg5I&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=26) <br>
+0.0 - [53 - Já usou o sniffer no FortiGate?](https://www.youtube.com/watch?v=Ka1DYCBp3h8&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=21) <br>
+
 1.0 - [BOOTCAMP Fortinet](http://scansource.eadbox.com/courses) - OK<br> 
 2.0 - [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) - OK <br>
 3.1 - [Fortinet Fortigate Firewall - Basic Configuration](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - OK<br>
