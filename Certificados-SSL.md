@@ -4,7 +4,7 @@
 
 [Doc Guia para TLS Conformidade com as normas](https://www.ssl.com/pt/guia/tls-conformidade-com-os-padr%C3%B5es/) <br>
 
-Associado a segurança da informação [Certificado-SSL](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/Certificado-SSL) <br>
+Associado a servidor web [Certificado-SSL](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/Certificado-SSL) <br>
 
 **Treinamentos**
 
