@@ -31,3 +31,6 @@ Associado a [GSTI Servidores Web](https://github.com/Wanderson304/GSTI-Servidore
 [Explica Proxy e Proxy-reverso](https://www.youtube.com/watch?v=bI2jDvQO0BQ) <br>
 [O que é um Proxy?](https://blog.starti.com.br/proxy/) <br>
 [How to Install Squid Proxy on CentOS 8/7/6](https://www.youtube.com/watch?v=WI424SvG7EM) <br>
+
+[O que é um proxy reverso? | Servidores proxy explicados](https://www.cloudflare.com/pt-br/learning/cdn/glossary/reverse-proxy/) <br>
+[O que é um proxy reverso](https://brightdata.com.br/blog/proxies-101/definido-por-proxy-reverso) <br>
