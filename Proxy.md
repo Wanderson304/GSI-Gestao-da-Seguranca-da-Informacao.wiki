@@ -3,8 +3,12 @@
 
 Um servidor Proxy é um computador que atua como intermediário entre uma rede local e a Internet. Por exemplo, uma empresa que tem um link Internet em apenas um computador pode instalar um servidor Proxy neste computador, e todos os outros podem acessar a Internet através do Proxy. É usado como filtro de internet e realizar bloqueios.
 
+Associado a [GSTI Servidores Web](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+Associado a [Servidores Web Nginx](https://github.com/Wanderson304/GSTI-Servidores-Web-Nginx/wiki/Reverse-Proxy) <br>
+
 **Software**
 
+- Nginx
 - Squid <br>
 - Proxy nginx <br>
 - FreeProxy <br>
@@ -22,9 +26,6 @@ Um servidor Proxy é um computador que atua como intermediário entre uma rede l
 4 - [Servidor Proxy com Squid no Linux](https://www.udemy.com/course/squid-centos7/) <br>
 5 - [Solução Firewall/Proxy com pfsense](https://www.udemy.com/course/firewall-proxy-pfsense/) <br>
 6 - [Aprenda a Criar um Servidor Proxy do Zero com Ubuntu Server](https://www.udemy.com/course/aprenda-a-criar-um-servidor-proxy-do-zero-com-ubuntu-server/) <br>
-
-Associado a [GSTI Servidores Web](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
-Associado a [Servidores WebNginx/](https://github.com/Wanderson304/GSTI-Servidores-Web-Nginx/wiki/Reverse-Proxy) <br>
 
 **Outros**
 
