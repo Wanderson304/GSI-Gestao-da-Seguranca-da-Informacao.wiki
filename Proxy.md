@@ -24,6 +24,7 @@ Um servidor Proxy é um computador que atua como intermediário entre uma rede l
 6 - [Aprenda a Criar um Servidor Proxy do Zero com Ubuntu Server](https://www.udemy.com/course/aprenda-a-criar-um-servidor-proxy-do-zero-com-ubuntu-server/) <br>
 
 Associado a [GSTI Servidores Web](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+Associado a [Servidores WebNginx/](https://github.com/Wanderson304/GSTI-Servidores-Web-Nginx/wiki/Reverse-Proxy) <br>
 
 **Outros**
 
