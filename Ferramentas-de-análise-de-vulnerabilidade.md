@@ -1,6 +1,7 @@
 
 **Ferramentas de análise de vulnerabilidade**
 
+[Burp Suite](https://www.hackingarticles.in/beginners-guide-burpsuite-payloads-part-1/) - Testar a segurança de aplicativos da Web <br>
 
 [WebInspect](https://www.microfocus.com/pt-br/products/webinspect-dynamic-analysis-dast/overview) - Varredura de Vunerabilidade Web<br>
 
