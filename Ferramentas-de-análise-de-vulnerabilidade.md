@@ -1,7 +1,7 @@
 
 **Ferramentas de análise de vulnerabilidade**
 
-[OWASP SKF](https://owasp.org/www-project-developer-guide/draft/training_education/security_knowledge_framework/) - Framework Conhecimento de Segurança- <br>
+[OWASP SKF](https://owasp.org/www-project-developer-guide/draft/training_education/security_knowledge_framework/) - Framework Conhecimento de Segurança - [Saiba Mais](https://secureby.design/) <br>
 
 [Burp Suite](https://www.hackingarticles.in/beginners-guide-burpsuite-payloads-part-1/) - Testar a segurança de aplicativos da Web <br>
 
