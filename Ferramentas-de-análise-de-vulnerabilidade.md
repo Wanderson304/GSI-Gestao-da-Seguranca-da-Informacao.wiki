@@ -11,7 +11,7 @@
 
 [Nessus Vulnerability Scanner ]() - Analises de vunerabilidade <br>
 
-[ThreatMapper (AWS/Azue](https://github.com/deepfence/ThreatMapper?fbclid=IwAR09m4vwe8LVw_SxqcWcpIXDd7wDS3Q6MRPUHls9KUd7Mw9qgGytROTf6Ss) - Runtime Vulnerability Management and Attack Path Enumeration for Cloud Native <br>
+[ThreatMapper (AWS/Azue)](https://github.com/deepfence/ThreatMapper?fbclid=IwAR09m4vwe8LVw_SxqcWcpIXDd7wDS3Q6MRPUHls9KUd7Mw9qgGytROTf6Ss) - Runtime Vulnerability Management and Attack Path Enumeration for Cloud Native <br>
 
 **Artigos**
 
