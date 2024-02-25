@@ -29,6 +29,7 @@ Associado a [Servidores Web Nginx](https://github.com/Wanderson304/GSTI-Servidor
 
 **Outros**
 
+[Proxy reverso – a espinha dorsal da arquitetura de microsserviços](https://hackernoon.com/pt/proxy-reverso,-a-espinha-dorsal-da-arquitetura-de-microsservi%C3%A7os) <br>
 [PROXY: O que é e como ele funciona?](https://www.youtube.com/watch?v=5rKaYcsITBQ&list=PLtechYmW47Y0JULUhzFlogN6hbgTB4YcE) <br>
 [Explica Proxy e Proxy-reverso](https://www.youtube.com/watch?v=bI2jDvQO0BQ) <br>
 [O que é um Proxy?](https://blog.starti.com.br/proxy/) <br>
