@@ -17,6 +17,8 @@ Associado a [Servidores Web Nginx](https://github.com/Wanderson304/GSTI-Servidor
 **Treinamentos**
 
 0.0 - [Qual é a diferença do proxy reverso?](https://www.cloudflare.com/pt-br/learning/cdn/glossary/reverse-proxy/) <br>
+0.0 - [O que é um proxy reverso?](https://www.f5.com/pt_br/glossary/reverse-proxy) <br>
+
 1.1 - [Curso Squid Proxy - Apresentação](https://www.youtube.com/watch?v=s1_r1C6VpBY&list=PLWRJ-h5JWwUztO-Oy5Jz-l47i2kiNpTxQ) - OK <br>
 1.2 - [Como configurar um servidor Proxy no Linux usando Squid 3 e ter controle sobre o uso da sua internet](https://www.youtube.com/watch?v=2kEVhYTgAg4&t=1025s) <br>
 2 - [Proxy Reverso com NGINX no Docker](https://www.youtube.com/watch?v=6i0tIxEaDjc) <br>
