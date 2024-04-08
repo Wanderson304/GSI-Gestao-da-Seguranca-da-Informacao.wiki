@@ -70,7 +70,7 @@ RDFE@12345677l
 0.0 [onfiguring basic Network Settings using the CLI](https://help.fortinet.com/fdb/5-0-0/html/source/tasks/t_network_configuration_cli.html) <br>
 1.0 [Domine um firewall Fortigate: Fundamentos e Melhores Práticas para implantação](https://www.youtube.com/watch?v=K2PI6RfKH1Y&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=1) - OK <br>
 1.0 - [Configurações iniciais - LAB](https://www.youtube.com/watch?v=vuthN91ERsA&t=140s) - OK <br>
-1.0 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - 02:10:00 <br>
+1.0 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - 02:20:00 <br>
 
 0.0 - [1 - INTRODUÇÃO A CIBERSEGURANÇA](https://www.youtube.com/watch?v=GuVu-ymE_e0&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=50) <br>
 0.0 - [2 - IMPLEMENTANDO UM FIREWALL A PARTIR DO ZERO](https://www.youtube.com/watch?v=T_dRIKMqOTQ&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=49) <br>
