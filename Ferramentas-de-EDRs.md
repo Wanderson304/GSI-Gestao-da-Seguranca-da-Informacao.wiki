@@ -7,6 +7,6 @@
 [Crowdstrike](https://www.crowdstrike.com.br/) <br>
 [Recisrsos](https://www.crowdstrike.com.br/recursos/) <br>
 [Vídeos](https://www.crowdstrike.com.br/recursos/videos/) <br>
-[Azuh](https://cve.report/vendor/wazuh) <br>
+[Wazuh](https://cve.report/vendor/wazuh) - [Doc](https://documentation.wazuh.com/current/getting-started/index.html) <br>
 
 **Outros**
