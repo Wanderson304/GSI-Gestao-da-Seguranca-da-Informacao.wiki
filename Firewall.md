@@ -150,6 +150,9 @@ RDFE@12345677l
 [Manual redundant VPN configuration](https://docs.fortinet.com/document/fortigate/6.2.9/cookbook/432685/manual-redundant-vpn-configuration) <br>
 [FortiGate Cookbook - Redundant Internet with SD-WAN (5.6)](https://www.youtube.com/watch?v=SV9YrpG_li8) <br>
 
+[Como conectar 2 FortiGate na Internet | VPN Site a Site](https://www.youtube.com/watch?v=VIOAdzZG8m0) | [[2024]] <br>
+[FortiGate Site-to-Site IPsec VPN](https://www.youtube.com/watch?v=y9U7HlhqAmA) | [[2024]] <br>
+
 **VPN com outros fabricantes**
 
 [FortiGate on AWS Set-up Tutorial | Cloud Security for AWS](https://www.youtube.com/watch?v=k5iXa2CYxpA) <br>
