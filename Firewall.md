@@ -3,6 +3,8 @@
 
 [Home](https://github.com/Wanderson304/GSI-PFsense/wiki/Treinamentos) <br>
 
+Associado a [Servidor-de-VPN](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Servidor-de-VPN) <br>
+
 Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um firewall (em português: Parede de fogo) é um dispositivo de uma rede de computadores que tem por objetivo aplicar uma política de segurança a um determinado ponto de rede.
 
 **Observação:** [Site com diversos cursos gratuitos](http://scansource.eadbox.com/) <br>
