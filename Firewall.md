@@ -210,6 +210,7 @@ _NSE 4_
  
  0 - [Basic Sonicwall](https://pt.slideshare.net/leocostaost?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview) <br>
  1 - [Sonicwall training](https://www.udemy.com/course/sonicwall-training/) <br>
+ 2 - [Network - RA](https://www.youtube.com/@NetworkRA/playlists) <br>
 
 **Artigos**
 
