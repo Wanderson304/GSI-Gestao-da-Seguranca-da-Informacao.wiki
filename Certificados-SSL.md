@@ -6,6 +6,7 @@
 
 Associado a servidor web [Certificado-SSL](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/Certificado-SSL) <br>
 Gerar Certificado auto-assinado [Gerar Certificado](https://learn.microsoft.com/pt-br/entra/identity-platform/howto-create-self-signed-certificate) <br>
+Como Importar/Exportar Certificado [Java/Keytool](https://site.crosp.org.br/uploads/editais_alterados/a6598c0bfea44d459849c0c41a5ad61e.pdf) <br>
 
 **Treinamentos**
 
