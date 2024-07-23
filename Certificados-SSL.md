@@ -18,6 +18,7 @@ Gerar Certificado auto-assinado [Gerar Certificado](https://learn.microsoft.com/
 
 **Outros**
 
+[Visão geral do TLS do Serviço de Aplicativo do Azure](https://learn.microsoft.com/pt-br/azure/app-service/overview-tls) - [[TOP]]<br>
 [SSL/TLS - O que é, Diferenças e Versões (1/3)](https://www.youtube.com/watch?v=k4R8VOJ5mJg) <br>
 [SSL/TLS - Chaves, Cipher Suites e Como Funciona (2/3)](https://www.youtube.com/watch?v=tYEY54bFNaY) <br>
 [SSL/TLS - Handshake TLS - Versão Simples e Completa (3/3)](https://www.youtube.com/watch?v=YmfjbwWYOQc) <br>
