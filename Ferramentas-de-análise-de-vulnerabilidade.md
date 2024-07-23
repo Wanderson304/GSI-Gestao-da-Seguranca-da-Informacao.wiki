@@ -4,6 +4,8 @@
 
 [OpenVAS](https://www.welivesecurity.com/br/2019/07/24/como-usar-o-openvas-para-avaliacao-de-vulnerabilidades/) - Analises de vunerabilidade de ambiente - [[TOP]]<br>
 
+[ThreatMapper (AWS/Azue)](https://github.com/deepfence/ThreatMapper?fbclid=IwAR09m4vwe8LVw_SxqcWcpIXDd7wDS3Q6MRPUHls9KUd7Mw9qgGytROTf6Ss) - Runtime Vulnerability Management and Attack Path Enumeration for Cloud Native <br>
+
 [OWASP SKF](https://owasp.org/www-project-developer-guide/draft/training_education/security_knowledge_framework/) - Framework Conhecimento de Segurança para desenvolvedor - [Saiba Mais](https://secureby.design/) <br>
 
 [Burp Suite](https://www.hackingarticles.in/beginners-guide-burpsuite-payloads-part-1/) - Testar a segurança de aplicativos da Web <br>
@@ -13,8 +15,6 @@
 [Tripwire IP360](https://www.tripwire.com/products/tripwire-ip360/) - Gerenciamneto de vunerabilidade <br>
 
 [Nessus Vulnerability Scanner ]() - Analises de vunerabilidade <br>
-
-[ThreatMapper (AWS/Azue)](https://github.com/deepfence/ThreatMapper?fbclid=IwAR09m4vwe8LVw_SxqcWcpIXDd7wDS3Q6MRPUHls9KUd7Mw9qgGytROTf6Ss) - Runtime Vulnerability Management and Attack Path Enumeration for Cloud Native <br>
 
 **Artigos**
 
