@@ -4,8 +4,10 @@
 
 [Doc Guia para TLS Conformidade com as normas](https://www.ssl.com/pt/guia/tls-conformidade-com-os-padr%C3%B5es/) <br>
 
-Associado a servidor web [Certificado-SSL](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/Certificado-SSL) <br>
+Associado a [Certificado-SSL](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/Certificado-SSL) <br>
 Associado a [Gestão certificado no Azure](https://github.com/Wanderson304/Azure-Seguranca/wiki/SSL) <br>
+Associado a [Gestão de certificado Windows Server](https://github.com/Wanderson304/Windows-Server/wiki/Certificado-%7C-Unidade-Certificadora) <br>
+
 Gerar Certificado auto-assinado [Gerar Certificado](https://learn.microsoft.com/pt-br/entra/identity-platform/howto-create-self-signed-certificate) <br>
 Como Importar/Exportar Certificado [Java/Keytool](https://site.crosp.org.br/uploads/editais_alterados/a6598c0bfea44d459849c0c41a5ad61e.pdf) <br>
 
