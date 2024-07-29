@@ -33,7 +33,7 @@ Associado a [Servidores Web Nginx](https://github.com/Wanderson304/GSTI-Servidor
 
 **Outros**
 
-[Proxysite](https://www.proxysite.com/pt/#google_vignette) - [[Usado para testar de Trafego de rotas mundial - Traffic Manager]] <br>
+[Proxysite](https://www.proxysite.com/pt/#google_vignette) - [[Usado para testar acesso de outros países - Traffic Manager]] <br>
 [Como Configurar um Proxy Reverso (Passo a Passo para Nginx e Apache)](https://kinsta.com/pt/blog/proxy-reverso/)  - [[TOP]] <br>
 [Proxy reverso – a espinha dorsal da arquitetura de microsserviços](https://hackernoon.com/pt/proxy-reverso,-a-espinha-dorsal-da-arquitetura-de-microsservi%C3%A7os) <br>
 [PROXY: O que é e como ele funciona?](https://www.youtube.com/watch?v=5rKaYcsITBQ&list=PLtechYmW47Y0JULUhzFlogN6hbgTB4YcE) <br>
