@@ -32,6 +32,7 @@ Como Importar/Exportar Certificado [Java/Keytool](https://site.crosp.org.br/uplo
 [**Instalação de SSL em vários modelos de S.O**](https://br.godaddy.com/help/instalar-meu-certificado-ssl-16623) <br>
 [**How can I export my private key from a Java Keytool keystore?**](https://security.stackexchange.com/questions/3779/how-can-i-export-my-private-key-from-a-java-keytool-keystore) <br>
 [Exportar certificado PEM, CRT e KEY](https://www.projetoacbr.com.br/forum/topic/73380-exportar-certificado-pem-crt-e-key/) <br>
+[Como Exportar o Certificado Digital para formato PKCS # 12/.PFX](https://support.globalsign.com/pt-br/assinatura-digital/personalsign/como-exportar-fazer-back-em-diferentes-formatos/exportar-certificado-digital-para-pkcs-12pfx) <br>
 
 **Ferramentas**
 
