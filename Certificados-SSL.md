@@ -31,6 +31,7 @@ Como Importar/Exportar Certificado [Java/Keytool](https://site.crosp.org.br/uplo
 [Automatizando a geração de certificados SSL locais para ambientes de desenvolvimento](https://www.treinaweb.com.br/blog/automatizando-a-geracao-de-certificados-ssl-locais-para-ambientes-de-desenvolvimento/) - OK <br>
 [**Instalação de SSL em vários modelos de S.O**](https://br.godaddy.com/help/instalar-meu-certificado-ssl-16623) <br>
 [**How can I export my private key from a Java Keytool keystore?**](https://security.stackexchange.com/questions/3779/how-can-i-export-my-private-key-from-a-java-keytool-keystore) <br>
+[Exportar certificado PEM, CRT e KEY](https://www.projetoacbr.com.br/forum/topic/73380-exportar-certificado-pem-crt-e-key/) <br>
 
 **Ferramentas**
 
