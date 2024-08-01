@@ -34,7 +34,7 @@ Como Importar/Exportar Certificado [Java/Keytool](https://site.crosp.org.br/uplo
 [Exportar certificado PEM, CRT e KEY](https://www.projetoacbr.com.br/forum/topic/73380-exportar-certificado-pem-crt-e-key/) <br>
 [Como Exportar o Certificado Digital para formato PKCS # 12/.PFX](https://support.globalsign.com/pt-br/assinatura-digital/personalsign/como-exportar-fazer-back-em-diferentes-formatos/exportar-certificado-digital-para-pkcs-12pfx) [[TOP]]<br>
 [Como exportar / Fazer back-up em diferentes formatos](https://support.globalsign.com/pt-br/assinatura-digital/personalsign/como-exportar-fazer-back-em-diferentes-formatos) [[TOP]]<br>
-[Gerar certificado seguro e converter para .pfx](https://www.udemy.com/course/azureinfraestrutura/learn/lecture/44830333#overview) - [[TOP]]<br>
+[Gerar certificado seguro e converter para .pfx - instalando no IIS](https://www.udemy.com/course/azureinfraestrutura/learn/lecture/44830333#overview) - [[TOP]]<br>
 
 **Ferramentas**
 
