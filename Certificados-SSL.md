@@ -41,6 +41,8 @@ Como Importar/Exportar Certificado [Java/Keytool](https://site.crosp.org.br/uplo
 [Punchsalad](https://punchsalad.com/ssl-certificate-generator/) - [[Gerador de SSL gratuito- 90 dias]] <br>
 [Zerossl](https://zerossl.com) - [[Gerador de SSL gratuito- 90 dias]] <br>
 [Openssl](https://openssl-library.org/source/) - [[Gerador e gerenciador de SSL]] <br> 
+[SSLshopper](https://sslshopper.com/ssl-converter.html) - [[Converter Certificado para .pfx]]<br>
+
 [Analisador de certificado](https://www.ssllabs.com/ssltest/analyze.html?d=assessment.bravogrc.com) <br>
 [Gerar certificado gratuito](https://zerossl.com/) <br>
 [Converter certificado para .pfx](https://www.webdanfe.com.br/certificados/manual/Manual-exportacao-do-certificado-A1-para-pfx.php) <br>
