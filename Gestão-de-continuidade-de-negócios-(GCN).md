@@ -10,7 +10,7 @@
 
 Associado a [GSI Gestao de Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [Azure Site Recovery](https://github.com/Wanderson304/Azure-Geral/wiki/9.5-Azure-Site-Recovery) <br>
-Associado a [GSTI Governaca de TI](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/0-Forma%C3%A7%C3%A3o) <br>
+Associado a [GSTI Governança de TI](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/0-Forma%C3%A7%C3%A3o) <br>
 
 **Normas e Padrões**
 
