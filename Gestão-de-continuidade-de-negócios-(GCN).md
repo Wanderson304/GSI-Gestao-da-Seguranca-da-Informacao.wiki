@@ -8,7 +8,7 @@
 [Guia continuidade negocios](http://www.abrapp.org.br/GuiasManuais/guia_continuidade_negocios.pdf) <br>
 [Modelos de plano de continuidade de negócios](https://safetyculture.com/pt-br/listas-de-verificacao/plano-de-continuidade-de-negocios/) <br>
 
-Associado a [GSI Gestao de Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki) <br>
+Associado a [GSI Gestao de Risco](https://github.com/Wanderson304/GSI-Gestao-de-Risco/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [Azure-Site-Recovery](https://github.com/Wanderson304/Azure-Geral/wiki/9.5-Azure-Site-Recovery) <br>
 
 **Normas e Padrões**
