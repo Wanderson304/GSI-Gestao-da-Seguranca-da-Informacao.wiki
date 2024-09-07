@@ -76,7 +76,7 @@ RDFE@12345677l
 1.0 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - OK<br>
 
 0.0 - [1 - INTRODUÇÃO A CIBERSEGURANÇA](https://www.youtube.com/watch?v=GuVu-ymE_e0&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=50) - OK <br>
-0.0 - [1 - VPN CLIENT - TO - SITE UTILIZANDO SSL-VPN](https://www.youtube.com/watch?v=mopEcRM_9bo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=71) - ...<br>
+0.0 - [1 - VPN CLIENT - TO - SITE UTILIZANDO SSL-VPN](https://www.youtube.com/watch?v=mopEcRM_9bo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=71) - 00:40:00<br>
 0.0 - [2 - IMPLEMENTANDO UM FIREWALL A PARTIR DO ZERO](https://www.youtube.com/watch?v=T_dRIKMqOTQ&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=49) <br>
 0.0 - [3 - ATAQUE, CONCEITOS E TÉCNICAS](https://www.youtube.com/watch?v=dPTRnQPI85Q&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=48) <br>
 0.0 - [4 - IMPLEMENTANDO FIREWALL DE SEGMENTAÇÃO INTERNA](https://www.youtube.com/watch?v=qzDWNlfLm8U&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=47) <br>
