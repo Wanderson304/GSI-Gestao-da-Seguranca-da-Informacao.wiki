@@ -79,7 +79,7 @@ RDFE@12345677l
 0.0 - [1 - VPN CLIENT - TO - SITE UTILIZANDO SSL-VPN](https://www.youtube.com/watch?v=mopEcRM_9bo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=71) - 
  OK<br>
 0.0 - [2 - IMPLEMENTANDO UM FIREWALL A PARTIR DO ZERO](https://www.youtube.com/watch?v=T_dRIKMqOTQ&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=49) - OK <br>
-0.0 - [REDUNDÂNCIA ENTRE DOIS LINKS COM FORTIGATE](https://www.youtube.com/watch?v=nL4c8tIWkPo) 7:00 <br>
+0.0 - [REDUNDÂNCIA ENTRE DOIS LINKS COM FORTIGATE](https://www.youtube.com/watch?v=nL4c8tIWkPo) - 7:00 <br>
 0.0 - [4 - IMPLEMENTANDO FIREWALL DE SEGMENTAÇÃO INTERNA](https://www.youtube.com/watch?v=qzDWNlfLm8U&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=47) <br>
 0.0 - [5 - SD-WAN COM FUNCIONALIDADES DE SEGURANÇA A PARTIR DO ZERO](https://www.youtube.com/watch?v=PwvTMCEsIt0&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=46) <br>
 0.0 - [6 - IMPLEMENTANDO VPN IPSEC SITE - TO - SITE](https://www.youtube.com/watch?v=wQJtTsTBKwg&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=45) <br>
