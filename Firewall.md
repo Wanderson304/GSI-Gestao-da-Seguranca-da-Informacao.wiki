@@ -86,7 +86,7 @@ RDFE@12345677l
 0.0 - [5 - SD-WAN COM FUNCIONALIDADES DE SEGURANÇA A PARTIR DO ZERO](https://www.youtube.com/watch?v=PwvTMCEsIt0&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=46) <br>
 0.0 - [6 - IMPLEMENTANDO VPN IPSEC SITE - TO - SITE](https://www.youtube.com/watch?v=wQJtTsTBKwg&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=45) <br>
 0.0 - [7 - VPN CLIENT - TO - SITE UTILIZANDO SSL-VPN](https://www.youtube.com/watch?v=mopEcRM_9bo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=44) <br>
-0.0 - [Workshop SD-WAN](https://www.youtube.com/playlist?list=PL6BTdBqzl1oZ7csTsAX1e-tn7islHEEII) <br>
+0.0 - [8 - Workshop SD-WAN](https://www.youtube.com/playlist?list=PL6BTdBqzl1oZ7csTsAX1e-tn7islHEEII) <br>
 0.0 - [12 - FORTIGATE SECURE SD-WAN](https://www.youtube.com/watch?v=ftd3ZJEcRBA&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=43) <br>
 0.0 - [19 - A IMPORTÂNCIA DE CIBERSEGURANÇA PARA OT (PARTE 02)](https://www.youtube.com/watch?v=bWuUB5KnRI8&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=42) <br>
 0.0 - [21 - NETWORK ACCESS CONTROL (PARTE 02)](https://www.youtube.com/watch?v=94deqcKmMZ4&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=41) <br>
