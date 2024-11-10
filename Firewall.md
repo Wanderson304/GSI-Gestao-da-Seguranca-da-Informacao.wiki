@@ -70,6 +70,7 @@ RDFE@12345677l
 [Doc Fortinet](https://docs.fortinet.com/document/fortigate/5.4.0/cookbook/168495) <br>
 [KB Fortinet](https://kb.fortinet.com/kb/search.do) <br>
 
+[CONFIGURAÇÕES INICIAIS EM UM FORTIGATE NOVO! FORTINET FORTIGATE 40F](https://www.youtube.com/watch?v=WyY9-zqbMEw) - [[PADRÃO]] <br>
 0.0 [onfiguring basic Network Settings using the CLI](https://help.fortinet.com/fdb/5-0-0/html/source/tasks/t_network_configuration_cli.html) <br>
 1.0 [Domine um firewall Fortigate: Fundamentos e Melhores Práticas para implantação](https://www.youtube.com/watch?v=K2PI6RfKH1Y&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=1) - OK <br>
 1.0 - [Configurações iniciais - LAB](https://www.youtube.com/watch?v=vuthN91ERsA&t=140s) - OK <br>
