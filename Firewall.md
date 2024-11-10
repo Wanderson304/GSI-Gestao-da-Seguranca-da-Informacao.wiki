@@ -85,6 +85,8 @@ RDFE@12345677l
 0.0 - [FORTINET - Como Configurar SSL VPN no Fortigate 7.0.3 (Básico)](https://www.youtube.com/watch?v=esWfkpG1ozQ) <br>
 0.0 - [Fortinet - Como configurar VLAN no Firewall Fortigate](https://www.youtube.com/watch?v=Ld-LxHgnWoA) <br>
 0.0 - [5 - SD-WAN COM FUNCIONALIDADES DE SEGURANÇA A PARTIR DO ZERO](https://www.youtube.com/watch?v=PwvTMCEsIt0&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=46) <br>
+
+0.0 - [Descomplicando o FortiGate](https://www.youtube.com/playlist?list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ) <br>
 0.0 - [6 - IMPLEMENTANDO VPN IPSEC SITE - TO - SITE](https://www.youtube.com/watch?v=wQJtTsTBKwg&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=45) <br>
 0.0 - [7 - VPN CLIENT - TO - SITE UTILIZANDO SSL-VPN](https://www.youtube.com/watch?v=mopEcRM_9bo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=44) <br>
 0.0 - [8 - Workshop SD-WAN](https://www.youtube.com/playlist?list=PL6BTdBqzl1oZ7csTsAX1e-tn7islHEEII) <br>
