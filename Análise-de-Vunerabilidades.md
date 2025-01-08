@@ -15,4 +15,4 @@
 **Tools**
 
 [Nessus](https://cybersecurity-why-for-me.blogspot.com/2022/09/nessus-vulnerability-scanner-tool.html?fbclid=IwAR04m21LZQdCcS-n-cq8F0HfA7bWD6JL0BJXBBo3jSmgrbmEMjQqrFEEHH8) <br>
-[Validar/Pesquisar Rash](https://threatinfo.net/) <br>
+[threatinfo](https://threatinfo.net/) - [[Validar/Pesquisar Rash]]<br>
