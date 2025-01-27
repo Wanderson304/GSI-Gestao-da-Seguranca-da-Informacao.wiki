@@ -115,7 +115,7 @@ RDFE@12345677l
 9.1 - [Fortigate Firewall Administration Course](https://www.udemy.com/course/fortigate-firewall-administration-course/) <br>
 9.2 - [Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) <br>
 9.3 - [Coletancia Fortigate](https://www.youtube.com/watch?v=WxUWyxDCQhc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL&index=9) <br>
-9.10 - [Labs Fortigate - 2024](https://www.youtube.com/watch?v=FnAhJTnY5Cs&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=1) <br>
+9.10 - [Labs Fortigate e Cisco- 2024](https://www.youtube.com/watch?v=FnAhJTnY5Cs&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=1) <br>
 
 **Outros**
 
