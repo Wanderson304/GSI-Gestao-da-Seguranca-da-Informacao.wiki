@@ -4,6 +4,7 @@ Foco no conhecimento de segurança da informação.  <br>
 Leia todas as normas de segurança da família [ISO/IEC 27000](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Normas-de-Seguran%C3%A7a) <br>
 
 Associado a [Node-JS/Segurança](https://github.com/Wanderson304/Dev-NodeJS/wiki/Seguran%C3%A7a) <br>
+Associado a [Detecção e intrusão](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Detec%C3%A7%C3%A3o-de-intrusos) <br>
 
 **Básico**
 
