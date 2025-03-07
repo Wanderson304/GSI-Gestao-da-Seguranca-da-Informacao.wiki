@@ -79,7 +79,6 @@ RDFE@12345677l
 1.7 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) - OK<br>
  1.8 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - ... <br>
  1.9 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 12 - 00:10:00  <br>
- 2.1 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
  
  2.3 - [Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) <br>
  2.4 - [Coletancia Fortigate](https://www.youtube.com/watch?v=WxUWyxDCQhc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL&index=9) <br>
@@ -87,9 +86,10 @@ RDFE@12345677l
  2.6- [CONFIGURANDO DNAT FIREWALL FORTIGATE](https://www.youtube.com/watch?v=hsjey_xGVnc) - [[Liberar acesso externo]] <br>
  2.7 - [DNATs e VIPS no FORTIGATE! AULA COMPLETA](https://www.youtube.com/watch?v=qKNyCotVgK0) <br>
  2.8 - [Aprendendo Fortigate Firewall do Zero ao Avançado (NSE4)](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/?srsltid=AfmBOor1LDLBRV-jeKbHXxzOtZtKLOsqn4ajJCbhhnDA6EHdocepY7bv&couponCode=KEEPLEARNINGBR) <br>
+2.9 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
 
 
-[CONFIGURAÇÕES INICIAIS EM UM FORTIGATE NOVO! FORTINET FORTIGATE 40F](https://www.youtube.com/watch?v=WyY9-zqbMEw) - [[PADRÃO]] <br>
+0.0 - [CONFIGURAÇÕES INICIAIS EM UM FORTIGATE NOVO! FORTINET FORTIGATE 40F](https://www.youtube.com/watch?v=WyY9-zqbMEw) - [[PADRÃO]] <br>
 0.0 [onfiguring basic Network Settings using the CLI](https://help.fortinet.com/fdb/5-0-0/html/source/tasks/t_network_configuration_cli.html) <br>
 1.0 [Domine um firewall Fortigate: Fundamentos e Melhores Práticas para implantação](https://www.youtube.com/watch?v=K2PI6RfKH1Y&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=1) - OK <br>
 1.0 - [Configurações iniciais - LAB](https://www.youtube.com/watch?v=vuthN91ERsA&t=140s) - OK <br>
