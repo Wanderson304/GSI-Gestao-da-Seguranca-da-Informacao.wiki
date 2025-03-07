@@ -70,6 +70,25 @@ RDFE@12345677l
 [Doc Fortinet](https://docs.fortinet.com/document/fortigate/5.4.0/cookbook/168495) <br>
 [KB Fortinet](https://kb.fortinet.com/kb/search.do) <br>
 
+1.0 - [BOOTCAMP Fortinet](http://scansource.eadbox.com/courses) - OK<br> 
+1.2 - [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) - OK <br>
+1.3 - [Fortinet Fortigate Firewall - Basic Configuration](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - OK<br>
+1.4 - [Fortinet SDWAN Básico](https://www.youtube.com/watch?v=DhaJrw-wbtc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL) - OK <br>
+1.5 - [Troubleshooting Firewall Fortigate - High CPU Usage by IPSENGINE - [FORTIACADEMY]](https://www.youtube.com/watch?v=X2nIFwl8Hm8&list=PLFf4J8ol5tSOuy52CIgcvI6vyrBOGBt6b) - OK<br>
+1.6 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) - OK<br>
+1.7 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) - OK<br>
+ 1.8 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - ... <br>
+ 1.9 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 12 - 00:10:00  <br>
+ 2.1 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
+ 
+ 2.3 - [Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) <br>
+ 2.4 - [Coletancia Fortigate](https://www.youtube.com/watch?v=WxUWyxDCQhc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL&index=9) <br>
+ 2.5- [Labs Fortigate e Cisco- 2024](https://www.youtube.com/watch?v=FnAhJTnY5Cs&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=1) <br>
+ 2.6- [CONFIGURANDO DNAT FIREWALL FORTIGATE](https://www.youtube.com/watch?v=hsjey_xGVnc) - [[Liberar acesso externo]] <br>
+ 2.7 - [DNATs e VIPS no FORTIGATE! AULA COMPLETA](https://www.youtube.com/watch?v=qKNyCotVgK0) <br>
+ 2.8 - [Aprendendo Fortigate Firewall do Zero ao Avançado (NSE4)](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/?srsltid=AfmBOor1LDLBRV-jeKbHXxzOtZtKLOsqn4ajJCbhhnDA6EHdocepY7bv&couponCode=KEEPLEARNINGBR) <br>
+
+
 [CONFIGURAÇÕES INICIAIS EM UM FORTIGATE NOVO! FORTINET FORTIGATE 40F](https://www.youtube.com/watch?v=WyY9-zqbMEw) - [[PADRÃO]] <br>
 0.0 [onfiguring basic Network Settings using the CLI](https://help.fortinet.com/fdb/5-0-0/html/source/tasks/t_network_configuration_cli.html) <br>
 1.0 [Domine um firewall Fortigate: Fundamentos e Melhores Práticas para implantação](https://www.youtube.com/watch?v=K2PI6RfKH1Y&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=1) - OK <br>
@@ -101,23 +120,6 @@ RDFE@12345677l
 0.0 - [REDUNDÂNCIA ENTRE DOIS LINKS COM FORTIGATE](https://www.youtube.com/watch?v=nL4c8tIWkPo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=27) <br>
 0.0 - [VPN CLIENTE-TO-SITE UTILIZANDO IPSEC](https://www.youtube.com/watch?v=qIQ1KYbAg5I&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=26) <br>
 0.0 - [53 - Já usou o sniffer no FortiGate?](https://www.youtube.com/watch?v=Ka1DYCBp3h8&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=21) <br>
-
-1.0 - [BOOTCAMP Fortinet](http://scansource.eadbox.com/courses) - OK<br> 
-2.0 - [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) - OK <br>
-3.1 - [Fortinet Fortigate Firewall - Basic Configuration](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - OK<br>
-3.2 - [Fortinet SDWAN Básico](https://www.youtube.com/watch?v=DhaJrw-wbtc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL) - OK <br>
-4.0 - [Troubleshooting Firewall Fortigate - High CPU Usage by IPSENGINE - [FORTIACADEMY]](https://www.youtube.com/watch?v=X2nIFwl8Hm8&list=PLFf4J8ol5tSOuy52CIgcvI6vyrBOGBt6b) - OK<br>
- 6.0 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) - OK<br>
- 7.0 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) - OK<br>
- 7.1 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) <br>
- 8.0 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 12 - 00:10:00  <br>
- 9.0 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
-9.1 - [Fortigate Firewall Administration Course](https://www.udemy.com/course/fortigate-firewall-administration-course/) <br>
-9.2 - [Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) <br>
-9.3 - [Coletancia Fortigate](https://www.youtube.com/watch?v=WxUWyxDCQhc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL&index=9) <br>
-9.10 - [Labs Fortigate e Cisco- 2024](https://www.youtube.com/watch?v=FnAhJTnY5Cs&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=1) <br>
-10 - [CONFIGURANDO DNAT FIREWALL FORTIGATE](https://www.youtube.com/watch?v=hsjey_xGVnc) - [[Liberar acesso externo]] <br>
-11 - [DNATs e VIPS no FORTIGATE! AULA COMPLETA](https://www.youtube.com/watch?v=qKNyCotVgK0) <br>
 
 **Outros**
 
