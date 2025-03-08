@@ -21,6 +21,7 @@ Associado a [CSIRT](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-I
 1 - [SOC Brazil - Wazuh (Marcius da Costa Silveira)](https://www.youtube.com/watch?v=Z3P1gGM5Afg) <br> 
 2 - [Curso Wazuh 4.3.10](https://www.youtube.com/watch?v=wT_z5fRnoXc&list=PLYwuH4Jfk8_Gzwsvf0irpB0baCBX4t4cB) <br>
 3 - [Curso de SIEM Wazuh do Zero ao Avançado na Prática!](https://www.udemy.com/course/curso-de-siem-wazuh-do-zero-ao-avancado-na-pratica/) <br> 
+4 - [Wazuh - Segurança de alto nível mesclando SIEM e XDR](https://www.udemy.com/course/wazuh-plataforma-de-seguranca/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_GammaCatchall_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=Gamma&funnel=Conversion&utm_content=&utm_term=_._ag_171903008064_._ad_706479958704_._kw__._de_c_._dm__._pl__._ti_dsa-1456167871416_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQiAz6q-BhCfARIsAOezPxmSHs0tj4vHpaXEG3qrrNDhqsjYzUTVjVT-13B7N6pYRStdRNsAFUYaAssKEALw_wcB) <br>
 
 **QRadar**
 
