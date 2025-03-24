@@ -22,9 +22,7 @@ Uma solução rápida e com um bom custo benefício é um servidor Firewall. Um 
 
  1 - [PFSense: Solução completa de firewall](https://www.udemy.com/course/firewall-pfsense/) - OK <br>
  2 - [Aprenda o Firewall pfSense do zero ao avançado!](https://www.udemy.com/course/aprenda-o-firewall-pfsense-do-zero-ao-avancado/) ... <br>
- 3 - [PFSense - Pacotes adicionais](https://www.udemy.com/course/pfsense-pacotes-adicionais/) <br>
-
-[Appliance Firewall pfSense BM4A](https://www.youtube.com/watch?v=q9oMLkambDw) - Tente comprar um para estudos... <br>
+ 3 - [Aprenda Firewall pfsense v2024 - Direto ao assunto](https://www.udemy.com/course/aprenda-firewall-pfsense-v2023/?srsltid=AfmBOorPk15f7PEnGdIqhnu9cNTEEsgFJ-5eMlsoZnXynSHxZT_jJ8aB&couponCode=2021PM25) <br>
 
 **Proxy**
 
