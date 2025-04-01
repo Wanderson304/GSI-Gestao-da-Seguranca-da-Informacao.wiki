@@ -6,6 +6,7 @@
 
 Associado a [Redes/Protocolos-mais-importantes](https://github.com/Wanderson304/GSTI-Redes/wiki/Protocolos-mais-importantes) <br>
 
+Associado a [Protocolos importantes](https://github.com/Wanderson304/GSTI-Redes-Protocolos/wiki/02-%E2%80%90-SSL) <br>
 Associado a [Certificado-SSL](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/Certificado-SSL) <br>
 Associado a [Gestão certificado no Azure](https://github.com/Wanderson304/Azure-Seguranca/wiki/SSL) <br>
 Associado a [Gestão de certificado Windows Server](https://github.com/Wanderson304/Windows-Server/wiki/Certificado-%7C-Unidade-Certificadora) <br>
