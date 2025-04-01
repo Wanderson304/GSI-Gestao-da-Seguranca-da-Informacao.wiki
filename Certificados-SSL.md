@@ -4,8 +4,6 @@
 
 [Doc Guia para TLS Conformidade com as normas](https://www.ssl.com/pt/guia/tls-conformidade-com-os-padr%C3%B5es/) <br>
 
-Associado a [Redes/Protocolos-mais-importantes](https://github.com/Wanderson304/GSTI-Redes/wiki/Protocolos-mais-importantes) <br>
-
 Associado a [Protocolos importantes](https://github.com/Wanderson304/GSTI-Redes-Protocolos/wiki/02-%E2%80%90-SSL) <br>
 Associado a [Certificado-SSL](https://github.com/Wanderson304/GSTI-Servidores-Web/wiki/Certificado-SSL) <br>
 Associado a [Gestão certificado no Azure](https://github.com/Wanderson304/Azure-Seguranca/wiki/SSL) <br>
