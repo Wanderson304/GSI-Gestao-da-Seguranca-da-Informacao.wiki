@@ -11,6 +11,8 @@ Criptografia é a prática de codificar e decodificar dados. Quando os dados sã
 )<br>
 [Tipos de criptografia: conheça os 10 mais usados e como funciona cada um](https://blog.validcertificadora.com.br/tipos-de-criptografia-conheca-os-10-mais-usados-e-como-funciona-cada-um/) <br>
 [Criptografia Simétrica e Assimétrica: Qual a diferença entre elas?](https://cryptoid.com.br/banco-de-noticias/29196criptografia-simetrica-e-assimetrica/) <br>
+[(Básico) Criptografia de Arquivos](https://www.udemy.com/course/basico-criptografia-de-arquivos/?couponCode=2021PM25) <br>
+[Curso Completo de Criptografía de cero a experto](https://www.udemy.com/course/curso-completo-de-criptografia-para-blockchain/?srsltid=AfmBOopcprUpTgekZgvaLvsBO5-ZtO-4cqjjXt3Rtbnkbra92nfhYWe4&couponCode=2021PM25) <br>
 
 **Software de Criptografia** 
 
