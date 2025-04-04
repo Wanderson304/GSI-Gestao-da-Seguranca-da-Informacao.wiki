@@ -77,7 +77,7 @@ RDFE@12345677l
 1.6 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) - OK<br>
 1.7 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) - OK<br>
  1.8 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - ... <br>
- 1.9 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 12 - 00:10:00  <br>
+ 1.9 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 01 - ...  <br>
  
  2.3 - [Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) <br>
  2.4 - [Coletancia Fortigate](https://www.youtube.com/watch?v=WxUWyxDCQhc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL&index=9) <br>
