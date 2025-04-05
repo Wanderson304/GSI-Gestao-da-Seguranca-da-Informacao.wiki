@@ -79,9 +79,6 @@ RDFE@12345677l
  1.8 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - ... <br>
  1.9 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) - 01 - ...  <br>
  
- 2.3 - [Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) <br>
- 2.4 - [Coletancia Fortigate](https://www.youtube.com/watch?v=WxUWyxDCQhc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL&index=9) <br>
- 2.5- [Labs Fortigate e Cisco- 2024](https://www.youtube.com/watch?v=FnAhJTnY5Cs&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=1) <br>
  2.6- [CONFIGURANDO DNAT FIREWALL FORTIGATE](https://www.youtube.com/watch?v=hsjey_xGVnc) - [[Liberar acesso externo]] <br>
  2.7 - [DNATs e VIPS no FORTIGATE! AULA COMPLETA](https://www.youtube.com/watch?v=qKNyCotVgK0) <br>
  2.8 - [Aprendendo Fortigate Firewall do Zero ao Avançado (NSE4)](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/?srsltid=AfmBOor1LDLBRV-jeKbHXxzOtZtKLOsqn4ajJCbhhnDA6EHdocepY7bv&couponCode=KEEPLEARNINGBR) <br>
@@ -121,6 +118,10 @@ RDFE@12345677l
 0.0 - [53 - Já usou o sniffer no FortiGate?](https://www.youtube.com/watch?v=Ka1DYCBp3h8&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=21) <br>
 
 **Outros**
+
+ 2.3 - [Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) - [[Coletania consulta]] <br>
+ 2.4 - [Coletancia Fortigate](https://www.youtube.com/watch?v=WxUWyxDCQhc&list=PLY0XxLmZzNlm4MOp0zatE3B9DxfRHOduL&index=9) [[Coletania consulta]] <br>
+ 2.5- [Labs Fortigate e Cisco- 2024](https://www.youtube.com/watch?v=FnAhJTnY5Cs&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=1) [[Coletania consulta]] <br>
 
 [ Video SAML / SSO Fortigate e Azure](https://www.youtube.com/watch?v=nDH2wvveLrI) - Video <br>
 [ Doc SAML / SSO Fortigate e Azure](https://learn.microsoft.com/pt-br/entra/identity/saas-apps/fortigate-ssl-vpn-tutorial) - Video <br>
