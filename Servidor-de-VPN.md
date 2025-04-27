@@ -16,7 +16,7 @@ Associado a [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-d
 
 [Doc OpenVPN](https://openvpn.net/community-resources/reference-manual-for-openvpn-2-4/) <br>
 
-0.0 - [OpenVPN](https://www.youtube.com/watch?v=MYHnsqLxVA4&list=PLlCcEpM_-A5KkK35IWc6QY8jocRWLA9eq) <br>
+0.0 - [OpenVPN](https://www.youtube.com/watch?v=HdCm-rDBk4I&list=PLlCcEpM_-A5KkK35IWc6QY8jocRWLA9eq&index=1) <br>
 1 - [Curso OpenVPN](https://www.youtube.com/watch?v=MYHnsqLxVA4&list=PLlCcEpM_-A5KkK35IWc6QY8jocRWLA9eq) <br>
 2 - [VPN Cliente/Servidor com OpenVPN](https://www.youtube.com/watch?v=QCkBGwGm93o) <br>
 3 - [Servidor VPN com OpenVPN](https://www.udemy.com/course/servidor-openvpn/) <br>
