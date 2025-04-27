@@ -1,6 +1,7 @@
 **Servidor de VPN**
 
 Associado a [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall) <br>
+Associado a [CentOS/VPN](https://github.com/Wanderson304/Linux-CentOS/wiki/Network) <br>
 
 **Pritunl**
 
