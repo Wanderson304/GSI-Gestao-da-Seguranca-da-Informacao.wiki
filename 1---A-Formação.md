@@ -38,3 +38,4 @@ Ao passar nos três exames da EXIN acima, você receberá um certificado adicion
 1 - [Computer Networks Security from Scratch to Advanced](https://www.udemy.com/course/computer-networks-security-from-scratch-to-advnaced/) <br>
 2 - [Network Hacking Continued - Intermediate to Advanced](https://www.udemy.com/course/network-hacking-continued-intermediate-to-advanced/) <br>
 
+Siga para formação em [Redes](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/1---B-Forma%C3%A7%C3%A3o-Redes) <br>
