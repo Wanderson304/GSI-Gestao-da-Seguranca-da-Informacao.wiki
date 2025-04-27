@@ -22,7 +22,8 @@ Associado a [Detecção e intrusão](https://github.com/Wanderson304/GSI-Gestao-
 
 **Avançado**
 
-1 - [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informcao/wiki/Firewall) <br>
+1.0 - [Segurança em API](https://github.com/Wanderson304/GSI-OWASP-Top-10-API/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+1.1 - [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informcao/wiki/Firewall) <br>
 
     Certificação - EXIN Cyber & IT Security Foundation
 
