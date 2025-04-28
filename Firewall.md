@@ -114,6 +114,7 @@ RDFE@12345677l
 0.0 - [REDUNDÂNCIA ENTRE DOIS LINKS COM FORTIGATE](https://www.youtube.com/watch?v=nL4c8tIWkPo&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=27) <br>
 0.0 - [VPN CLIENTE-TO-SITE UTILIZANDO IPSEC](https://www.youtube.com/watch?v=qIQ1KYbAg5I&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=26) <br>
 0.0 - [53 - Já usou o sniffer no FortiGate?](https://www.youtube.com/watch?v=Ka1DYCBp3h8&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=21) <br>
+0.0 - [FortiGate Administrator](https://www.secinfra.com.br/fcp-fortigateadministrator/?src=biolink) - [[TOP]] <br>
 
 **Outros**
 
