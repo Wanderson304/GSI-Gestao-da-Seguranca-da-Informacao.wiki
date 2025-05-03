@@ -1,5 +1,7 @@
 **Formação Redes**
 
+Associado a [Redes/Segurança](https://github.com/Wanderson304/GSTI-Redes/wiki/Seguran%C3%A7a) <br>
+
 1.0 - [Testes de Invasão a Redes](https://www.udemy.com/course/curso-de-pentest-testes-de-invasao-a-redes/) <br>
 2.0 - [Ethical Hacking - Invasão de Sistemas (System Hacking)](https://www.udemy.com/course/hacker-invasao-de-sistemas-system-hacking/) <br>
 3.0 - [Curso de Pentest - Testes de Invasão a Redes](https://www.udemy.com/course/curso-de-pentest-testes-de-invasao-a-redes/) <br>
