@@ -128,6 +128,7 @@ RDFE@12345677l
 
 [Parte 1 - Configurando SAML no AZURE ! Para uso de MFA Gratuito em VPN SSL Fortigate!](https://www.youtube.com/watch?v=35_NUuzCfQA) <br>
 [Parte 2 - Configurando Autenticação SAML no Fortigate via Azure! MFA Gratuito em SSL VPN Fortigate!](https://www.youtube.com/watch?v=Ytz8t1F9SgY) <br>
+[Fortigate e LDAPS: Garantindo a Segurança na Integração com Windows AD](https://www.youtube.com/watch?v=oxyhHt6tDoc) <br>
 
 [Fortigate Firewall Troubleshooting : Become Expert in 30 minutes](https://www.youtube.com/watch?v=rDlhMJ9EKkE) <br>
 [ATivação fortigate](https://www.youtube.com/watch?v=41YZMGthw4U) <br>
