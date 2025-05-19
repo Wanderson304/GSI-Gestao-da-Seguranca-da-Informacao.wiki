@@ -78,6 +78,7 @@ RDFE@12345677l
 1.8 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - OK <br>
 1.9 - [Descomplicando o FortiGate](https://www.youtube.com/playlist?list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ) - [[BASE]] - Aula 05 - 07:00 <br>
 1.9 - [Aprendendo Fortigate Firewall do Zero ao Avançado (NSE4)](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/?srsltid=AfmBOor1LDLBRV-jeKbHXxzOtZtKLOsqn4ajJCbhhnDA6EHdocepY7bv&couponCode=KEEPLEARNINGBR) <br>
+1.10 - [FORTILABs FORTIGATE - 1](https://www.youtube.com/playlist?list=PLpK4PFaP2uLFYhI_pxZ5EU5PSnPZnSR0z) <br>
 2.9 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
 2.10 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
 
@@ -168,6 +169,7 @@ RDFE@12345677l
 
 [Como conectar 2 FortiGate na Internet | VPN Site a Site](https://www.youtube.com/watch?v=VIOAdzZG8m0) | [[2024]] <br>
 [FortiGate Site-to-Site IPsec VPN](https://www.youtube.com/watch?v=y9U7HlhqAmA) | [[2024]] <br>
+[VLANs EM FIREWALLs FORTIGATE](https://www.youtube.com/watch?v=ago8LMxBmwU) <br>
 
 **VPN com outros fabricantes**
 
