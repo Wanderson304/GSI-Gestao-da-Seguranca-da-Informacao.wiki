@@ -172,7 +172,8 @@ RDFE@12345677l
 
 [Como conectar 2 FortiGate na Internet | VPN Site a Site](https://www.youtube.com/watch?v=VIOAdzZG8m0) | [[2024]] <br>
 [FortiGate Site-to-Site IPsec VPN](https://www.youtube.com/watch?v=y9U7HlhqAmA) | [[2024]] <br>
-[VLANs EM FIREWALLs FORTIGATE](https://www.youtube.com/watch?v=ago8LMxBmwU) <br>
+[VLANs EM FIREWALLs FORTIGATE](https://www.youtube.com/watch?v=ago8LMxBmwU) - [[TOP]] <br>
+[REGRAS DE FIREWALL](https://www.youtube.com/watch?v=gQwkU9-243g&list=PL3lhwNcwBOKnJAmQY_fm1J5s-oeyMLpz7&index=6) - [[TOP]]<br>
 
 **VPN com outros fabricantes**
 
