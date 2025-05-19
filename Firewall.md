@@ -186,6 +186,12 @@ RDFE@12345677l
 [Implementing and Troubleshooting Site-to-Site VPN](https://www.youtube.com/watch?v=FS2QiueP4uA) <br>
 [Lecture 18: AWS | Setup Site-to-Site VPN Connection](https://www.youtube.com/watch?v=TqZ2cRX4hys) <br>
 
+**Web Filter**
+
+[FORTIGATE - CONFIGURANDO WEB FILTER BÁSICO](https://www.youtube.com/watch?v=Qg1WlpE9QwQ) <br>
+[FORTIGATE - CONFIGURANDO WEB CONTENT FILTER](https://www.youtube.com/watch?v=KDe5niQWl4s) <br>
+[FORTIGATE - CONFIGURANDO WEB FILTER](https://www.youtube.com/watch?v=OrkiQK0c4ao) <br>
+
 _Fortigate Virtual_
 
 [Fortigate AWS Pratical Example](https://www.youtube.com/watch?v=lknEee93E94) <br>
