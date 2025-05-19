@@ -81,6 +81,7 @@ RDFE@12345677l
 1.10 - [FORTILABs FORTIGATE - 1](https://www.youtube.com/playlist?list=PLpK4PFaP2uLFYhI_pxZ5EU5PSnPZnSR0z) <br>
 2.9 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
 2.10 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
+2.11 - [Automatizando FortiGate com Python e REST API](https://www.udemy.com/course/automatizando-fortigate-com-python-e-rest-api/?couponCode=CP130525BRGB) <br>
 
 2.11- [CONFIGURANDO DNAT FIREWALL FORTIGATE](https://www.youtube.com/watch?v=hsjey_xGVnc) - [[Liberar acesso externo]] <br>
 2.12 - [DNATs e VIPS no FORTIGATE! AULA COMPLETA](https://www.youtube.com/watch?v=qKNyCotVgK0) <br>
