@@ -46,3 +46,7 @@
 **Geradores de senhas**
 
 [Lastpass](https://www.lastpass.com/pt/password-generator) <br>
+
+**Bitwarden***
+
+[bitwarden](https://bitwarden.com/) - [[Gerenciador top]] <br>
