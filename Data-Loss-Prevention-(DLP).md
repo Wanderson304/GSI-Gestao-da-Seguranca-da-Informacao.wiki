@@ -6,3 +6,10 @@ Data Loss Prevention (DLP), em uma tradução literal, significa “prevenção 
 **Software**
 
 [Symantec™ Data Loss Prevention 15.1](https://help.symantec.com/home/DLP15.1?locale=PT_BR) <br>
+
+**OpenDLP**
+
+[Site]() <br>
+
+[Guia passo a passo para instalar o OpenDLP, a solução DLP de código aberto](https://avicrowntechsolutions.com/2023/05/11/step-by-step-guide-to-install-opendlp-the-opensource-dlp-solution/) <br>
+[Instalado](https://code.google.com/archive/p/opendlp/downloads) <br>
