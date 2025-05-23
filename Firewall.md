@@ -121,6 +121,10 @@ RDFE@12345677l
 0.0 - [53 - Já usou o sniffer no FortiGate?](https://www.youtube.com/watch?v=Ka1DYCBp3h8&list=PL-tm4n6ffcbOxTXnyg3IX08QdfKqjT4qF&index=21) <br>
 0.0 - [FortiGate Administrator](https://www.secinfra.com.br/fcp-fortigateadministrator/?src=biolink) - [[TOP]] <br>
 
+**Backup**
+
+[CONFIGURANDO BACKUP AUTOMÁTICO NO FORTIGATE!](https://www.youtube.com/watch?v=AeiTLcZ4ToE&list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) <br>
+
 **Outros**
 
  2.3 - [Fortigate curso 2024](https://www.youtube.com/playlist?list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv) - [[Coletania consulta]] <br>
