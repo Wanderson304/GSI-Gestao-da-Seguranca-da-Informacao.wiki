@@ -70,6 +70,7 @@ RDFE@12345677l
 [Doc Fortinet](https://docs.fortinet.com/document/fortigate/5.4.0/cookbook/168495) <br>
 [KB Fortinet](https://kb.fortinet.com/kb/search.do) <br>
 
+0.0 - [Implantando e configurando o Firewall Fortigate](https://binario.cloud/central-de-ajuda/implantando-e-configurando-o-firewall-fortigate/) - [[BASE]] - OK <br>
 1.0 - [BOOTCAMP Fortinet](http://scansource.eadbox.com/courses) - OK<br> 
 1.2 - [Curso Básico de Gerenciamento de Fortigate](https://www.youtube.com/watch?v=QeuVVlmY4sQ&list=PLFf4J8ol5tSPSnzgXDyDxh0QjH6gzQzWe) - OK <br>
 1.3 - [Fortinet Fortigate Firewall - Basic Configuration](https://www.youtube.com/watch?v=IA4AUQro9Gs&list=PLFf4J8ol5tSONndOBeLZ2InYBV3YaUlgW) - OK<br>
@@ -190,7 +191,9 @@ RDFE@12345677l
 [FORTIGATE - DNAT | PORT FORWARDING - Opção 2](https://www.youtube.com/watch?v=gPff40pTASE) - Expor um servidor para Web - 2023 <br>
 [FORTIGATE - CONFIGURANDO CENTRAL NAT](https://www.youtube.com/watch?v=EVfNzUY27l0) <br>
 
-**VPN com outros fabricantes**
+**VPNs**
+
+[[FOco em conectividade entre empresas]]
 
 [FortiGate on AWS Set-up Tutorial | Cloud Security for AWS](https://www.youtube.com/watch?v=k5iXa2CYxpA) <br>
 [AWS - VPN IPsec entre AWS y red On Premise con Firewall pfSense](https://www.youtube.com/watch?v=TOAdW5EoJxs) <br>
