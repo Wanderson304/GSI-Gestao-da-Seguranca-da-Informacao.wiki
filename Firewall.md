@@ -178,8 +178,17 @@ RDFE@12345677l
 [FortiGate Site-to-Site IPsec VPN](https://www.youtube.com/watch?v=y9U7HlhqAmA) | [[2024]] <br>
 [VLANs EM FIREWALLs FORTIGATE](https://www.youtube.com/watch?v=ago8LMxBmwU) - [[TOP]] <br>
 [VPN PARA CLIENTES COM IPSEC NO FORTIGATE](https://www.youtube.com/watch?v=MDHBPuGQZ30) - [[2025]] <br>
-[POLÍTICAS DE FIREWALL NO FORTIGATE (NSE4, FCA, FCP)](https://www.youtube.com/watch?v=8nM2A0HnLGg&list=PL3lhwNcwBOKnJAmQY_fm1J5s-oeyMLpz7&index=6) - [[TOP]] <br>
-[POLÍTICAS DE FIREWALL NO FORTIGATE (NSE4, FCA, FCP) - II](https://www.youtube.com/watch?v=gQwkU9-243g&list=PL3lhwNcwBOKnJAmQY_fm1J5s-oeyMLpz7&index=6) - [[TOP]]<br>
+
+**Policy**
+
+[POLÍTICAS DE FIREWALL NO FORTIGATE (NSE4, FCA, FCP) - Parte I](https://www.youtube.com/watch?v=8nM2A0HnLGg&list=PL3lhwNcwBOKnJAmQY_fm1J5s-oeyMLpz7&index=6) - [[TOP]] <br>
+[POLÍTICAS DE FIREWALL NO FORTIGATE (NSE4, FCA, FCP) - Parte II](https://www.youtube.com/watch?v=gQwkU9-243g&list=PL3lhwNcwBOKnJAmQY_fm1J5s-oeyMLpz7&index=6) - [[TOP]]<br>
+
+**NAT e redirect**
+
+[FORTIGATE - DNAT | PORT FORWARDING - Opção 1](https://www.youtube.com/watch?v=mCK7tXtbacA) - Expor um servidor para Web - 2018 <br>
+[FORTIGATE - DNAT | PORT FORWARDING - Opção 2](https://www.youtube.com/watch?v=gPff40pTASE) - Expor um servidor para Web - 2023 <br>
+[FORTIGATE - CONFIGURANDO CENTRAL NAT](https://www.youtube.com/watch?v=EVfNzUY27l0) <br>
 
 **VPN com outros fabricantes**
 
