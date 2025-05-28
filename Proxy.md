@@ -22,6 +22,7 @@ Associado a [Servidores Web Nginx](https://github.com/Wanderson304/GSTI-Servidor
 1.0 - [Como Configurar um Proxy Reverso (Passo a Passo para Nginx e Apache)](https://kinsta.com/pt/blog/proxy-reverso/) <br>
 1.1 - [Curso Squid Proxy - Apresentação](https://www.youtube.com/watch?v=s1_r1C6VpBY&list=PLWRJ-h5JWwUztO-Oy5Jz-l47i2kiNpTxQ) - OK <br>
 1.2 - [Como configurar um servidor Proxy no Linux usando Squid 3 e ter controle sobre o uso da sua internet](https://www.youtube.com/watch?v=2kEVhYTgAg4&t=1025s) <br>
+1.3 - [Como Configurar o IProxy | Contingência 2024](https://www.youtube.com/watch?v=Pd58THOuRhA) <br>
 
 2 - [Proxy Reverso com NGINX no Docker](https://www.youtube.com/watch?v=6i0tIxEaDjc) <br>
 2 - [Proxy Reverso com NGINX](https://www.youtube.com/watch?v=hWbeh57Wjsg) <br>
