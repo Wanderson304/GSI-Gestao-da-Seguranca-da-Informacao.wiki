@@ -64,11 +64,11 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 
  **Fortigate**<br>
 
-RDFE@12345677l
 
 [Portal de Suporte](https://support.fortinet.com/) <br>
 [Doc Fortinet](https://docs.fortinet.com/document/fortigate/5.4.0/cookbook/168495) <br>
 [KB Fortinet](https://kb.fortinet.com/kb/search.do) <br>
+[Canal Sec Infra](https://www.youtube.com/@CanalSecInfra/playlists) - [[TOP]] <br>
 
 0.0 - [Implantando e configurando o Firewall Fortigate](https://binario.cloud/central-de-ajuda/implantando-e-configurando-o-firewall-fortigate/) - [[BASE]] - OK <br>
 1.0 - [BOOTCAMP Fortinet](http://scansource.eadbox.com/courses) - OK<br> 
