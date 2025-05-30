@@ -64,7 +64,6 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 
  **Fortigate**<br>
 
-
 [Portal de Suporte](https://support.fortinet.com/) <br>
 [Doc Fortinet](https://docs.fortinet.com/document/fortigate/5.4.0/cookbook/168495) <br>
 [KB Fortinet](https://kb.fortinet.com/kb/search.do) <br>
@@ -195,6 +194,7 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 
 [[FOco em conectividade entre empresas]]
 
+[FORTIGATE - VPN CLIENT TO SITE](https://www.youtube.com/playlist?list=PLkEWllBrbusodw6Dg20Wy6cI1y5Hjof5Q) - [[TOP]] <br>
 [FortiGate on AWS Set-up Tutorial | Cloud Security for AWS](https://www.youtube.com/watch?v=k5iXa2CYxpA) <br>
 [AWS - VPN IPsec entre AWS y red On Premise con Firewall pfSense](https://www.youtube.com/watch?v=TOAdW5EoJxs) <br>
 [Fortigate IPSEC VPN with CISCO ASA, VDOM, AWS Snapshot, Packet Capture](https://www.youtube.com/watch?v=npidsTw4utE) <br>
