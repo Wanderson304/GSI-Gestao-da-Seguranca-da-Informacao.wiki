@@ -78,7 +78,7 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 1.6 - [Fortigate essentials](https://training.fortinet.com/local/staticpage/view.php?page=library_fortigate-essentials) - OK<br>
 1.7 - [Implantando e Configurando o firewall Fortigate ](https://www.udemy.com/course/implantando-e-configurando-o-firewall-fortigate/) - OK<br>
 1.8 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - OK <br>
-1.9 - [Descomplicando o FortiGate](https://www.youtube.com/playlist?list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ) - [[BASE]] - Aula 14 - 10:00 <br>
+1.9 - [Descomplicando o FortiGate](https://www.youtube.com/playlist?list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ) - [[BASE]] - Aula 15 - ... <br>
 1.9 - [Aprendendo Fortigate Firewall do Zero ao Avançado (NSE4)](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/?srsltid=AfmBOor1LDLBRV-jeKbHXxzOtZtKLOsqn4ajJCbhhnDA6EHdocepY7bv&couponCode=KEEPLEARNINGBR) <br>
 1.10 - [FORTILABs FORTIGATE - 1](https://www.youtube.com/playlist?list=PLpK4PFaP2uLFYhI_pxZ5EU5PSnPZnSR0z) <br>
 2.9 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
@@ -201,7 +201,7 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 
 **Troubleshooting - FortiGate IPSec VPN**
 
-[Troubleshooting usando CLI e GUI no FortiGate](https://www.youtube.com/watch?v=KS6ttKAoRBw&list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ&index=14) <br>
+[Troubleshooting usando CLI e GUI no FortiGate](https://www.youtube.com/watch?v=KS6ttKAoRBw&list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ&index=14) - [[TOP]]<br>
 [How to Troubleshooting #FortiGate IPSec VPN - Advanced skills](https://www.youtube.com/watch?v=ic2iTx-bDYc) <br>
 [FortiGate VPN Troubleshooting](https://www.youtube.com/watch?v=02OrOjLatV0) <br>
 [FortiGate IPSEC tunnel monitoring](https://www.youtube.com/watch?v=DS8GVhcrnRk) <br>
