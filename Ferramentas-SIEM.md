@@ -20,6 +20,7 @@ Associado a [CSIRT](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-I
 
 [Vários artigos e material de ajuda](https://www.linkedin.com/feed/update/urn:li:activity:7322324453701373953/) - [[TOP]]
 
+0 - [SIEM Wazuh](https://www.youtube.com/watch?v=wT_z5fRnoXc&list=PLYwuH4Jfk8_Gzwsvf0irpB0baCBX4t4cB) - Maratonar <br>
 1 - [SOC Brazil - Wazuh (Marcius da Costa Silveira)](https://www.youtube.com/watch?v=Z3P1gGM5Afg) <br> 
 2 - [Curso Wazuh 4.3.10](https://www.youtube.com/watch?v=wT_z5fRnoXc&list=PLYwuH4Jfk8_Gzwsvf0irpB0baCBX4t4cB) <br>
 3 - [Curso de SIEM Wazuh do Zero ao Avançado na Prática!](https://www.udemy.com/course/curso-de-siem-wazuh-do-zero-ao-avancado-na-pratica/) <br> 
