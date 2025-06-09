@@ -179,10 +179,11 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 [VLANs EM FIREWALLs FORTIGATE](https://www.youtube.com/watch?v=ago8LMxBmwU) - [[TOP]] <br>
 [VPN PARA CLIENTES COM IPSEC NO FORTIGATE](https://www.youtube.com/watch?v=MDHBPuGQZ30) - [[2025]] <br>
 
-**Policy**
+**Policy e Regras**
 
 [POLÍTICAS DE FIREWALL NO FORTIGATE (NSE4, FCA, FCP) - Parte I](https://www.youtube.com/watch?v=8nM2A0HnLGg&list=PL3lhwNcwBOKnJAmQY_fm1J5s-oeyMLpz7&index=6) - [[TOP]] <br>
 [POLÍTICAS DE FIREWALL NO FORTIGATE (NSE4, FCA, FCP) - Parte II](https://www.youtube.com/watch?v=gQwkU9-243g&list=PL3lhwNcwBOKnJAmQY_fm1J5s-oeyMLpz7&index=6) - [[TOP]]<br>
+[Demonstrando VLANs e Regras de Firewall no FortiGate e Switch Cisco](https://www.youtube.com/watch?v=hCu66bAiiJM) <br>
 
 **NAT e redirect**
 
