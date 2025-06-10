@@ -202,7 +202,6 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 
 **Troubleshooting - FortiGate IPSec VPN**
 
-[Troubleshooting usando CLI e GUI no FortiGate](https://www.youtube.com/watch?v=KS6ttKAoRBw&list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ&index=14) - [[TOP]]<br>
 [How to Troubleshooting #FortiGate IPSec VPN - Advanced skills](https://www.youtube.com/watch?v=ic2iTx-bDYc) <br>
 [FortiGate VPN Troubleshooting](https://www.youtube.com/watch?v=02OrOjLatV0) <br>
 [FortiGate IPSEC tunnel monitoring](https://www.youtube.com/watch?v=DS8GVhcrnRk) <br>
@@ -211,6 +210,8 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 [037 IPsec Verification Troubleshooting](https://www.youtube.com/watch?v=v-DeG_LOu7c) <br>
 [Implementing and Troubleshooting Site-to-Site VPN](https://www.youtube.com/watch?v=FS2QiueP4uA) <br>
 [Lecture 18: AWS | Setup Site-to-Site VPN Connection](https://www.youtube.com/watch?v=TqZ2cRX4hys) <br>
+[Troubleshooting em Firewalls Fortigate](https://www.youtube.com/watch?v=ADX2tC6crW0) <br>
+[Troubleshooting usando CLI e GUI no FortiGate](https://www.youtube.com/watch?v=KS6ttKAoRBw&list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ&index=14) - [[TOP]]<br>
 
 **Web Filter**
 
