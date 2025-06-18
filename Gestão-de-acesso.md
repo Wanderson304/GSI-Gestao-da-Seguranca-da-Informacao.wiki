@@ -36,5 +36,8 @@ Associado a [Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI
 [Configurando conexão VNC no apache guacamole](https://www.youtube.com/watch?v=Lym670IaFGk&t=6s) <br>
 [Apache Guacamole: Otra manera de conectarte a tus servidores](https://www.udemy.com/course/apache-guacamole/) <br>
 
+[Gestão de acesso remoto Quaquamome - Parte 1](https://www.youtube.com/watch?v=7ZF2_fv9BIc) - [[TOP]] - 2024<br>
+[Gestão de acesso remoto Quaquamome - Parte 2](https://www.youtube.com/watch?v=EVxi6f5hZNA&t=13s) - [[TOP]] - 2024<br>
+[Gestão de acesso remoto Quaquamome - Parte 3](https://www.youtube.com/watch?v=9etqHFhxlwM&t=1223s) - [[TOP]] - 2024<br>
 
 
