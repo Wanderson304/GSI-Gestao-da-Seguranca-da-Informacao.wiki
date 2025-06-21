@@ -219,6 +219,7 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 [FORTIGATE - CONFIGURANDO WEB FILTER BÁSICO](https://www.youtube.com/watch?v=Qg1WlpE9QwQ) <br>
 [FORTIGATE - CONFIGURANDO WEB CONTENT FILTER](https://www.youtube.com/watch?v=KDe5niQWl4s) <br>
 [FORTIGATE - CONFIGURANDO WEB FILTER](https://www.youtube.com/watch?v=OrkiQK0c4ao) <br>
+[Forçar que toda regra passe pela validação de autenticação de usuário](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/learn/lecture/35449784?start=15#questions)  [[TOP]] <br>
 
 _Fortigate Virtual_
 
