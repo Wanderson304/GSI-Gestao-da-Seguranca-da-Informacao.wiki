@@ -185,8 +185,9 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 [POLÍTICAS DE FIREWALL NO FORTIGATE (NSE4, FCA, FCP) - Parte I](https://www.youtube.com/watch?v=8nM2A0HnLGg&list=PL3lhwNcwBOKnJAmQY_fm1J5s-oeyMLpz7&index=6) - [[TOP]] <br>
 [POLÍTICAS DE FIREWALL NO FORTIGATE (NSE4, FCA, FCP) - Parte II](https://www.youtube.com/watch?v=gQwkU9-243g&list=PL3lhwNcwBOKnJAmQY_fm1J5s-oeyMLpz7&index=6) - [[TOP]]<br>
 [Demonstrando VLANs e Regras de Firewall no FortiGate e Switch Cisco](https://www.youtube.com/watch?v=hCu66bAiiJM) <br>
+[Politica de autenticação - Regra baseada em  usuários](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/learn/lecture/35449784?start=15#questions) <br>
 
-**NAT e redirect**
+**NAT e Redirect**
 
 [FORTIGATE - DNAT | PORT FORWARDING - Opção 1](https://www.youtube.com/watch?v=mCK7tXtbacA) - Expor um servidor para Web - 2018 <br>
 [FORTIGATE - DNAT | PORT FORWARDING - Opção 2](https://www.youtube.com/watch?v=gPff40pTASE) - Expor um servidor para Web - 2023 <br>
