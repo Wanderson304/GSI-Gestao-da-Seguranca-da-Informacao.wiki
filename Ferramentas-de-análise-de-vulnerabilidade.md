@@ -2,7 +2,9 @@
 **Ferramentas de análise de vulnerabilidade**
 
 
-[OpenVAS](https://www.welivesecurity.com/br/2019/07/24/como-usar-o-openvas-para-avaliacao-de-vulnerabilidades/) - Analises de vunerabilidade de ambiente - [[TOP]]<br>
+[OpenVAS](https://www.welivesecurity.com/br/2019/07/24/como-usar-o-openvas-para-avaliacao-de-vulnerabilidades/) - Gerenciamento e Analises de vunerabilidade de ambiente - [[TOP]]<br>
+
+[Nessus Vulnerability Scanner ]() - Analises de vunerabilidade <br>
 
 [ThreatMapper (AWS/Azue)](https://github.com/deepfence/ThreatMapper?fbclid=IwAR09m4vwe8LVw_SxqcWcpIXDd7wDS3Q6MRPUHls9KUd7Mw9qgGytROTf6Ss) - Gerenciamento e scan de vunerabilidade for Cloud Native <br>
 
@@ -13,8 +15,6 @@
 [WebInspect](https://www.microfocus.com/pt-br/products/webinspect-dynamic-analysis-dast/overview) - Varredura de Vunerabilidade Web<br>
 
 [Tripwire IP360](https://www.tripwire.com/products/tripwire-ip360/) - Gerenciamneto de vunerabilidade <br>
-
-[Nessus Vulnerability Scanner ]() - Analises de vunerabilidade <br>
 
 **Artigos**
 
