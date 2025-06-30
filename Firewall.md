@@ -161,7 +161,7 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 [FORTIGATE - DNAT | PORT FORWARDING - Opção 1](https://www.youtube.com/watch?v=mCK7tXtbacA) - Expor um servidor para Web - 2018 <br>
 [FORTIGATE - DNAT | PORT FORWARDING - Opção 2](https://www.youtube.com/watch?v=gPff40pTASE) - Expor um servidor para Web - 2023 <br>
 [FORTIGATE - CONFIGURANDO CENTRAL NAT](https://www.youtube.com/watch?v=EVfNzUY27l0) <br>
-[DNAT | IP VIRTUAL](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/learn/lecture/35449840#questions) <br>
+[DNAT | IP VIRTUAL](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/learn/lecture/35449840#questions) - [[TOP]] <br>
 
 **VPNs**
 
