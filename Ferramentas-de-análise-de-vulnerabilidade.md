@@ -14,7 +14,9 @@
 
 [WebInspect](https://www.microfocus.com/pt-br/products/webinspect-dynamic-analysis-dast/overview) - Varredura de Vunerabilidade Web<br>
 
-[Tripwire IP360](https://www.tripwire.com/products/tripwire-ip360/) - Gerenciamneto de vunerabilidade <br>
+[Tripwire IP360](https://www.tripwire.com/products/tripwire-ip360/) - Gerenciamento de vunerabilidade <br>
+
+[Metasploitable 2](https://blog.gris.dcc.ufrj.br/blog/2024-08-11-exploracao-metasploitable2/) - VM de teste para testar vulnerabilidade <br>
 
 **Artigos**
 
