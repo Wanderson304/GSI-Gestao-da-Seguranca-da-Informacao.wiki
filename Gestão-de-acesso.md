@@ -40,4 +40,9 @@ Associado a [Gestao de Identidade Microsoft](https://github.com/Wanderson304/GSI
 [Gestão de acesso remoto Quaquamome - Parte 2](https://www.youtube.com/watch?v=EVxi6f5hZNA&t=13s) - [[TOP]] - 2024<br>
 [Gestão de acesso remoto Quaquamome - Parte 3](https://www.youtube.com/watch?v=9etqHFhxlwM&t=1223s) - [[TOP]] - 2024<br>
 
+**Jump Server** 
+
+[Installation guide for JumpServer](https://www.jumpserver.com/docs/installation) <br>
+[Doc geral](https://www.jumpserver.com/docs) <br>
+
 
