@@ -37,6 +37,7 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 [Doc Fortinet](https://docs.fortinet.com/document/fortigate/5.4.0/cookbook/168495) <br>
 [KB Fortinet](https://kb.fortinet.com/kb/search.do) <br>
 [Canal Sec Infra](https://www.youtube.com/@CanalSecInfra/playlists) - [[TOP]] <br>
+[Doc rápida Configurar IP fixo público na porta fortigate](https://binario.cloud/central-de-ajuda/implantando-e-configurando-o-firewall-fortigate/#:~:text=Configura%C3%A7%C3%A3o%20de%20interfaces%20do%20Fortigate&text=Para%20configurar%20uma%20interface%20%C3%A9,clicar%20em%20ok%20para%20salvar)  - [[TOP]] <br>
 
 0.0 - [Implantando e configurando o Firewall Fortigate](https://binario.cloud/central-de-ajuda/implantando-e-configurando-o-firewall-fortigate/) - [[BASE]] - OK <br>
 1.0 - [BOOTCAMP Fortinet](http://scansource.eadbox.com/courses) - OK<br> 
@@ -133,11 +134,6 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 [19 - FORTINET FIREWALL FORTIGATE - DNAT - Virtual IP](https://www.youtube.com/watch?v=mCK7tXtbacA) <br>
 [1 NAT Review on FortiGate 6 0 and Enabling Central NAT](https://www.youtube.com/watch?v=mzZ_7c6kWPU) <br>
 
-[Fortigate Firewall WAN Load Balancing - Redundant Internet (5.4) | Networkgreen Live](https://www.youtube.com/watch?v=9ghkpWUWq8A) <br>
-[Fortigate Firewall Internet Balancing by WAN loadbalancing (SD-WAN)](https://www.youtube.com/watch?v=JileOFrbf5U) <br>
-[FortiGate FortiOS 6.0 SD-WAN Demo](https://www.youtube.com/watch?v=jaNZiFFg-38) <br>
-[Fortigate SD-WAN](https://www.youtube.com/watch?v=gp1btcUEhyo) <br>
-
 [Configurando VPN IPSEC REDUNDANTE no Fortigate!](https://www.youtube.com/watch?v=5gFd8CR8rdA) <br>
 [Redundant Internet with SD-WAN](https://docs.fortinet.com/document/fortigate/6.0.0/cookbook/990932/redundant-internet-with-sd-wan) <br>
 [Manual redundant VPN configuration](https://docs.fortinet.com/document/fortigate/6.2.9/cookbook/432685/manual-redundant-vpn-configuration) <br>
@@ -147,6 +143,21 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 [FortiGate Site-to-Site IPsec VPN](https://www.youtube.com/watch?v=y9U7HlhqAmA) | [[2024]] <br>
 [VLANs EM FIREWALLs FORTIGATE](https://www.youtube.com/watch?v=ago8LMxBmwU) - [[TOP]] <br>
 [VPN PARA CLIENTES COM IPSEC NO FORTIGATE](https://www.youtube.com/watch?v=MDHBPuGQZ30) - [[2025]] <br>
+[Configurar DHCP](https://www.google.com/search?q=como+setar+ip+publico+no+fortigate&rlz=1C1CHZN_enBR1154BR1154&oq=como+setar+ip+publico+no+fortigate+&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORifBTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRifBTIHCAUQIRifBTIHCAYQIRifBTIHCAcQIRifBTIHCAgQIRifBTIHCAkQIRifBdIBCDgyMTdqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8) - [TOP] <br>
+
+**SDWAN**
+
+[O que é ?](https://www.youtube.com/watch?v=EbWpJ11mKrQ) <br>
+[Configuração - Opção 01](https://www.youtube.com/watch?v=zdbEVmcv0fE) <br>
+[Configuração - Opção 02](https://www.youtube.com/watch?v=Ph_YA6h01mU
+) <br>
+
+[Configuração Básica de SDWAN no Fortigate!](https://www.youtube.com/watch?v=zdbEVmcv0fE
+) <br>
+[Fortigate Firewall WAN Load Balancing - Redundant Internet (5.4) | Networkgreen Live](https://www.youtube.com/watch?v=9ghkpWUWq8A) <br>
+[Fortigate Firewall Internet Balancing by WAN loadbalancing (SD-WAN)](https://www.youtube.com/watch?v=JileOFrbf5U) <br>
+[FortiGate FortiOS 6.0 SD-WAN Demo](https://www.youtube.com/watch?v=jaNZiFFg-38) <br>
+[Fortigate SD-WAN](https://www.youtube.com/watch?v=gp1btcUEhyo) <br>
 
 **Policy e Regras**
 
@@ -158,6 +169,7 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 
 **NAT e Redirect**
 
+[Configurar dnat, acesso externo](https://www.youtube.com/watch?v=hsjey_xGVnc) <br>
 [FORTIGATE - DNAT | PORT FORWARDING - Opção 1](https://www.youtube.com/watch?v=mCK7tXtbacA) - Expor um servidor para Web - 2018 <br>
 [FORTIGATE - DNAT | PORT FORWARDING - Opção 2](https://www.youtube.com/watch?v=gPff40pTASE) - Expor um servidor para Web - 2023 <br>
 [FORTIGATE - CONFIGURANDO CENTRAL NAT](https://www.youtube.com/watch?v=EVfNzUY27l0) <br>
@@ -197,6 +209,16 @@ _Fortigate Virtual_
 
 [Fortigate AWS Pratical Example](https://www.youtube.com/watch?v=lknEee93E94) <br>
 [AWS Standalone Fortigate deployment](https://www.youtube.com/watch?v=1F1TCIw4XyM) <br>
+
+**Backup**
+
+[Fortigate Firewall - Backup & Restore config (GUI)](https://www.youtube.com/watch?v=NL1FsEkt70o) <br>
+[FORTIGATE AUTOMATION STITCHES - APRENDA A CRIAR UMA AUTOMAÇÃO DE BACKUP PARA SEU FORTINET FORTIGATE!](https://www.youtube.com/watch?v=Pm_LnSSj9pw
+) <br>
+[FortiGate - BKP usando SFTP](https://www.youtube.com/watch?v=9reK7-RLd6I
+) <br>
+[COMO CONFIGURAR BACKUP AUTOMÁTICO NO FORTIGATE (PASSO A PASSO)](https://www.youtube.com/watch?v=AeiTLcZ4ToE&list=PLpP1bqOo8LjdfRUR2TVO1f1OanLtuvvVv
+) <br>
 
 _Certificação_
 
