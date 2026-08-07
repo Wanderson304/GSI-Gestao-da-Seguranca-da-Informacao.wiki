@@ -50,6 +50,8 @@ Associado a [Firewall Linux](https://github.com/Wanderson304/Linux-CentOS/wiki/F
 1.8 - [CURSO GRATUITO: Firewall Fortinet e Controle de Acesso na Rede Corporativa](https://www.youtube.com/watch?v=rUp5f6dvgXQ) - OK <br>
 1.9 - [Descomplicando o FortiGate](https://www.youtube.com/playlist?list=PLCVmKHICjEJtL2czK8G2TPqFwyTYQSdbJ) - [[BASE]] - OK <br>
 1.9 - [Aprendendo Fortigate Firewall do Zero ao Avançado (NSE4)](https://www.udemy.com/course/fortinet-aprendendo-fortigate-firewall-avancado-nse4/?srsltid=AfmBOor1LDLBRV-jeKbHXxzOtZtKLOsqn4ajJCbhhnDA6EHdocepY7bv&couponCode=KEEPLEARNINGBR) - ... <br>
+1.9 - [Configuração FortiGate NSE4](https://www.udemy.com/course/configuracao-basica-fortigate-v74/?fbclid=IwY2xjawTiOV5wZG9mBWV4dG4DYWVtATAAYWRpZAAAL92BVDpEYnJpZBExMG5VUVMyS240aXc5d0ZtMHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7msn4wLWejUzBigd2uoV3YBSFcyf0sIWDDq3e97lbOCFWdJrgnw5KdqEZzBw_aem_igZS1J8zrfku3gjRRcf3Ww&media_type=image&utm_campaign=NEW-FB-PROS-ASC-Evergreen-BRA-Smartly-PT-Value-Bid&utm_content=_._pd_5926674_._&utm_id=52556499457292&utm_medium=udemyads&utm_source=facebook&utm_term=_._ag_NEW-FB-PROS-ASC-Evergreen-BRA-Smartly-PT-Value-Bid_._ad_52556499975092_._&couponCode=PMNVD2025) <br>
+
 1.10 - [FORTILABs FORTIGATE - 1](https://www.youtube.com/playlist?list=PLpK4PFaP2uLFYhI_pxZ5EU5PSnPZnSR0z) <br>
 2.9 - [Fortinet: De principiante a experto ](https://www.udemy.com/course/fortinet/) <br>
 2.10 - [Troubleshooting avançado no firewall Fortigate (foco em CLI) ](https://www.udemy.com/course/troubleshooting-avancado-no-firewall-fortigate-foco-em-cli/) <br>
